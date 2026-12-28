@@ -20,7 +20,6 @@ The main feature of the project is the use of DFX to dynamically switch between 
 The design combines custom VHDL modules, AXI-based communication, FPGA memory infrastructure, and a C application running on the Zynq Processing System (PS).
 
 ![IMU bandwidth and configuration tables](DFX/Vivado_CNN_SNN_DFX_PYNQ.png)
-
 Figure 1: Top-level Vivado block design showing the IMU acquisition pipeline, memory infrastructure, Processing System, and DFX reconfigurable partition.
 
 ## System Architecture
@@ -42,7 +41,6 @@ The IMU controller is implemented using custom VHDL modules and communicates wit
 The controller sequentially acquires acceleration and angular velocity measurements along the X, Y, and Z axes, producing six independent sensor channels. The acquisition logic is designed for a sampling frequency of approximately 104 Hz.
 
 ![IMU_spi_blocks_vivado](DFX/imu_spi_blocks.png)
-
 Figure 2: Internal structure of the IMU acquisition controller and register-address generation logic.
 
 ### 2. Digital Signal Processing
@@ -63,110 +61,87 @@ The windowing_control module manages the acquisition of fixed-duration gesture r
 
 The bram_fpga_driver prepares measurements for storage by converting 16-bit sensor values into 32-bit data words and generating byte-aligned memory addresses. Once the recording window finishes, the window_done signal is asserted and made available to the Processing System through AXI GPIO.
 
-[IMAGE 3: Insert the expanded windowing_control and bram_driver block diagrams here.]
-
+![windomwing_And_bram_ctrl_blocks_vivado](DFX/window_and_bram_ctrl.png)
 Figure 3: Gesture windowing and BRAM storage logic.
 
-4. Hardware Neural-Network Accelerators
+### 4. Hardware Neural-Network Accelerators
 
-The gesture classification is performed by a hardware accelerator implemented inside the FPGA's reconfigurable partition.
+The gesture classification is performed by a hardware accelerator implemented inside the FPGA's reconfigurable partition. Two accelerator implementations are supported:
+- CNN (gesture_detect): A convolutional neural-network implementation for gesture classification.
+- SNN (snn_mlp): A spiking neural-network implementation for gesture classification.
 
-Two accelerator implementations are supported:
+Both accelerators are designed to communicate with the static system through AXI interfaces. The interface allows the Processing System to start inference, monitor execution status, and retrieve the predicted gesture class. An AX memory-mapped master interface provides access to the recorded sensor measurements stored in the system memory infrastructure. The accelerators are implemented as alternative Reconfigurable Modules (RMs), meaning only one implementation occupies the reconfigurable partition at a time.
 
-CNN (gesture_detect): A convolutional neural-network implementation for gesture classification.
-SNN (snn_mlp): A spiking neural-network implementation for gesture classification.
+<!-- [IMAGE 4: Insert screenshots of the CNN and SNN reconfigurable module block diagrams side by side.]
 
-Both accelerators are designed to communicate with the static system through AXI interfaces.
+Figure 4: Alternative CNN and SNN hardware implementations sharing the same reconfigurable partition.  -->
 
-The AXI4-Lite control interface allows the Processing System to start inference, monitor execution status, and retrieve the predicted gesture class.
+## Dynamic Function eXchange (DFX)
 
-An AXI4 memory-mapped master interface provides access to the recorded sensor measurements stored in the system memory infrastructure.
-
-The accelerators are implemented as alternative Reconfigurable Modules (RMs), meaning only one implementation occupies the reconfigurable partition at a time.
-
-[IMAGE 4: Insert screenshots of the CNN and SNN reconfigurable module block diagrams side by side.]
-
-Figure 4: Alternative CNN and SNN hardware implementations sharing the same reconfigurable partition.
-
-Dynamic Function eXchange (DFX)
-
-Dynamic Function eXchange allows a selected region of the FPGA to be reconfigured while the remaining static hardware stays configured.
-
-In this project, DFX enables runtime switching between the CNN and SNN accelerators without modifying the IMU acquisition, filtering, memory, or communication infrastructure.
-
-Partial reconfiguration is controlled by a C application running on the Zynq ARM processor.
-
-The reconfiguration procedure consists of the following steps:
-
-Model selection: The user selects the desired neural-network architecture through UART.
-AXI isolation: The DFX AXI Shutdown Manager isolates the reconfigurable partition from the static AXI infrastructure.
-Bitstream preparation: The corresponding partial bitstream is copied into a cache-aligned DDR buffer.
-Cache synchronization: The processor flushes the data cache to ensure the configuration data is accessible to DMA.
-Partial reconfiguration: The Zynq Device Configuration controller transfers the partial bitstream through the Processor Configuration Access Port (PCAP).
-Reconnection: After reconfiguration completes, the AXI Shutdown Manager reconnects the reconfigurable partition.
-Inference: The newly loaded accelerator becomes available for subsequent gesture classification.
+Dynamic Function eXchange allows a selected region of the FPGA to be reconfigured while the remaining static hardware stays configured. In this project, DFX enables runtime switching between the CNN and SNN accelerators without modifying the IMU acquisition, filtering, memory, or communication infrastructure. Partial reconfiguration is controlled by a C application running on the Zynq ARM processor. The reconfiguration procedure consists of the following steps:
+1. Model selection: The user selects the desired neural-network architecture through UART.
+2. AXI isolation: The DFX AXI Shutdown Manager isolates the reconfigurable partition from the static AXI infrastructure.
+3. Bitstream preparation: The corresponding partial bitstream is copied into a cache-aligned DDR buffer.
+4. Cache synchronization: The processor flushes the data cache to ensure the configuration data is accessible to DMA.
+5. Partial reconfiguration: The Zynq Device Configuration controller transfers the partial bitstream through the Processor Configuration Access Port (PCAP).
+6. Reconnection: After reconfiguration completes, the AXI Shutdown Manager reconnects the reconfigurable partition.
+7. Inference: The newly loaded accelerator becomes available for subsequent gesture classification.
 
 The two partial bitstreams are included in the Vitis application as binary arrays:
-
-rm1_bin: CNN implementation.
-rm2_bin: SNN implementation.
+- rm1_bin: CNN implementation.
+- rm2_bin: SNN implementation.
 
 This approach allows different neural-network architectures to reuse the same physical FPGA resources.
 
-[IMAGE 5: Insert a screenshot showing the DFX reconfigurable partition in Vivado, preferably with the partition highlighted.]
+<!-- [IMAGE 5: Insert a screenshot showing the DFX reconfigurable partition in Vivado, preferably with the partition highlighted.]
 
-Figure 5: Dynamic Function eXchange architecture and reconfigurable partition.
+Figure 5: Dynamic Function eXchange architecture and reconfigurable partition. -->
 
-Software Control and Inference Workflow
+## Software Control and Inference Workflow
 
-The software application is developed in Vitis using C and runs on the Zynq Processing System.
+The software application is developed in Vitis using C and runs on the Zynq Processing System. It uses Xilinx hardware drivers to communicate with the programmable logic:
+| Driver   | Function |
+| ---      | ---      |
+| XGpio    |	Monitors the gesture recording completion signal
+| XSnn_mlp |	Controls neural-network inference through AXI4-Lite
+| XDcfg    |	Manages PCAP-based partial bitstream transfers
+| XDfxasm  |	Controls AXI isolation during partial reconfiguration
+| XUartPs  |	Handles UART communication and model selection
 
-It uses Xilinx hardware drivers to communicate with the programmable logic:
-
-Driver	Function
-XGpio	Monitors the gesture recording completion signal
-XSnn_mlp	Controls neural-network inference through AXI4-Lite
-XDcfg	Manages PCAP-based partial bitstream transfers
-XDfxasm	Controls AXI isolation during partial reconfiguration
-XUartPs	Handles UART communication and model selection
-
-At startup, the application initializes the hardware interfaces and loads the CNN accelerator as the default implementation.
-
-During operation, the processor continuously monitors the recording completion signal through AXI GPIO.
-
-When a rising edge is detected, the application starts inference using XSnn_mlp_Start(), waits for completion using XSnn_mlp_IsDone(), and retrieves the predicted class using XSnn_mlp_Get_prediction().
-
-The result is transmitted over UART together with the currently selected neural-network architecture.
-
-The user can switch between accelerators by sending:
-
-1: Select CNN.
-2: Select SNN.
+At startup, the application initializes the hardware interfaces and loads the CNN accelerator as the default implementation. During operation, the processor continuously monitors the recording completion signal through AXI GPIO. When a rising edge is detected, the application starts inference using XSnn_mlp_Start(), waits for completion using XSnn_mlp_IsDone(), and retrieves the predicted class using XSnn_mlp_Get_prediction(). The result is transmitted over UART together with the currently selected neural-network architecture. The user can switch between accelerators by sending:
+- 1: Select CNN.
+- 2: Select SNN.
 
 If the requested architecture differs from the currently loaded implementation, the application performs partial reconfiguration before the next inference operation.
 
-Complete System Workflow
+## Complete System Workflow
 
 The complete operation of the system can be summarized as follows:
 
-IMU Initialization: The FPGA configures the IMU through SPI.
-Sensor Acquisition: Accelerometer and gyroscope registers are read sequentially.
-Data Assembly: Consecutive 8-bit values are combined into six signed 16-bit sensor measurements.
-Digital Filtering: Measurements are processed using the selected FIR, IIR, or bypass mode.
-Gesture Recording: The windowing controller captures approximately three seconds of sensor data.
-Memory Storage: Measurements are stored sequentially in BRAM as 32-bit words.
-Recording Completion: The FPGA signals the Processing System through AXI GPIO.
-Hardware Inference: The processor starts the currently loaded CNN or SNN accelerator.
-Classification: The accelerator processes the recorded measurements and produces a predicted gesture class.
-Result Output: The processor retrieves the prediction and transmits it over UART.
-Dynamic Reconfiguration: When requested, the processor replaces the accelerator using DFX and PCAP.
-Key Features
-FPGA-based acquisition of six-axis IMU measurements over SPI.
-Custom VHDL modules for sensor communication and register sequencing.
-Configurable FIR, IIR, and bypass filtering.
-Fixed-duration gesture recording and BRAM buffering.
-AXI-based communication between the Processing System and programmable logic.
-Hardware-accelerated CNN and SNN inference.
-Runtime switching between neural-network architectures using DFX.
-PCAP-based partial reconfiguration controlled from Vitis.
-UART interface for model selection and classification results.
+| Step | Description |
+|---|---|
+| **IMU Initialization** | The FPGA configures the IMU through SPI. |
+| **Sensor Acquisition** | Accelerometer and gyroscope registers are read sequentially. |
+| **Data Assembly** | Consecutive 8-bit values are combined into six signed 16-bit sensor measurements. |
+| **Digital Filtering** | Measurements are processed using the selected FIR, IIR, or bypass mode. |
+| **Gesture Recording** | The windowing controller captures approximately three seconds of sensor data. |
+| **Memory Storage** | Measurements are stored sequentially in BRAM as 32-bit words. |
+| **Recording Completion** | The FPGA signals the Processing System through AXI GPIO. |
+| **Hardware Inference** | The processor starts the currently loaded CNN or SNN accelerator. |
+| **Classification** | The accelerator processes the recorded measurements and produces a predicted gesture class. |
+| **Result Output** | The processor retrieves the prediction and transmits it over UART. |
+| **Dynamic Reconfiguration** | When requested, the processor replaces the accelerator using DFX and PCAP. |
+
+Features:
+
+| Feature | Description |
+|---|---|
+| **Six-Axis IMU Acquisition** | FPGA-based acquisition of accelerometer and gyroscope measurements over SPI. |
+| **Custom VHDL Modules** | Dedicated hardware modules for sensor communication and register sequencing. |
+| **Configurable Digital Filtering** | Selectable FIR, IIR, and bypass filtering modes. |
+| **Gesture Recording** | Fixed-duration data acquisition with BRAM buffering. |
+| **AXI Communication** | AXI-based communication between the Processing System and Programmable Logic. |
+| **Hardware Acceleration** | CNN and SNN inference implemented in hardware accelerators. |
+| **Dynamic Function eXchange (DFX)** | Runtime switching between neural-network architectures. |
+| **Partial Reconfiguration** | PCAP-based partial reconfiguration controlled through Vitis. |
+| **UART Interface** | UART communication for model selection and classification results. |
