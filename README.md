@@ -132,3 +132,62 @@ Features:
 | **Dynamic Function eXchange (DFX)** | Runtime switching between neural-network architectures. |
 | **Partial Reconfiguration** | PCAP-based partial reconfiguration controlled through Vitis. |
 | **UART Interface** | UART communication for model selection and classification results. |
+
+
+## Additional Implementation: Custom Spartan-7 FPGA PCB (SNN Only)
+
+Alongside the PYNQ-Z2 DFX implementation, the project includes a smaller, custom-designed FPGA PCB based on the Spartan-7 XC7S6 FPGA. This version demonstrates how the same IMU gesture-recognition task can be implemented on a resource-constrained FPGA without a Zynq Processing System. Instead of supporting runtime switching between CNN and SNN, the PCB runs a single SNN accelerator with a fixed IIR filtering path. It is a separate implementation on a different PCB, not a DFX reconfigurable module.
+
+![windomwing_And_bram_ctrl_blocks_vivado](SNN/Vivado_SNN_PCB.png)
+
+Figure 6: Custom Spartan-7 PCB implementation with SPI acquisition, IIR filtering, gesture buffering, SNN inference, and UART output.
+
+### Hardware and Sensor Configuration
+
+- FPGA: Spartan-7 XC7S6, with approximately 3,750 LUTs, 5 BRAM tiles, and 10 DSP slices.
+- Board clock: 12 MHz.
+- IMU: LSM6DS3TR-C, providing three accelerometer and three gyroscope channels over SPI.
+- Sampling rate: 104 Hz, with a recording window of approximately 3 seconds (310 samples per channel for inference).
+- Accelerometer range: Configured to ±4 g to match the scale used for the training data.
+- Filter: Fourth-order IIR low-pass filter implemented as two biquad sections; no selectable FIR path is included.
+
+### FPGA-Only Dataflow
+
+Unlike the PYNQ-Z2, the XC7S6 does not contain an ARM processor. The complete workflow is therefore controlled by programmable logic:
+
+1. The FPGA initializes and reads the IMU over SPI.
+2. The incoming six-axis measurements are processed by the IIR filter.
+3. Pressing the acquisition button starts the approximately three-second recording window.
+4. The filtered samples are packed into BRAM for the SNN input window.
+5. When the window is complete, hardware control logic starts the SNN accelerator.
+6. The predicted gesture class is transmitted to the PC over UART.
+
+There is no PS–PL transfer, Vitis runtime, AXI-controlled partial reconfiguration, or CNN/SNN model selection in this standalone PCB version.
+
+### Resource-Constrained SNN Implementation
+
+The XC7S6 implementation was adapted to fit the limited available logic, memory, and DSP resources. In particular:
+
+- The SNN computation loops are implemented without pipelining or loop unrolling to reduce parallel hardware usage.
+- The input window and second fully connected layer (`fc2`) weights are placed in LUTRAM.
+- Two signed 16-bit IMU samples are packed into each 32-bit BRAM word. For 310 samples across six channels, this corresponds to 930 words, rather than one 32-bit word per individual sample.
+- Input normalization is implemented inside the accelerator using fixed-point multiplication and shifting.
+- The IIR filtering implementation shares one multiplier across the six axes to reduce arithmetic resource use.
+
+The deployed SNN retains the sequential processing approach of the PYNQ version, with 310 input time steps and a 6–64–32–5 fully connected LIF-based classification architecture. The trained weights and normalization parameters are converted to fixed-point representations for FPGA inference. The hardware optimization primarily changes the implementation and storage strategy rather than introducing a second model architecture.
+
+### Relationship to the PYNQ-Z2 Design
+
+| Feature | PYNQ-Z2 DFX Version | Custom XC7S6 PCB Version |
+|---|---|---|
+| Processing platform | Zynq PS + PL | Spartan-7 PL only |
+| Clock | 125 MHz | 12 MHz |
+| IMU | LSM6DSO32 | LSM6DS3TR-C |
+| Neural networks | CNN and SNN | SNN only |
+| Filtering | FIR, IIR, or bypass | IIR only |
+| Model switching | Runtime DFX | Not supported |
+| Inference control | ARM application through AXI | FPGA logic |
+| Recording storage | BRAM through memory infrastructure | Packed 16-bit samples in BRAM |
+| Output | PS UART message | One-byte UART classification |
+
+The PYNQ-Z2 version is intended to compare alternative neural-network accelerators within a shared DFX architecture. The custom PCB version instead tests whether the SNN-based recognition pipeline can be implemented as a standalone, low-resource FPGA system. Recognition accuracy, inference latency, and resource utilization should be compared using the same evaluation recordings and clearly distinguished measurement boundaries.
