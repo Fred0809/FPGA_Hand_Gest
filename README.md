@@ -1,14 +1,5 @@
 # FPGA-Accelerated Hand-Gesture Recognition Using IMU Data: Comparing CNNs and SNNs
 
-Project team:
-
-- Mathias Rønne ( [Mrej112](https://github.com/Mrej112) )
-- Søren Stückler ( [sorenstuckler](https://github.com/sorenstuckler) )
-- Jakub Rewak ( [Fred0809](https://github.com/Fred0809) )
-- Ioannis Zagkas ( [Trixompalas](https://github.com/Trixompalas) )
-- 
-- 
-
 ## Project Overview
 
 This project implements a hardware-accelerated gesture recognition system on a Xilinx Zynq SoC, combining IMU-based motion sensing, digital signal processing, and neural-network inference using Dynamic Function eXchange (DFX). The system acquires six-axis motion data from an IMU, processes the measurements using configurable digital filters, and stores fixed-length recordings in Block RAM (BRAM). The collected data is subsequently processed by a hardware neural-network accelerator to classify the recorded gesture. The main feature of the project is the use of DFX to dynamically switch between Convolutional Neural Network (CNN) and Spiking Neural Network (SNN) accelerators. Both implementations share the same reconfigurable partition within the FPGA, allowing the neural-network architecture to be changed at runtime without reconfiguring the entire programmable logic. The design combines custom VHDL modules, AXI-based communication, FPGA memory infrastructure, and a C application running on the Zynq Processing System (PS).
