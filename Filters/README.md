@@ -4,7 +4,7 @@ IMU data size: 310
 
 ## Different IMU used
 
-Remember that the IMU on both the PYNQ board and Brian board are different and they both have their own integrated filter!!! Both PYNQ and PCB IMU use their own lowpass filter by default without any way to fully disable it so that has to be taken into consideration for the created filters.  
+Remember that the IMU on both the PYNQ board and PCB board are different and they both have their own integrated filter!!! Both PYNQ and PCB IMU use their own lowpass filter by default without any way to fully disable it so that has to be taken into consideration for the created filters.  
 
 ### PCB IMU board Filter:
 LPF2_XL_EN and LPF1_BW_SEL are both set to 0. HPCF isn’t used Bandwidth is ODR/2. Image to the right shows the ODR filter. We are using ODR 0100 as the sampling rate is 104 Hz so bandwidth is 104 Hz/2=52 Hz.  
