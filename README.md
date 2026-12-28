@@ -1,5 +1,18 @@
 # FPGA-Accelerated Hand-Gesture Recognition Using IMU Data: Comparing CNNs and SNNs
 
+Project team:
+
+- Mathias Rønne ( [Mrej112](https://github.com/Mrej112) )
+
+- Søren Stückler ( [sorenstuckler](https://github.com/sorenstuckler) )
+
+- Jakub Rewak ( [Fred0809](https://github.com/Fred0809) )
+
+- Ioannis Zagkas ( [Trixompalas](https://github.com/Trixompalas) )
+
+- 
+
+
 ## Project Overview
 
 This project implements a hardware-accelerated gesture recognition system on a Xilinx Zynq SoC, combining IMU-based motion sensing, digital signal processing, and neural-network inference using Dynamic Function eXchange (DFX).
