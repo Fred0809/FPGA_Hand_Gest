@@ -3,15 +3,11 @@
 Project team:
 
 - Mathias Rønne ( [Mrej112](https://github.com/Mrej112) )
-
 - Søren Stückler ( [sorenstuckler](https://github.com/sorenstuckler) )
-
 - Jakub Rewak ( [Fred0809](https://github.com/Fred0809) )
-
 - Ioannis Zagkas ( [Trixompalas](https://github.com/Trixompalas) )
-
 - 
-
+- 
 
 ## Project Overview
 
@@ -23,33 +19,27 @@ The main feature of the project is the use of DFX to dynamically switch between 
 
 The design combines custom VHDL modules, AXI-based communication, FPGA memory infrastructure, and a C application running on the Zynq Processing System (PS).
 
-[IMAGE 1: Insert a screenshot of the complete Vivado block design here.]
+![IMU bandwidth and configuration tables](DFX/Vivado_CNN_SNN_DFX_PYNQ.png)
 
 Figure 1: Top-level Vivado block design showing the IMU acquisition pipeline, memory infrastructure, Processing System, and DFX reconfigurable partition.
 
 ## System Architecture
 
 The design is divided into two main parts:
-
-Static Region: Contains the IMU communication interface, digital filtering, windowing logic, BRAM storage infrastructure, AXI interconnects, and DFX management components.
+- Static Region: Contains the IMU communication interface, digital filtering, windowing logic, BRAM storage infrastructure, AXI interconnects, and DFX management components.
 Reconfigurable Partition (RP): Contains the hardware neural-network accelerator, which can be dynamically replaced with either a CNN or SNN implementation.
+- The Zynq Processing System coordinates inference execution, monitors hardware status signals, handles UART communication, and manages partial reconfiguration.
 
-The Zynq Processing System coordinates inference execution, monitors hardware status signals, handles UART communication, and manages partial reconfiguration.
 
-1. IMU Data Acquisition
+### 1. IMU Data Acquisition
 
-The IMU controller is implemented using custom VHDL modules and communicates with the sensor through an SPI interface.
+The IMU controller is implemented using custom VHDL modules and communicates with the sensor through an SPI interface. The acquisition process consists of:
+- Addr_Counter generates a sequence of register indices.
+- Addr_ctrl translates these indices into the corresponding accelerometer and gyroscope register addresses.
+- spi_ctrl performs SPI transactions, including initial sensor configuration and subsequent register reads.
+- concat_nibbles combines consecutive 8-bit register values into signed 16-bit measurements.
 
-The acquisition process consists of:
-
-Addr_Counter generates a sequence of register indices.
-Addr_ctrl translates these indices into the corresponding accelerometer and gyroscope register addresses.
-spi_ctrl performs SPI transactions, including initial sensor configuration and subsequent register reads.
-concat_nibbles combines consecutive 8-bit register values into signed 16-bit measurements.
-
-The controller sequentially acquires acceleration and angular velocity measurements along the X, Y, and Z axes, producing six independent sensor channels.
-
-The acquisition logic is designed for a sampling frequency of approximately 104 Hz.
+The controller sequentially acquires acceleration and angular velocity measurements along the X, Y, and Z axes, producing six independent sensor channels. The acquisition logic is designed for a sampling frequency of approximately 104 Hz.
 
 [IMAGE 2: Insert the expanded IMU_controller and Address_handler block diagrams here.]
 
