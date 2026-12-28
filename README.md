@@ -41,41 +41,27 @@ The IMU controller is implemented using custom VHDL modules and communicates wit
 
 The controller sequentially acquires acceleration and angular velocity measurements along the X, Y, and Z axes, producing six independent sensor channels. The acquisition logic is designed for a sampling frequency of approximately 104 Hz.
 
-[IMAGE 2: Insert the expanded IMU_controller and Address_handler block diagrams here.]
+![IMU_spi_blocks_vivado](DFX/imu_spi_blocks.png)
 
 Figure 2: Internal structure of the IMU acquisition controller and register-address generation logic.
 
-2. Digital Signal Processing
+### 2. Digital Signal Processing
 
 The acquired measurements are passed through the custom imu_filter_stream module, which supports three filtering modes:
+- FIR: A 32-tap finite impulse response low-pass filter.
+- IIR: A cascaded two-biquad infinite impulse response filter.
+- Bypass: Unfiltered sensor measurements.
 
-FIR: A 32-tap finite impulse response low-pass filter.
-IIR: A cascaded two-biquad infinite impulse response filter.
-Bypass: Unfiltered sensor measurements.
+Both filtering implementations use fixed-point arithmetic and pipelined multiplication to reduce hardware resource requirements and support high-frequency operation. Separate filter histories are maintained for each sensor channel, while the arithmetic engines are shared between channels. The module also synchronizes and delays the associated ready and register-address signals to ensure that each filtered measurement remains correctly associated with its channel.
 
-Both filtering implementations use fixed-point arithmetic and pipelined multiplication to reduce hardware resource requirements and support high-frequency operation.
+### 3. Windowing and Data Storage
 
-Separate filter histories are maintained for each sensor channel, while the arithmetic engines are shared between channels.
+The windowing_control module manages the acquisition of fixed-duration gesture recordings. A recording is initiated through an external trigger, after which the windowing state machine waits for the beginning of a complete six-axis measurement sequence. Once recording begins, sensor measurements are forwarded to the BRAM storage infrastructure for approximately 3 seconds. At the intended sampling frequency of 104 Hz, each recording contains approximately:
+- 312 samples per sensor axis.
+- 6 sensor channels.
+- 1872 individual 16-bit measurements.
 
-The module also synchronizes and delays the associated ready and register-address signals to ensure that each filtered measurement remains correctly associated with its channel.
-
-3. Windowing and Data Storage
-
-The windowing_control module manages the acquisition of fixed-duration gesture recordings.
-
-A recording is initiated through an external trigger, after which the windowing state machine waits for the beginning of a complete six-axis measurement sequence.
-
-Once recording begins, sensor measurements are forwarded to the BRAM storage infrastructure for approximately 3 seconds.
-
-At the intended sampling frequency of 104 Hz, each recording contains approximately:
-
-312 samples per sensor axis.
-6 sensor channels.
-1872 individual 16-bit measurements.
-
-The bram_fpga_driver prepares measurements for storage by converting 16-bit sensor values into 32-bit data words and generating byte-aligned memory addresses.
-
-Once the recording window finishes, the window_done signal is asserted and made available to the Processing System through AXI GPIO.
+The bram_fpga_driver prepares measurements for storage by converting 16-bit sensor values into 32-bit data words and generating byte-aligned memory addresses. Once the recording window finishes, the window_done signal is asserted and made available to the Processing System through AXI GPIO.
 
 [IMAGE 3: Insert the expanded windowing_control and bram_driver block diagrams here.]
 
