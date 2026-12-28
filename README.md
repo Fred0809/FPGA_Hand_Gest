@@ -46,6 +46,8 @@ The acquired measurements are passed through the custom `imu_filter_stream` modu
 
 Both filtering implementations use fixed-point arithmetic and pipelined multiplication to reduce hardware resource requirements and support high throughput operation. Separate filter histories are maintained for each sensor channel, while the arithmetic engines are shared between channels. The module also synchronizes and delays the associated ready and register-address signals to ensure that each filtered measurement remains correctly associated with its channel.
 
+Detailed filter design procedure is described [here](Filters/).
+
 ### 3. Windowing and Data Storage
 
 The `windowing_control` module manages the acquisition of fixed-duration gesture recordings. A recording is initiated through an external trigger, after which the windowing state machine waits for the beginning of a complete six-axis measurement sequence. Once recording begins, sensor measurements are forwarded to the BRAM storage infrastructure for approximately 3 seconds. At the intended sampling frequency of 104 Hz, each recording contains approximately:
