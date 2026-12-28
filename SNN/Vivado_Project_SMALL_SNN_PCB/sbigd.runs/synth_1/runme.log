@@ -1,0 +1,46 @@
+
+*** Running vivado
+    with args -log design_1_wrapper.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_wrapper.tcl
+
+
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 02-sep-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Wed Dec 16 14:38:02 2026
+# Process ID         : 14168
+# Current directory  : E:/sbigd/sbigd.runs/synth_1
+# Command line       : vivado.exe -log design_1_wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_wrapper.tcl
+# Log file           : E:/sbigd/sbigd.runs/synth_1/design_1_wrapper.vds
+# Journal file       : E:/sbigd/sbigd.runs/synth_1\vivado.jou
+# Running On         : Krusty_Krab
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : AMD Ryzen 5 40 with Radeon Graphics            
+# CPU Frequency      : 2795 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 8
+# Host memory        : 16407 MB
+# Swap memory        : 9795 MB
+# Total Virtual      : 26202 MB
+# Available Virtual  : 5263 MB
+#-----------------------------------------------------------
+
+****** Vivado v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Wed Dec 16 14:38:02 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source design_1_wrapper.tcl -notrace
+create_project: Time (s): cpu = 00:00:16 ; elapsed = 00:00:10 . Memory (MB): peak = 613.363 ; gain = 270.035
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/zagka/Desktop/Mini_project_embedded/Pls_work/PCB_SNN/PCB_SNN/hls/impl/ip'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/1st_semester/EMBEDDED_SYSTEMS/2026.1/Vivado/data/ip'.
+Command: read_checkpoint -auto_incremental -incremental E:/sbigd/sbigd.srcs/utils_1/imports/synth_1/design_1_wrapper.dcp
+ERROR: [Vivado 12-29181] Your current selected license is "BASIC". This license doesn't cover the feature you selected. See the Vivado Licensing page for what features are supported in each tier and how to get the right license based on your requirements.
+INFO: [Common 17-206] Exiting Vivado at Wed Dec 16 14:38:19 2026...

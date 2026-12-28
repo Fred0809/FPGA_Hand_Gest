@@ -1,0 +1,252 @@
+<xilinx:hls_fe_msgs>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="fc_layers.cpp:10:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="hwfc_layer1" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=sum_arr type=complete" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="fc_layers.cpp:11:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="hwfc_layer1" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=weights type=cyclic factor=5" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="fc_layers.cpp:18:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="hwfc_layer1" ARG_PragmaIsValid="1" ARG_PragmaOptions="factor = 5" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="fc_layers.cpp:24:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="hwfc_layer1" ARG_PragmaIsValid="1" ARG_PragmaOptions="factor = 5" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="fc_layers.cpp:47:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="fc_nn_inference" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="fc_layers.cpp:48:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="fc_nn_inference" ARG_PragmaIsValid="1" ARG_PragmaType="dataflow" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="fc_layers.cpp:51:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="fc_nn_inference" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=temp_output depth=2" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="conv_layers.cpp:14:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="hwconv_layer1" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=kernel type=rom_1p impl=lutram" ARG_PragmaType="bind_storage" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="conv_layers.cpp:18:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="hwconv_layer1" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="conv_layers.cpp:19:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="hwconv_layer1" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="conv_layers.cpp:23:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="hwconv_layer1" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="conv_layers.cpp:24:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="hwconv_layer1" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="conv_layers.cpp:29:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="hwconv_layer1" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="conv_layers.cpp:30:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="hwconv_layer1" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="conv_layers.cpp:33:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="hwconv_layer1" ARG_PragmaIsValid="1" ARG_PragmaOptions="II = 1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="conv_layers.cpp:59:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="hwconv_layer2" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=line_buffer type=complete dim=2" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="conv_layers.cpp:65:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="hwconv_layer2" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="conv_layers.cpp:69:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="hwconv_layer2" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="conv_layers.cpp:72:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="hwconv_layer2" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="conv_layers.cpp:90:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="hwconv_layer2" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="conv_layers.cpp:94:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="hwconv_layer2" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=2" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="conv_layers.cpp:100:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="hwconv_layer2" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=prod op=mul impl=dsp latency=4" ARG_PragmaType="bind_op" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="conv_layers.cpp:121:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="hwconv_layer3" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=line_buffer type=complete dim=2" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="conv_layers.cpp:126:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="hwconv_layer3" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="conv_layers.cpp:132:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="hwconv_layer3" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="conv_layers.cpp:150:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="hwconv_layer3" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="conv_layers.cpp:179:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="hwconv_layer4" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=line_buffer type=complete dim=2" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="conv_layers.cpp:189:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="hwconv_layer4" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="conv_layers.cpp:232:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="hwconv_layer5" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=line_buffer type=complete dim=2" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="conv_layers.cpp:237:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="hwconv_layer5" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="conv_layers.cpp:243:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="hwconv_layer5" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="conv_layers.cpp:261:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="hwconv_layer5" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="conv_layers.cpp:284:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="conv_to_fc" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="conv_layers.cpp:285:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="conv_to_fc" ARG_PragmaIsValid="1" ARG_PragmaType="dataflow" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="conv_layers.cpp:294:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="conv_to_fc" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=temp_over_0 depth=2" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="conv_layers.cpp:295:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="conv_to_fc" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=temp_over_1 depth=2" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="conv_layers.cpp:296:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="conv_to_fc" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=temp_over_2 depth=2" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="conv_layers.cpp:297:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="conv_to_fc" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=temp_over_3 depth=2" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="main_gestures.cpp:5:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="cnn_1d" ARG_PragmaIsValid="1" ARG_PragmaType="dataflow" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="main_gestures.cpp:8:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="cnn_1d" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=output_flatten depth=4" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="directive:1:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="directive" ARG_PragmaFunction="gesture_detect" ARG_PragmaIsValid="1" ARG_PragmaOptions="name=gesture_detect" ARG_PragmaType="top" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="main_gestures.cpp:16:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gesture_detect" ARG_PragmaIsValid="1" ARG_PragmaOptions="m_axi port=input_imu_data offset=off bundle=gesture_mem depth=(310*6)" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="main_gestures.cpp:18:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gesture_detect" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=pred_out bundle=CNN_CTRL" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="main_gestures.cpp:19:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gesture_detect" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=return bundle=CNN_CTRL" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="main_gestures.cpp:28:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gesture_detect" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-273" msg_severity="WARNING" msg_loc="fc_layers.cpp:46:0" msg_body="In function 'fc_nn_inference(hls::stream&lt;ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt;, 0&gt;&amp;, int volatile*)', Pragma conflict happens on 'INLINE' and DATAFLOW pragmas: Inline into dataflow region may break the canonical form">
+        <args Function="fc_nn_inference(hls::stream&lt;ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt;, 0&gt;&amp;, int volatile*)" Function-DebugLoc="File fc_layers.cpp Line 46 Column 0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-273" msg_severity="WARNING" msg_loc="conv_layers.cpp:283:0" msg_body="In function 'conv_to_fc(ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; (*) [310], hls::stream&lt;ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt;, 0&gt;&amp;)', Pragma conflict happens on 'INLINE' and DATAFLOW pragmas: Inline into dataflow region may break the canonical form">
+        <args Function="conv_to_fc(ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; (*) [310], hls::stream&lt;ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt;, 0&gt;&amp;)" Function-DebugLoc="File conv_layers.cpp Line 283 Column 0"/>
+    </msg>
+    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="main_gestures.cpp:10:2" msg_body="Inlining function 'conv_to_fc(ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; (*) [310], hls::stream&lt;ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt;, 0&gt;&amp;)' into 'cnn_1d(ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; (*) [310], int volatile*)'">
+        <args Callee="conv_to_fc(ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; (*) [310], hls::stream&lt;ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt;, 0&gt;&amp;)" Callee-DebugLoc="File conv_layers.cpp Line 283 Column 0" Caller="cnn_1d(ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; (*) [310], int volatile*)" Caller-DebugLoc="File main_gestures.cpp Line 4 Column 0"/>
+    </msg>
+    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="main_gestures.cpp:11:5" msg_body="Inlining function 'fc_nn_inference(hls::stream&lt;ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt;, 0&gt;&amp;, int volatile*)' into 'cnn_1d(ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; (*) [310], int volatile*)'">
+        <args Callee="fc_nn_inference(hls::stream&lt;ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt;, 0&gt;&amp;, int volatile*)" Callee-DebugLoc="File fc_layers.cpp Line 46 Column 0" Caller="cnn_1d(ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; (*) [310], int volatile*)" Caller-DebugLoc="File main_gestures.cpp Line 4 Column 0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-359" msg_severity="INFO" msg_loc="fc_layers.cpp:8:0" msg_body="Unrolling loop 'lp_fc1_3' (fc_layers.cpp:22:12) in function 'hwfc_layer1': changing partial unrolling into complete unrolling since the unrolling factor (=5) is no less than the loop trip count (=5).">
+        <args Factor="5" LoopLoc="fc_layers.cpp:22:12" LoopName="lp_fc1_3" TripCount="5"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="fc_layers.cpp:8:0" msg_body="Unrolling loop 'lp_fc1_3' (fc_layers.cpp:22:12) in function 'hwfc_layer1' completely with a factor of 5">
+        <args Factor="5" LoopLoc="fc_layers.cpp:22:12" LoopName="lp_fc1_3"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-359" msg_severity="INFO" msg_loc="fc_layers.cpp:8:0" msg_body="Unrolling loop 'lp_fc1_2' (fc_layers.cpp:16:13) in function 'hwfc_layer1': changing partial unrolling into complete unrolling since the unrolling factor (=5) is no less than the loop trip count (=5).">
+        <args Factor="5" LoopLoc="fc_layers.cpp:16:13" LoopName="lp_fc1_2" TripCount="5"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="fc_layers.cpp:8:0" msg_body="Unrolling loop 'lp_fc1_2' (fc_layers.cpp:16:13) in function 'hwfc_layer1' completely with a factor of 5">
+        <args Factor="5" LoopLoc="fc_layers.cpp:16:13" LoopName="lp_fc1_2"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="conv_layers.cpp:177:0" msg_body="Unrolling loop 'lp_cnv4_lb_st' (conv_layers.cpp:187:28) in function 'hwconv_layer4' completely with a factor of 8">
+        <args Factor="8" LoopLoc="conv_layers.cpp:187:28" LoopName="lp_cnv4_lb_st"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="conv_layers.cpp:54:0" msg_body="Unrolling loop 'lp_cnv2_lb_st' (conv_layers.cpp:70:17) in function 'hwconv_layer2' completely with a factor of 4">
+        <args Factor="4" LoopLoc="conv_layers.cpp:70:17" LoopName="lp_cnv2_lb_st"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-464" msg_severity="WARNING" msg_loc="main_gestures.cpp:15:0" msg_body="Skipping array undecay on variable length array 'pred_out'.">
+        <args ArrayName="pred_out"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="./fc_layers.hpp:17:0" msg_body="Applying array_partition to '_ZN7weightsL14layer1_weightsE': Complete partitioning on dimension 1.">
+        <args Dim="1" Mode="Complete" UOName="_ZN7weightsL14layer1_weightsE"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="conv_layers.cpp:58:12" msg_body="Applying array_partition to 'line_buffer': Complete partitioning on dimension 2.">
+        <args Dim="2" Mode="Complete" UOName="line_buffer"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="conv_layers.cpp:120:12" msg_body="Applying array_partition to 'line_buffer': Complete partitioning on dimension 2.">
+        <args Dim="2" Mode="Complete" UOName="line_buffer"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="conv_layers.cpp:178:12" msg_body="Applying array_partition to 'line_buffer': Complete partitioning on dimension 2.">
+        <args Dim="2" Mode="Complete" UOName="line_buffer"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="conv_layers.cpp:231:12" msg_body="Applying array_partition to 'line_buffer': Complete partitioning on dimension 2.">
+        <args Dim="2" Mode="Complete" UOName="line_buffer"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="fc_layers.cpp:9:9" msg_body="Applying array_partition to 'sum_arr': Complete partitioning on dimension 1.">
+        <args Dim="1" Mode="Complete" UOName="sum_arr"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="conv_layers.cpp:208:29" msg_body="Loop 'lp_cnv4_kd' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="lp_cnv4_kd"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="conv_layers.cpp:177:0" msg_body="Unrolling loop 'lp_cnv4_kd' (conv_layers.cpp:208:29) in function 'hwconv_layer4' completely with a factor of 5">
+        <args Factor="5" LoopLoc="conv_layers.cpp:208:29" LoopName="lp_cnv4_kd"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-449" msg_severity="INFO" msg_loc="./conv_layers.hpp:46:0" msg_body="Automatically partitioning array '_ZN12conv_weightsL14layer5_weightsE' dimension 3 completely based on constant index.">
+        <args Dim="3" Value="_ZN12conv_weightsL14layer5_weightsE"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-449" msg_severity="INFO" msg_loc="./conv_layers.hpp:42:0" msg_body="Automatically partitioning array '_ZN12conv_weightsL14layer4_weightsE' dimension 2 completely based on constant index.">
+        <args Dim="2" Value="_ZN12conv_weightsL14layer4_weightsE"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-449" msg_severity="INFO" msg_loc="./conv_layers.hpp:42:0" msg_body="Automatically partitioning array '_ZN12conv_weightsL14layer4_weightsE' dimension 3 completely based on constant index.">
+        <args Dim="3" Value="_ZN12conv_weightsL14layer4_weightsE"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-449" msg_severity="INFO" msg_loc="./conv_layers.hpp:34:0" msg_body="Automatically partitioning array '_ZN12conv_weightsL14layer3_weightsE' dimension 3 completely based on constant index.">
+        <args Dim="3" Value="_ZN12conv_weightsL14layer3_weightsE"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-449" msg_severity="INFO" msg_loc="./conv_layers.hpp:30:0" msg_body="Automatically partitioning array '_ZN12conv_weightsL14layer2_weightsE' dimension 2 completely based on constant index.">
+        <args Dim="2" Value="_ZN12conv_weightsL14layer2_weightsE"/>
+    </msg>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="./conv_layers.hpp:30:0" msg_body="array_partition dim=2 type=complete  variable=_ZN12conv_weightsL14layer2_weightsE 1 gesture_detect ./conv_layers.hpp:30:0 conv_weights::layer2_weights">
+        <args PragmaFunction="gesture_detect" PragmaIsAuto="1" PragmaOptions="dim=2 type=complete  variable=_ZN12conv_weightsL14layer2_weightsE" PragmaType="array_partition" VarName="conv_weights::layer2_weights" varLoc="./conv_layers.hpp:30:0"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-270" msg_severity="INFO" msg_loc="./conv_layers.hpp:30:0" msg_body="Inferring pragma 'array_partition type=complete dim=2' for array 'conv_weights::layer2_weights' due to pipeline pragma">
+        <args Dim="2" Mode="complete" Name="conv_weights::layer2_weights" PragmaType="array_partition"/>
+    </msg>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="./conv_layers.hpp:34:0" msg_body="array_partition dim=3 type=complete  variable=_ZN12conv_weightsL14layer3_weightsE 1 gesture_detect ./conv_layers.hpp:34:0 conv_weights::layer3_weights">
+        <args PragmaFunction="gesture_detect" PragmaIsAuto="1" PragmaOptions="dim=3 type=complete  variable=_ZN12conv_weightsL14layer3_weightsE" PragmaType="array_partition" VarName="conv_weights::layer3_weights" varLoc="./conv_layers.hpp:34:0"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-270" msg_severity="INFO" msg_loc="./conv_layers.hpp:34:0" msg_body="Inferring pragma 'array_partition type=complete dim=3' for array 'conv_weights::layer3_weights' due to pipeline pragma">
+        <args Dim="3" Mode="complete" Name="conv_weights::layer3_weights" PragmaType="array_partition"/>
+    </msg>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="./conv_layers.hpp:42:0" msg_body="array_partition dim=3 type=complete  variable=_ZN12conv_weightsL14layer4_weightsE 1 gesture_detect ./conv_layers.hpp:42:0 conv_weights::layer4_weights">
+        <args PragmaFunction="gesture_detect" PragmaIsAuto="1" PragmaOptions="dim=3 type=complete  variable=_ZN12conv_weightsL14layer4_weightsE" PragmaType="array_partition" VarName="conv_weights::layer4_weights" varLoc="./conv_layers.hpp:42:0"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-270" msg_severity="INFO" msg_loc="./conv_layers.hpp:42:0" msg_body="Inferring pragma 'array_partition type=complete dim=3' for array 'conv_weights::layer4_weights' due to pipeline pragma">
+        <args Dim="3" Mode="complete" Name="conv_weights::layer4_weights" PragmaType="array_partition"/>
+    </msg>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="./conv_layers.hpp:42:0" msg_body="array_partition dim=2 type=complete  variable=_ZN12conv_weightsL14layer4_weightsE 1 gesture_detect ./conv_layers.hpp:42:0 conv_weights::layer4_weights">
+        <args PragmaFunction="gesture_detect" PragmaIsAuto="1" PragmaOptions="dim=2 type=complete  variable=_ZN12conv_weightsL14layer4_weightsE" PragmaType="array_partition" VarName="conv_weights::layer4_weights" varLoc="./conv_layers.hpp:42:0"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-270" msg_severity="INFO" msg_loc="./conv_layers.hpp:42:0" msg_body="Inferring pragma 'array_partition type=complete dim=2' for array 'conv_weights::layer4_weights' due to pipeline pragma">
+        <args Dim="2" Mode="complete" Name="conv_weights::layer4_weights" PragmaType="array_partition"/>
+    </msg>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="./conv_layers.hpp:46:0" msg_body="array_partition dim=3 type=complete  variable=_ZN12conv_weightsL14layer5_weightsE 1 gesture_detect ./conv_layers.hpp:46:0 conv_weights::layer5_weights">
+        <args PragmaFunction="gesture_detect" PragmaIsAuto="1" PragmaOptions="dim=3 type=complete  variable=_ZN12conv_weightsL14layer5_weightsE" PragmaType="array_partition" VarName="conv_weights::layer5_weights" varLoc="./conv_layers.hpp:46:0"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-270" msg_severity="INFO" msg_loc="./conv_layers.hpp:46:0" msg_body="Inferring pragma 'array_partition type=complete dim=3' for array 'conv_weights::layer5_weights' due to pipeline pragma">
+        <args Dim="3" Mode="complete" Name="conv_weights::layer5_weights" PragmaType="array_partition"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="./conv_layers.hpp:46:0" msg_body="Applying array_partition to '_ZN12conv_weightsL14layer5_weightsE': Complete partitioning on dimension 3.">
+        <args Dim="3" Mode="Complete" UOName="_ZN12conv_weightsL14layer5_weightsE"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="./conv_layers.hpp:42:0" msg_body="Applying array_partition to '_ZN12conv_weightsL14layer4_weightsE': Complete partitioning on dimension 2. Complete partitioning on dimension 3.">
+        <args Dim="islist 2 3" Mode="islist Complete Complete" UOName="_ZN12conv_weightsL14layer4_weightsE"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="./conv_layers.hpp:34:0" msg_body="Applying array_partition to '_ZN12conv_weightsL14layer3_weightsE': Complete partitioning on dimension 3.">
+        <args Dim="3" Mode="Complete" UOName="_ZN12conv_weightsL14layer3_weightsE"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="./conv_layers.hpp:30:0" msg_body="Applying array_partition to '_ZN12conv_weightsL14layer2_weightsE': Complete partitioning on dimension 2.">
+        <args Dim="2" Mode="Complete" UOName="_ZN12conv_weightsL14layer2_weightsE"/>
+    </msg>
+</xilinx:hls_fe_msgs>
+

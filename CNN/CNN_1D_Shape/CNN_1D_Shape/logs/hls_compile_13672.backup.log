@@ -1,0 +1,59 @@
+  **** HLS Build v2025.1 6135595
+INFO: [HLS 200-2005] Using work_dir C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/CNN_1D_Shape 
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/CNN_1D_Shape/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/CNN_1D_Shape'.
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-2174] Applying component config ini file C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/hls_config.cfg
+INFO: [HLS 200-1465] Applying config ini 'syn.file=main_gestures.cpp' from C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/hls_config.cfg(8)
+INFO: [HLS 200-10] Adding design file 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/main_gestures.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=main_gestures.hpp' from C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/hls_config.cfg(9)
+INFO: [HLS 200-10] Adding design file 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/main_gestures.hpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=global_defs.hpp' from C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/hls_config.cfg(10)
+INFO: [HLS 200-10] Adding design file 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/global_defs.hpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=conv_layers.cpp' from C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/hls_config.cfg(11)
+INFO: [HLS 200-10] Adding design file 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/conv_layers.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=data_types.hpp' from C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/hls_config.cfg(12)
+INFO: [HLS 200-10] Adding design file 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/data_types.hpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=conv_layers.hpp' from C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/hls_config.cfg(13)
+INFO: [HLS 200-10] Adding design file 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/conv_layers.hpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=fc_layers.cpp' from C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/hls_config.cfg(14)
+INFO: [HLS 200-10] Adding design file 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/fc_layers.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=fc_layers.hpp' from C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/hls_config.cfg(15)
+INFO: [HLS 200-10] Adding design file 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/fc_layers.hpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=gestures_tb.cpp' from C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/hls_config.cfg(16)
+INFO: [HLS 200-10] Adding test bench file 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/gestures_tb.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.top=gesture_detect' from C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/hls_config.cfg(18)
+INFO: [HLS 200-1465] Applying config ini 'flow_target=vivado' from C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying config ini 'part=xc7z020clg400-1' from C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xc7z020-clg400-1'
+INFO: [HLS 200-1465] Applying config ini 'clock=8ns' from C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/hls_config.cfg(7)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 8ns.
+INFO: [HLS 200-1465] Applying config ini 'csim.clean=1' from C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/hls_config.cfg(17)
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/hls_config.cfg(5)
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/CNN_1D_Shape/vitis-comp.json
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 2 seconds. CPU system time: 4 seconds. Elapsed time: 9.236 seconds; current allocated memory: 163.113 MB.
+INFO: [HLS 200-10] Analyzing design file 'fc_layers.cpp' ... 
+INFO: [HLS 200-10] Analyzing design file 'conv_layers.cpp' ... 
+INFO: [HLS 200-10] Analyzing design file 'main_gestures.cpp' ... 
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 44.903 seconds; current allocated memory: 166.199 MB.
+INFO: [HLS 200-777] Using interface defaults for 'Vivado' flow target.
+INFO: [HLS 200-1995] There were 7,547 instructions in the design after the 'Compile/Link' phase of compilation. See the Design Size Report for more details (C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/CNN_1D_Shape/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 1,457 instructions in the design after the 'Unroll/Inline (step 1)' phase of compilation. See the Design Size Report for more details (C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/CNN_1D_Shape/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 830 instructions in the design after the 'Unroll/Inline (step 2)' phase of compilation. See the Design Size Report for more details (C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/CNN_1D_Shape/hls/syn/report/csynth_design_size.rpt:2)
+WARNING: [HLS 214-273] In function 'fc_nn_inference(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, int volatile*)', Pragma conflict happens on 'INLINE' and DATAFLOW pragmas: Inline into dataflow region may break the canonical form (fc_layers.cpp:46:0)
+WARNING: [HLS 214-273] In function 'conv_to_fc(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&)', Pragma conflict happens on 'INLINE' and DATAFLOW pragmas: Inline into dataflow region may break the canonical form (conv_layers.cpp:283:0)
+INFO: [HLS 214-131] Inlining function 'conv_to_fc(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&)' into 'cnn_1d(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], int volatile*)' (main_gestures.cpp:10:2)
+INFO: [HLS 214-131] Inlining function 'fc_nn_inference(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, int volatile*)' into 'cnn_1d(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], int volatile*)' (main_gestures.cpp:11:5)
+INFO: [HLS 214-359] Unrolling loop 'lp_fc1_3' (fc_layers.cpp:22:12) in function 'hwfc_layer1': changing partial unrolling into complete unrolling since the unrolling factor (=5) is no less than the loop trip count (=5). (fc_layers.cpp:8:0)
+INFO: [HLS 214-186] Unrolling loop 'lp_fc1_3' (fc_layers.cpp:22:12) in function 'hwfc_layer1' completely with a factor of 5 (fc_layers.cpp:8:0)
+INFO: [HLS 214-359] Unrolling loop 'lp_fc1_2' (fc_layers.cpp:16:13) in function 'hwfc_layer1': changing partial unrolling into complete unrolling since the unrolling factor (=5) is no less than the loop trip count (=5). (fc_layers.cpp:8:0)
+INFO: [HLS 214-186] Unrolling loop 'lp_fc1_2' (fc_layers.cpp:16:13) in function 'hwfc_layer1' completely with a factor of 5 (fc_layers.cpp:8:0)
+INFO: [HLS 214-186] Unrolling loop 'lp_cnv4_lb_st' (conv_layers.cpp:187:28) in function 'hwconv_layer4' completely with a factor of 8 (conv_layers.cpp:177:0)
+INFO: [HLS 214-186] Unrolling loop 'lp_cnv2_lb_st' (conv_layers.cpp:70:17) in function 'hwconv_layer2' completely with a factor of 4 (conv_layers.cpp:54:0)
+ERROR: [HLS 214-202] in function 'gesture_detect(ap_uint<32> const*, int volatile*)': The INTERFACE pragma cannot have s_axilite and direct/off maxi together. If you wish to use slave offset, pls use offset=slave for maxi instead, in 'gesture_detect(ap_uint<32> const*, int volatile*)' (main_gestures.cpp:16:9)
+ERROR: [HLS 200-1715] Encountered problem during source synthesis
+ERROR: Pre-synthesis failed.
+INFO: [HLS 200-112] Total CPU user time: 3 seconds. Total CPU system time: 4 seconds. Total elapsed time: 72.096 seconds; peak allocated memory: 167.629 MB.

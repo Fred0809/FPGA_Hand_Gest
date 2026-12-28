@@ -1,0 +1,25 @@
+C:\Xilinx_projects\hls_embedded_2\CNN_1D_Shape\CNN_1D_Shape\hls\.autopilot\db\main_gestures.pp.0.cpp:2271:5: warning: Added loop label VITIS_LOOP_676_1:   [xilinx-label-all-loops]
+    for (unsigned i = low; i != high+1; ++i) {
+    ^~~
+    VITIS_LOOP_676_1: 
+C:\Xilinx_projects\hls_embedded_2\CNN_1D_Shape\CNN_1D_Shape\hls\.autopilot\db\main_gestures.pp.0.cpp:2271:5: note: FIX-IT applied suggested code changes
+C:\Xilinx_projects\hls_embedded_2\CNN_1D_Shape\CNN_1D_Shape\hls\.autopilot\db\main_gestures.pp.0.cpp:2285:5: warning: Added loop label VITIS_LOOP_690_1:   [xilinx-label-all-loops]
+    for (unsigned i = low; i != high+1; ++i) {
+    ^~~
+    VITIS_LOOP_690_1: 
+C:\Xilinx_projects\hls_embedded_2\CNN_1D_Shape\CNN_1D_Shape\hls\.autopilot\db\main_gestures.pp.0.cpp:2285:5: note: FIX-IT applied suggested code changes
+C:\Xilinx_projects\hls_embedded_2\CNN_1D_Shape\CNN_1D_Shape\hls\.autopilot\db\main_gestures.pp.0.cpp:2299:5: warning: Added loop label VITIS_LOOP_704_1:   [xilinx-label-all-loops]
+    for (unsigned i = low; i != high+1; ++i) {
+    ^~~
+    VITIS_LOOP_704_1: 
+C:\Xilinx_projects\hls_embedded_2\CNN_1D_Shape\CNN_1D_Shape\hls\.autopilot\db\main_gestures.pp.0.cpp:2299:5: note: FIX-IT applied suggested code changes
+C:\Xilinx_projects\hls_embedded_2\CNN_1D_Shape\CNN_1D_Shape\hls\.autopilot\db\main_gestures.pp.0.cpp:4255:7: warning: Added loop label VITIS_LOOP_1248_1:   [xilinx-label-all-loops]
+      for (i = 0; i < __N - 1; ++i) {
+      ^~~
+      VITIS_LOOP_1248_1: 
+C:\Xilinx_projects\hls_embedded_2\CNN_1D_Shape\CNN_1D_Shape\hls\.autopilot\db\main_gestures.pp.0.cpp:4255:7: note: FIX-IT applied suggested code changes
+C:\Xilinx_projects\hls_embedded_2\CNN_1D_Shape\CNN_1D_Shape\hls\.autopilot\db\main_gestures.pp.0.cpp:9998:5: warning: Added loop label VITIS_LOOP_26_1:   [xilinx-label-all-loops]
+    for (int i = 0; i<(310*6); i++)
+    ^~~
+    VITIS_LOOP_26_1: 
+C:\Xilinx_projects\hls_embedded_2\CNN_1D_Shape\CNN_1D_Shape\hls\.autopilot\db\main_gestures.pp.0.cpp:9998:5: note: FIX-IT applied suggested code changes

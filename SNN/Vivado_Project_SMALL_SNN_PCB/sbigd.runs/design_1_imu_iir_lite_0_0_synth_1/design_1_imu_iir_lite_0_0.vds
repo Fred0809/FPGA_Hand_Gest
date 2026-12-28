@@ -1,0 +1,366 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Tue Dec 15 14:25:41 2026
+# Process ID         : 7860
+# Current directory  : C:/Xilinx_projects/vivado/sbigd/sbigd.runs/design_1_imu_iir_lite_0_0_synth_1
+# Command line       : vivado.exe -log design_1_imu_iir_lite_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_imu_iir_lite_0_0.tcl
+# Log file           : C:/Xilinx_projects/vivado/sbigd/sbigd.runs/design_1_imu_iir_lite_0_0_synth_1/design_1_imu_iir_lite_0_0.vds
+# Journal file       : C:/Xilinx_projects/vivado/sbigd/sbigd.runs/design_1_imu_iir_lite_0_0_synth_1\vivado.jou
+# Running On         : Karl_Acer_PC
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26300
+# Processor Detail   : 11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz
+# CPU Frequency      : 2803 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 8
+# Host memory        : 16948 MB
+# Swap memory        : 8977 MB
+# Total Virtual      : 25925 MB
+# Available Virtual  : 12418 MB
+#-----------------------------------------------------------
+source design_1_imu_iir_lite_0_0.tcl -notrace
+create_project: Time (s): cpu = 00:00:11 ; elapsed = 00:00:15 . Memory (MB): peak = 510.219 ; gain = 209.965
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Xilinx_projects/extra_ips/small_snn_ip'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/2025.1/Vivado/data/ip'.
+Command: synth_design -top design_1_imu_iir_lite_0_0 -part xc7s6ftgb196-2 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7s6'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7s6'
+INFO: [Device 21-403] Loading part xc7s6ftgb196-2
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 3604
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:10 ; elapsed = 00:00:14 . Memory (MB): peak = 1168.824 ; gain = 491.328
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'design_1_imu_iir_lite_0_0' [c:/Xilinx_projects/vivado/sbigd/sbigd.gen/sources_1/bd/design_1/ip/design_1_imu_iir_lite_0_0/synth/design_1_imu_iir_lite_0_0.vhd:70]
+	Parameter RST_ACTIVE_HIGH bound to: 1 - type: integer 
+	Parameter CAPTURE_DELAY bound to: 2 - type: integer 
+	Parameter OUT_DELAY bound to: 64 - type: integer 
+	Parameter BYPASS bound to: 0 - type: bool 
+INFO: [Synth 8-3491] module 'imu_iir_lite' declared at 'C:/Xilinx_projects/vivado/sbigd/sbigd.srcs/sources_1/imports/rtl/imu_iir_lite.vhd:34' bound to instance 'U0' of component 'imu_iir_lite' [c:/Xilinx_projects/vivado/sbigd/sbigd.gen/sources_1/bd/design_1/ip/design_1_imu_iir_lite_0_0/synth/design_1_imu_iir_lite_0_0.vhd:110]
+INFO: [Synth 8-638] synthesizing module 'imu_iir_lite' [C:/Xilinx_projects/vivado/sbigd/sbigd.srcs/sources_1/imports/rtl/imu_iir_lite.vhd:54]
+INFO: [Synth 8-256] done synthesizing module 'imu_iir_lite' (0#1) [C:/Xilinx_projects/vivado/sbigd/sbigd.srcs/sources_1/imports/rtl/imu_iir_lite.vhd:54]
+INFO: [Synth 8-256] done synthesizing module 'design_1_imu_iir_lite_0_0' (0#1) [c:/Xilinx_projects/vivado/sbigd/sbigd.gen/sources_1/bd/design_1/ip/design_1_imu_iir_lite_0_0/synth/design_1_imu_iir_lite_0_0.vhd:70]
+WARNING: [Synth 8-3936] Found unconnected internal register 'fall_sr_reg' and it is trimmed from '8' to '7' bits. [C:/Xilinx_projects/vivado/sbigd/sbigd.srcs/sources_1/imports/rtl/imu_iir_lite.vhd:136]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:14 ; elapsed = 00:00:19 . Memory (MB): peak = 1283.234 ; gain = 605.738
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:15 ; elapsed = 00:00:19 . Memory (MB): peak = 1283.234 ; gain = 605.738
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:15 ; elapsed = 00:00:19 . Memory (MB): peak = 1283.234 ; gain = 605.738
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.027 . Memory (MB): peak = 1283.234 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1370.625 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.091 . Memory (MB): peak = 1370.781 ; gain = 0.156
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:32 ; elapsed = 00:00:39 . Memory (MB): peak = 1370.781 ; gain = 693.285
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7s6ftgb196-2
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:32 ; elapsed = 00:00:39 . Memory (MB): peak = 1370.781 ; gain = 693.285
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:32 ; elapsed = 00:00:39 . Memory (MB): peak = 1370.781 ; gain = 693.285
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-3936] Found unconnected internal register 'fall_sr_reg' and it is trimmed from '7' to '6' bits. [C:/Xilinx_projects/vivado/sbigd/sbigd.srcs/sources_1/imports/rtl/imu_iir_lite.vhd:136]
+INFO: [Synth 8-802] inferred FSM for state register 'st_reg' in module 'imu_iir_lite'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  s_idle |                             0001 |                               00
+                  s_load |                             0010 |                               01
+                   s_mac |                             0100 |                               10
+                   s_upd |                             1000 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'st_reg' using encoding 'one-hot' in module 'imu_iir_lite'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:33 ; elapsed = 00:00:40 . Memory (MB): peak = 1370.781 ; gain = 693.285
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   56 Bit       Adders := 1     
+	   3 Input   56 Bit       Adders := 1     
+	   2 Input   33 Bit       Adders := 1     
+	   2 Input    7 Bit       Adders := 1     
+	   2 Input    4 Bit       Adders := 2     
+	   2 Input    3 Bit       Adders := 4     
+	   2 Input    2 Bit       Adders := 2     
++---Registers : 
+	               56 Bit    Registers := 1     
+	               32 Bit    Registers := 4     
+	               16 Bit    Registers := 1     
+	                7 Bit    Registers := 1     
+	                6 Bit    Registers := 1     
+	                4 Bit    Registers := 66    
+	                3 Bit    Registers := 5     
+	                1 Bit    Registers := 10    
++---RAMs : 
+	              512 Bit	(16 X 32 bit)          RAMs := 4     
+	              128 Bit	(8 X 16 bit)          RAMs := 1     
+	               76 Bit	(4 X 19 bit)          RAMs := 1     
++---Muxes : 
+	   2 Input   56 Bit        Muxes := 1     
+	   4 Input   56 Bit        Muxes := 1     
+	   2 Input   32 Bit        Muxes := 3     
+	   4 Input   32 Bit        Muxes := 2     
+	  10 Input   16 Bit        Muxes := 1     
+	   2 Input   16 Bit        Muxes := 3     
+	   4 Input    4 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 1     
+	   4 Input    3 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 3     
+	   2 Input    1 Bit        Muxes := 6     
+	   4 Input    1 Bit        Muxes := 8     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 10 (col length:20)
+BRAMs: 10 (col length: RAMB18 20 RAMB36 10)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+INFO: [Synth 8-3936] Found unconnected internal register 'U0/fall_sr_reg' and it is trimmed from '6' to '5' bits. [C:/Xilinx_projects/vivado/sbigd/sbigd.srcs/sources_1/imports/rtl/imu_iir_lite.vhd:136]
+DSP Report: Generating DSP U0/ARG, operation Mode is: A*B.
+DSP Report: operator U0/ARG is absorbed into DSP U0/ARG.
+DSP Report: operator U0/ARG is absorbed into DSP U0/ARG.
+DSP Report: Generating DSP U0/ARG, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator U0/ARG is absorbed into DSP U0/ARG.
+DSP Report: operator U0/ARG is absorbed into DSP U0/ARG.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:41 ; elapsed = 00:00:50 . Memory (MB): peak = 1370.781 ; gain = 693.285
+---------------------------------------------------------------------------------
+ Sort Area is  U0/ARG_0 : 0 0 : 2304 4199 : Used 1 time 0
+ Sort Area is  U0/ARG_0 : 0 1 : 1895 4199 : Used 1 time 0
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++--------------------------+--------------+-----------+----------------------+----------------+
+|Module Name               | RTL Object   | Inference | Size (Depth x Width) | Primitives     | 
++--------------------------+--------------+-----------+----------------------+----------------+
+|design_1_imu_iir_lite_0_0 | U0/ififo_reg | Implied   | 4 x 19               | RAM32M x 4     | 
+|design_1_imu_iir_lite_0_0 | U0/y1m_reg   | Implied   | 16 x 32              | RAM16X1S x 32  | 
+|design_1_imu_iir_lite_0_0 | U0/x1m_reg   | Implied   | 16 x 32              | RAM16X1S x 32  | 
+|design_1_imu_iir_lite_0_0 | U0/x2m_reg   | Implied   | 16 x 32              | RAM16X1S x 32  | 
+|design_1_imu_iir_lite_0_0 | U0/y2m_reg   | Implied   | 16 x 32              | RAM16X1S x 32  | 
+|design_1_imu_iir_lite_0_0 | U0/rfifo_reg | Implied   | 8 x 16               | RAM32M x 3     | 
++--------------------------+--------------+-----------+----------------------+----------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++-------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name  | DSP Mapping    | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++-------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|imu_iir_lite | A*B            | 18     | 16     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|imu_iir_lite | (PCIN>>17)+A*B | 16     | 15     | -      | -      | 31     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++-------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:02 ; elapsed = 00:01:13 . Memory (MB): peak = 1537.508 ; gain = 860.012
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:02 ; elapsed = 00:01:13 . Memory (MB): peak = 1538.773 ; gain = 861.277
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Final Mapping Report
++--------------------------+--------------+-----------+----------------------+----------------+
+|Module Name               | RTL Object   | Inference | Size (Depth x Width) | Primitives     | 
++--------------------------+--------------+-----------+----------------------+----------------+
+|design_1_imu_iir_lite_0_0 | U0/ififo_reg | Implied   | 4 x 19               | RAM32M x 4     | 
+|design_1_imu_iir_lite_0_0 | U0/y1m_reg   | Implied   | 16 x 32              | RAM16X1S x 32  | 
+|design_1_imu_iir_lite_0_0 | U0/x1m_reg   | Implied   | 16 x 32              | RAM16X1S x 32  | 
+|design_1_imu_iir_lite_0_0 | U0/x2m_reg   | Implied   | 16 x 32              | RAM16X1S x 32  | 
+|design_1_imu_iir_lite_0_0 | U0/y2m_reg   | Implied   | 16 x 32              | RAM16X1S x 32  | 
+|design_1_imu_iir_lite_0_0 | U0/rfifo_reg | Implied   | 8 x 16               | RAM32M x 3     | 
++--------------------------+--------------+-----------+----------------------+----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:03 ; elapsed = 00:01:14 . Memory (MB): peak = 1567.418 ; gain = 889.922
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:16 ; elapsed = 00:01:31 . Memory (MB): peak = 1778.887 ; gain = 1101.391
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:16 ; elapsed = 00:01:31 . Memory (MB): peak = 1778.887 ; gain = 1101.391
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:16 ; elapsed = 00:01:31 . Memory (MB): peak = 1778.887 ; gain = 1101.391
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:16 ; elapsed = 00:01:31 . Memory (MB): peak = 1778.887 ; gain = 1101.391
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:16 ; elapsed = 00:01:31 . Memory (MB): peak = 1778.887 ; gain = 1101.391
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:16 ; elapsed = 00:01:31 . Memory (MB): peak = 1778.887 ; gain = 1101.391
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Static Shift Register Report:
++--------------------------+-------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Module Name               | RTL Name          | Length | Width | Reset Signal | Pull out first Reg | Pull out last Reg | SRL16E | SRLC32E | 
++--------------------------+-------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|design_1_imu_iir_lite_0_0 | U0/dly_reg[63][3] | 63     | 1     | NO           | NO                 | YES               | 0      | 2       | 
+|design_1_imu_iir_lite_0_0 | U0/aout_r_reg[2]  | 65     | 3     | NO           | NO                 | YES               | 0      | 6       | 
++--------------------------+-------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++-------------+--------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name  | DSP Mapping  | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++-------------+--------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|imu_iir_lite | A*B          | 17     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|imu_iir_lite | PCIN>>17+A*B | 30     | 18     | -      | -      | 31     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++-------------+--------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |CARRY4   |    46|
+|2     |DSP48E1  |     2|
+|3     |LUT1     |    30|
+|4     |LUT2     |    61|
+|5     |LUT3     |    92|
+|6     |LUT4     |    36|
+|7     |LUT5     |    27|
+|8     |LUT6     |   148|
+|9     |RAM16X1S |   128|
+|10    |RAM32M   |     6|
+|11    |RAM32X1D |     1|
+|12    |SRLC32E  |     8|
+|13    |FDRE     |   276|
+|14    |FDSE     |    32|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:16 ; elapsed = 00:01:31 . Memory (MB): peak = 1778.887 ; gain = 1101.391
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 2 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:59 ; elapsed = 00:01:27 . Memory (MB): peak = 1778.887 ; gain = 1013.844
+Synthesis Optimization Complete : Time (s): cpu = 00:01:17 ; elapsed = 00:01:32 . Memory (MB): peak = 1778.887 ; gain = 1101.391
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.017 . Memory (MB): peak = 1788.055 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 183 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1791.723 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 135 instances were transformed.
+  RAM16X1S => RAM32X1S (RAMS32): 128 instances
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 6 instances
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 1 instance 
+
+Synth Design complete | Checksum: 750c2b11
+INFO: [Common 17-83] Releasing license: Synthesis
+26 Infos, 3 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:23 ; elapsed = 00:01:46 . Memory (MB): peak = 1791.723 ; gain = 1261.855
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 1791.723 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Xilinx_projects/vivado/sbigd/sbigd.runs/design_1_imu_iir_lite_0_0_synth_1/design_1_imu_iir_lite_0_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file design_1_imu_iir_lite_0_0_utilization_synth.rpt -pb design_1_imu_iir_lite_0_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Dec 15 14:27:53 2026...

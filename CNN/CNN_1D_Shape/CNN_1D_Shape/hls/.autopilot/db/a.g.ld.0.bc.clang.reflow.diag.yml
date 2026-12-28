@@ -1,0 +1,1410 @@
+--- !Passed
+Pass:            reflow-pragma-conflict-handle
+Name:            FunctionPragmaConflictWarn
+DebugLoc:        { File: fc_layers.cpp, Line: 46, Column: 0 }
+Function:        _Z15fc_nn_inferenceRN3hls6streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEEPVi
+Args:            
+  - String:          'In function '''
+  - Function:        'fc_nn_inference(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, int volatile*)'
+    DebugLoc:        { File: fc_layers.cpp, Line: 46, Column: 0 }
+  - String:          ''', '
+  - String:          'Pragma conflict happens on '''
+  - String:          INLINE
+  - String:          ''' and '
+  - String:          DATAFLOW
+  - String:          ' pragmas: '
+  - String:          Inline into dataflow region may break the canonical form
+...
+--- !Passed
+Pass:            reflow-pragma-conflict-handle
+Name:            FunctionPragmaConflictWarn
+DebugLoc:        { File: conv_layers.cpp, Line: 283, Column: 0 }
+Function:        _Z10conv_to_fcPA310_8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EERN3hls6streamIS2_Li0EEE
+Args:            
+  - String:          'In function '''
+  - Function:        'conv_to_fc(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&)'
+    DebugLoc:        { File: conv_layers.cpp, Line: 283, Column: 0 }
+  - String:          ''', '
+  - String:          'Pragma conflict happens on '''
+  - String:          INLINE
+  - String:          ''' and '
+  - String:          DATAFLOW
+  - String:          ' pragmas: '
+  - String:          Inline into dataflow region may break the canonical form
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/CNN_1D_Shape/hls/.autopilot/db\fc_layers.pp.0.cpp', 
+                   Line: 0, Column: 0 }
+Function:        _GLOBAL__sub_I_fc_layers.pp.0.cpp
+Args:            
+  - Callee:          __cxx_global_var_init
+    DebugLoc:        { File: ./fc_layers.hpp, Line: 1, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          _GLOBAL__sub_I_fc_layers.pp.0.cpp
+    DebugLoc:        { File: 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/CNN_1D_Shape/hls/.autopilot/db\fc_layers.pp.0.cpp', 
+                       Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/CNN_1D_Shape/hls/.autopilot/db\fc_layers.pp.0.cpp', 
+                   Line: 0, Column: 0 }
+Function:        _GLOBAL__sub_I_fc_layers.pp.0.cpp
+Args:            
+  - Callee:          __cxx_global_var_init.1
+    DebugLoc:        { File: ./fc_layers.hpp, Line: 1, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          _GLOBAL__sub_I_fc_layers.pp.0.cpp
+    DebugLoc:        { File: 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/CNN_1D_Shape/hls/.autopilot/db\fc_layers.pp.0.cpp', 
+                       Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/CNN_1D_Shape/hls/.autopilot/db\conv_layers.pp.0.cpp', 
+                   Line: 0, Column: 0 }
+Function:        _GLOBAL__sub_I_conv_layers.pp.0.cpp
+Args:            
+  - Callee:          __cxx_global_var_init.2
+    DebugLoc:        { File: ./conv_layers.hpp, Line: 1, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          _GLOBAL__sub_I_conv_layers.pp.0.cpp
+    DebugLoc:        { File: 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/CNN_1D_Shape/hls/.autopilot/db\conv_layers.pp.0.cpp', 
+                       Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/CNN_1D_Shape/hls/.autopilot/db\conv_layers.pp.0.cpp', 
+                   Line: 0, Column: 0 }
+Function:        _GLOBAL__sub_I_conv_layers.pp.0.cpp
+Args:            
+  - Callee:          __cxx_global_var_init.1.3
+    DebugLoc:        { File: ./conv_layers.hpp, Line: 1, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          _GLOBAL__sub_I_conv_layers.pp.0.cpp
+    DebugLoc:        { File: 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/CNN_1D_Shape/hls/.autopilot/db\conv_layers.pp.0.cpp', 
+                       Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/CNN_1D_Shape/hls/.autopilot/db\conv_layers.pp.0.cpp', 
+                   Line: 0, Column: 0 }
+Function:        _GLOBAL__sub_I_conv_layers.pp.0.cpp
+Args:            
+  - Callee:          __cxx_global_var_init.2.4
+    DebugLoc:        { File: ./conv_layers.hpp, Line: 1, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          _GLOBAL__sub_I_conv_layers.pp.0.cpp
+    DebugLoc:        { File: 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/CNN_1D_Shape/hls/.autopilot/db\conv_layers.pp.0.cpp', 
+                       Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/CNN_1D_Shape/hls/.autopilot/db\conv_layers.pp.0.cpp', 
+                   Line: 0, Column: 0 }
+Function:        _GLOBAL__sub_I_conv_layers.pp.0.cpp
+Args:            
+  - Callee:          __cxx_global_var_init.3
+    DebugLoc:        { File: ./conv_layers.hpp, Line: 1, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          _GLOBAL__sub_I_conv_layers.pp.0.cpp
+    DebugLoc:        { File: 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/CNN_1D_Shape/hls/.autopilot/db\conv_layers.pp.0.cpp', 
+                       Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/CNN_1D_Shape/hls/.autopilot/db\conv_layers.pp.0.cpp', 
+                   Line: 0, Column: 0 }
+Function:        _GLOBAL__sub_I_conv_layers.pp.0.cpp
+Args:            
+  - Callee:          __cxx_global_var_init.4
+    DebugLoc:        { File: ./conv_layers.hpp, Line: 1, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          _GLOBAL__sub_I_conv_layers.pp.0.cpp
+    DebugLoc:        { File: 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/CNN_1D_Shape/hls/.autopilot/db\conv_layers.pp.0.cpp', 
+                       Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/CNN_1D_Shape/hls/.autopilot/db\conv_layers.pp.0.cpp', 
+                   Line: 0, Column: 0 }
+Function:        _GLOBAL__sub_I_conv_layers.pp.0.cpp
+Args:            
+  - Callee:          __cxx_global_var_init.5
+    DebugLoc:        { File: ./conv_layers.hpp, Line: 1, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          _GLOBAL__sub_I_conv_layers.pp.0.cpp
+    DebugLoc:        { File: 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/CNN_1D_Shape/hls/.autopilot/db\conv_layers.pp.0.cpp', 
+                       Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/CNN_1D_Shape/hls/.autopilot/db\conv_layers.pp.0.cpp', 
+                   Line: 0, Column: 0 }
+Function:        _GLOBAL__sub_I_conv_layers.pp.0.cpp
+Args:            
+  - Callee:          __cxx_global_var_init.6
+    DebugLoc:        { File: ./conv_layers.hpp, Line: 1, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          _GLOBAL__sub_I_conv_layers.pp.0.cpp
+    DebugLoc:        { File: 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/CNN_1D_Shape/hls/.autopilot/db\conv_layers.pp.0.cpp', 
+                       Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: conv_layers.cpp, Line: 300, Column: 2 }
+Function:        _Z10conv_to_fcPA310_8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EERN3hls6streamIS2_Li0EEE
+Args:            
+  - Callee:          'hwconv_layer1(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [6][7])'
+    DebugLoc:        { File: conv_layers.cpp, Line: 13, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'conv_to_fc(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&)'
+    DebugLoc:        { File: conv_layers.cpp, Line: 283, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: conv_layers.cpp, Line: 303, Column: 5 }
+Function:        _Z10conv_to_fcPA310_8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EERN3hls6streamIS2_Li0EEE
+Args:            
+  - Callee:          'hwconv_layer2(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [12][5])'
+    DebugLoc:        { File: conv_layers.cpp, Line: 54, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'conv_to_fc(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&)'
+    DebugLoc:        { File: conv_layers.cpp, Line: 283, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: conv_layers.cpp, Line: 306, Column: 5 }
+Function:        _Z10conv_to_fcPA310_8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EERN3hls6streamIS2_Li0EEE
+Args:            
+  - Callee:          'hwconv_layer3(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [12][1])'
+    DebugLoc:        { File: conv_layers.cpp, Line: 119, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'conv_to_fc(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&)'
+    DebugLoc:        { File: conv_layers.cpp, Line: 283, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: conv_layers.cpp, Line: 309, Column: 5 }
+Function:        _Z10conv_to_fcPA310_8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EERN3hls6streamIS2_Li0EEE
+Args:            
+  - Callee:          'hwconv_layer4(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [20][5])'
+    DebugLoc:        { File: conv_layers.cpp, Line: 177, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'conv_to_fc(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&)'
+    DebugLoc:        { File: conv_layers.cpp, Line: 283, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: conv_layers.cpp, Line: 312, Column: 5 }
+Function:        _Z10conv_to_fcPA310_8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EERN3hls6streamIS2_Li0EEE
+Args:            
+  - Callee:          'hwconv_layer5(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [20][1])'
+    DebugLoc:        { File: conv_layers.cpp, Line: 230, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'conv_to_fc(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&)'
+    DebugLoc:        { File: conv_layers.cpp, Line: 283, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: fc_layers.cpp, Line: 55, Column: 2 }
+Function:        _Z15fc_nn_inferenceRN3hls6streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEEPVi
+Args:            
+  - Callee:          'hwfc_layer1(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [1976], hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&)'
+    DebugLoc:        { File: fc_layers.cpp, Line: 8, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'fc_nn_inference(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, int volatile*)'
+    DebugLoc:        { File: fc_layers.cpp, Line: 46, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: fc_layers.cpp, Line: 56, Column: 2 }
+Function:        _Z15fc_nn_inferenceRN3hls6streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEEPVi
+Args:            
+  - Callee:          'hwfc_act_layer1(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, int volatile*)'
+    DebugLoc:        { File: fc_layers.cpp, Line: 31, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'fc_nn_inference(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, int volatile*)'
+    DebugLoc:        { File: fc_layers.cpp, Line: 46, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: main_gestures.cpp, Line: 10, Column: 2 }
+Function:        _Z6cnn_1dPA310_8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEPVi
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'conv_to_fc(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&)'
+    DebugLoc:        { File: conv_layers.cpp, Line: 283, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'cnn_1d(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], int volatile*)'
+    DebugLoc:        { File: main_gestures.cpp, Line: 4, Column: 0 }
+  - String:          ''''
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: conv_layers.cpp, Line: 312, Column: 5 }
+Function:        _Z6cnn_1dPA310_8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEPVi
+Args:            
+  - Callee:          'hwconv_layer5(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [20][1])'
+    DebugLoc:        { File: conv_layers.cpp, Line: 230, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'cnn_1d(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], int volatile*)'
+    DebugLoc:        { File: main_gestures.cpp, Line: 4, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: main_gestures.cpp, Line: 11, Column: 5 }
+Function:        _Z6cnn_1dPA310_8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEPVi
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'fc_nn_inference(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, int volatile*)'
+    DebugLoc:        { File: fc_layers.cpp, Line: 46, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'cnn_1d(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], int volatile*)'
+    DebugLoc:        { File: main_gestures.cpp, Line: 4, Column: 0 }
+  - String:          ''''
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: fc_layers.cpp, Line: 56, Column: 2 }
+Function:        _Z6cnn_1dPA310_8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEPVi
+Args:            
+  - Callee:          'hwfc_act_layer1(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, int volatile*)'
+    DebugLoc:        { File: fc_layers.cpp, Line: 31, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'cnn_1d(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], int volatile*)'
+    DebugLoc:        { File: main_gestures.cpp, Line: 4, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: conv_layers.cpp, Line: 300, Column: 2 }
+Function:        _Z6cnn_1dPA310_8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEPVi
+Args:            
+  - Callee:          'hwconv_layer1(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [6][7])'
+    DebugLoc:        { File: conv_layers.cpp, Line: 13, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'cnn_1d(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], int volatile*)'
+    DebugLoc:        { File: main_gestures.cpp, Line: 4, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: conv_layers.cpp, Line: 303, Column: 5 }
+Function:        _Z6cnn_1dPA310_8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEPVi
+Args:            
+  - Callee:          'hwconv_layer2(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [12][5])'
+    DebugLoc:        { File: conv_layers.cpp, Line: 54, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'cnn_1d(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], int volatile*)'
+    DebugLoc:        { File: main_gestures.cpp, Line: 4, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: conv_layers.cpp, Line: 306, Column: 5 }
+Function:        _Z6cnn_1dPA310_8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEPVi
+Args:            
+  - Callee:          'hwconv_layer3(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [12][1])'
+    DebugLoc:        { File: conv_layers.cpp, Line: 119, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'cnn_1d(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], int volatile*)'
+    DebugLoc:        { File: main_gestures.cpp, Line: 4, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: conv_layers.cpp, Line: 309, Column: 5 }
+Function:        _Z6cnn_1dPA310_8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEPVi
+Args:            
+  - Callee:          'hwconv_layer4(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [20][5])'
+    DebugLoc:        { File: conv_layers.cpp, Line: 177, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'cnn_1d(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], int volatile*)'
+    DebugLoc:        { File: main_gestures.cpp, Line: 4, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: fc_layers.cpp, Line: 55, Column: 2 }
+Function:        _Z6cnn_1dPA310_8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEPVi
+Args:            
+  - Callee:          'hwfc_layer1(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [1976], hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&)'
+    DebugLoc:        { File: fc_layers.cpp, Line: 8, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'cnn_1d(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], int volatile*)'
+    DebugLoc:        { File: main_gestures.cpp, Line: 4, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: main_gestures.cpp, Line: 33, Column: 5 }
+Function:        _Z14gesture_detectPK7ap_uintILi32EEPVi
+Args:            
+  - Callee:          'cnn_1d(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], int volatile*)'
+    DebugLoc:        { File: main_gestures.cpp, Line: 4, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'gesture_detect(ap_uint<32> const*, int volatile*)'
+    DebugLoc:        { File: main_gestures.cpp, Line: 15, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaPartially2FullyUnroll
+DebugLoc:        { File: fc_layers.cpp, Line: 8, Column: 0 }
+Function:        _Z11hwfc_layer1RN3hls6streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEEPA1976_KS4_S6_
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        lp_fc1_3
+  - String:          ''' ('
+  - LoopLoc:         'fc_layers.cpp:22:12'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          hwfc_layer1
+  - String:          ''': changing partial unrolling into complete unrolling since the unrolling factor (='
+  - Factor:          '5'
+  - String:          ') is no less than the loop trip count (='
+  - TripCount:       '5'
+  - String:          ').'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: fc_layers.cpp, Line: 8, Column: 0 }
+Function:        _Z11hwfc_layer1RN3hls6streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEEPA1976_KS4_S6_
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        lp_fc1_3
+  - String:          ''' ('
+  - LoopLoc:         'fc_layers.cpp:22:12'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          hwfc_layer1
+  - String:          ''' completely with a factor of '
+  - Factor:          '5'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaPartially2FullyUnroll
+DebugLoc:        { File: fc_layers.cpp, Line: 8, Column: 0 }
+Function:        _Z11hwfc_layer1RN3hls6streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEEPA1976_KS4_S6_
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        lp_fc1_2
+  - String:          ''' ('
+  - LoopLoc:         'fc_layers.cpp:16:13'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          hwfc_layer1
+  - String:          ''': changing partial unrolling into complete unrolling since the unrolling factor (='
+  - Factor:          '5'
+  - String:          ') is no less than the loop trip count (='
+  - TripCount:       '5'
+  - String:          ').'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: fc_layers.cpp, Line: 8, Column: 0 }
+Function:        _Z11hwfc_layer1RN3hls6streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEEPA1976_KS4_S6_
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        lp_fc1_2
+  - String:          ''' ('
+  - LoopLoc:         'fc_layers.cpp:16:13'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          hwfc_layer1
+  - String:          ''' completely with a factor of '
+  - Factor:          '5'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: conv_layers.cpp, Line: 177, Column: 0 }
+Function:        _Z13hwconv_layer4RN3hls6streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES6_PA20_A5_KS4_
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        lp_cnv4_lb_st
+  - String:          ''' ('
+  - LoopLoc:         'conv_layers.cpp:187:28'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          hwconv_layer4
+  - String:          ''' completely with a factor of '
+  - Factor:          '8'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: conv_layers.cpp, Line: 54, Column: 0 }
+Function:        _Z13hwconv_layer2RN3hls6streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES6_PA12_A5_KS4_
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        lp_cnv2_lb_st
+  - String:          ''' ('
+  - LoopLoc:         'conv_layers.cpp:70:17'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          hwconv_layer2
+  - String:          ''' completely with a factor of '
+  - Factor:          '4'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: conv_layers.cpp, Line: 300, Column: 2 }
+Function:        _Z6cnn_1dPA310_8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEPVi
+Args:            
+  - Callee:          'hwconv_layer1(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [6][7])'
+    DebugLoc:        { File: conv_layers.cpp, Line: 13, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'cnn_1d(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], int volatile*)'
+    DebugLoc:        { File: main_gestures.cpp, Line: 4, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: conv_layers.cpp, Line: 303, Column: 5 }
+Function:        _Z6cnn_1dPA310_8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEPVi
+Args:            
+  - Callee:          'hwconv_layer2(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [12][5])'
+    DebugLoc:        { File: conv_layers.cpp, Line: 54, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'cnn_1d(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], int volatile*)'
+    DebugLoc:        { File: main_gestures.cpp, Line: 4, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: conv_layers.cpp, Line: 306, Column: 5 }
+Function:        _Z6cnn_1dPA310_8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEPVi
+Args:            
+  - Callee:          'hwconv_layer3(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [12][1])'
+    DebugLoc:        { File: conv_layers.cpp, Line: 119, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'cnn_1d(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], int volatile*)'
+    DebugLoc:        { File: main_gestures.cpp, Line: 4, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: conv_layers.cpp, Line: 309, Column: 5 }
+Function:        _Z6cnn_1dPA310_8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEPVi
+Args:            
+  - Callee:          'hwconv_layer4(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [20][5])'
+    DebugLoc:        { File: conv_layers.cpp, Line: 177, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'cnn_1d(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], int volatile*)'
+    DebugLoc:        { File: main_gestures.cpp, Line: 4, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: conv_layers.cpp, Line: 312, Column: 5 }
+Function:        _Z6cnn_1dPA310_8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEPVi
+Args:            
+  - Callee:          'hwconv_layer5(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [20][1])'
+    DebugLoc:        { File: conv_layers.cpp, Line: 230, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'cnn_1d(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], int volatile*)'
+    DebugLoc:        { File: main_gestures.cpp, Line: 4, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: fc_layers.cpp, Line: 55, Column: 2 }
+Function:        _Z6cnn_1dPA310_8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEPVi
+Args:            
+  - Callee:          'hwfc_layer1(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [1976], hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&)'
+    DebugLoc:        { File: fc_layers.cpp, Line: 8, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'cnn_1d(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], int volatile*)'
+    DebugLoc:        { File: main_gestures.cpp, Line: 4, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: fc_layers.cpp, Line: 56, Column: 2 }
+Function:        _Z6cnn_1dPA310_8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEPVi
+Args:            
+  - Callee:          'hwfc_act_layer1(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, int volatile*)'
+    DebugLoc:        { File: fc_layers.cpp, Line: 31, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'cnn_1d(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], int volatile*)'
+    DebugLoc:        { File: main_gestures.cpp, Line: 4, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: main_gestures.cpp, Line: 33, Column: 5 }
+Function:        _Z14gesture_detectPK7ap_uintILi32EEPVi
+Args:            
+  - Callee:          'cnn_1d(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], int volatile*)'
+    DebugLoc:        { File: main_gestures.cpp, Line: 4, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'gesture_detect(ap_uint<32> const*, int volatile*)'
+    DebugLoc:        { File: main_gestures.cpp, Line: 15, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+Function:        apatb_gesture_detect_ir
+Args:            
+  - Callee:          'gesture_detect(ap_uint<32> const*, int volatile*)'
+    DebugLoc:        { File: main_gestures.cpp, Line: 15, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          apatb_gesture_detect_ir
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Failure
+Pass:            reflow-array-undecay
+Name:            WarnOnUnsupportedVLAUnDecay
+DebugLoc:        { File: main_gestures.cpp, Line: 15, Column: 0 }
+Function:        _Z14gesture_detectPK7ap_uintILi32EEPVi
+Args:            
+  - String:          'Skipping array undecay on variable length array '''
+  - ArrayName:       pred_out
+  - String:          '''.'
+...
+--- !Passed
+Pass:            reflow-array-partition
+Name:            ArrayXform
+DebugLoc:        { File: ./fc_layers.hpp, Line: 17, Column: 0 }
+Function:        _Z11hwfc_layer1RN3hls6streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEEPA1976_KS4_S6_
+Args:            
+  - String:          'Applying '
+  - String:          array_partition
+  - String:          ' to '''
+  - UOName:          _ZN7weightsL14layer1_weightsE
+  - String:          ''':'
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '1'
+  - String:          .
+...
+--- !Passed
+Pass:            reflow-array-partition
+Name:            ArrayXform
+DebugLoc:        { File: conv_layers.cpp, Line: 58, Column: 12 }
+Function:        _Z13hwconv_layer2RN3hls6streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES6_PA12_A5_KS4_
+Args:            
+  - String:          'Applying '
+  - String:          array_partition
+  - String:          ' to '''
+  - UOName:          line_buffer
+  - String:          ''':'
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '2'
+  - String:          .
+...
+--- !Passed
+Pass:            reflow-array-partition
+Name:            ArrayXform
+DebugLoc:        { File: conv_layers.cpp, Line: 120, Column: 12 }
+Function:        _Z13hwconv_layer3RN3hls6streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES6_PA12_A1_KS4_
+Args:            
+  - String:          'Applying '
+  - String:          array_partition
+  - String:          ' to '''
+  - UOName:          line_buffer
+  - String:          ''':'
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '2'
+  - String:          .
+...
+--- !Passed
+Pass:            reflow-array-partition
+Name:            ArrayXform
+DebugLoc:        { File: conv_layers.cpp, Line: 178, Column: 12 }
+Function:        _Z13hwconv_layer4RN3hls6streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES6_PA20_A5_KS4_
+Args:            
+  - String:          'Applying '
+  - String:          array_partition
+  - String:          ' to '''
+  - UOName:          line_buffer
+  - String:          ''':'
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '2'
+  - String:          .
+...
+--- !Passed
+Pass:            reflow-array-partition
+Name:            ArrayXform
+DebugLoc:        { File: conv_layers.cpp, Line: 231, Column: 12 }
+Function:        _Z13hwconv_layer5RN3hls6streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES6_PA20_A1_KS4_
+Args:            
+  - String:          'Applying '
+  - String:          array_partition
+  - String:          ' to '''
+  - UOName:          line_buffer
+  - String:          ''':'
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '2'
+  - String:          .
+...
+--- !Passed
+Pass:            reflow-array-partition
+Name:            ArrayXform
+DebugLoc:        { File: fc_layers.cpp, Line: 9, Column: 9 }
+Function:        _Z11hwfc_layer1RN3hls6streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEEPA1976_KS4_S6_
+Args:            
+  - String:          'Applying '
+  - String:          array_partition
+  - String:          ' to '''
+  - UOName:          sum_arr
+  - String:          ''':'
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '1'
+  - String:          .
+...
+--- !Missed
+Pass:            reflow-burst-inference
+Name:            CouldNotAnalyzeBoundsPattern
+DebugLoc:        { File: fc_layers.cpp, Line: 9, Column: 22 }
+Function:        _Z11hwfc_layer1RN3hls6streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEEPA1976_KS4_S6_
+Args:            
+  - String:          Could not analyze the loop bounds
+  - String:          ' _XLX_SEP_ '
+  - LoopName:        anonymous
+  - String:          ' '
+  - LoopLoc:         'fc_layers.cpp:9:22'
+  - String:          ' '
+  - Function:        'hwfc_layer1(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [1976], hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&)'
+    DebugLoc:        { File: fc_layers.cpp, Line: 8, Column: 0 }
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-burst-inference
+Name:            BurstInferred
+DebugLoc:        { File: main_gestures.cpp, Line: 26, Column: 22 }
+Function:        _Z14gesture_detectPK7ap_uintILi32EEPVi
+Args:            
+  - String:          'Sequential '
+  - Direction:       read
+  - String:          ' of length '
+  - Length:          '1860'
+  - String:          ' has been inferred'
+  - String:          ' _XLX_SEP_ '
+  - AccessID:        input_imu_data2seq
+  - ArrayName:       input_imu_data
+  - String:          ' '
+  - BundleName:      gesture_mem
+  - String:          ' '
+  - LoopName:        VITIS_LOOP_26_1
+  - String:          ' '
+  - LoopLoc:         'main_gestures.cpp:26:22'
+  - String:          ' '
+  - Function:        'gesture_detect(ap_uint<32> const*, int volatile*)'
+    DebugLoc:        { File: main_gestures.cpp, Line: 15, Column: 0 }
+  - String:          ' '
+  - String:          ' _XLX_SEP_ '
+  - OrigAccess:      load
+    DebugLoc:        { File: main_gestures.cpp, Line: 29, Column: 16 }
+  - OrigDirection:   read
+  - OrigID:          for.body.load.4
+...
+--- !Missed
+Pass:            reflow-burst-widen
+Name:            GreaterOrEqualThreshold
+DebugLoc:        { File: main_gestures.cpp, Line: 26, Column: 22 }
+Function:        _Z14gesture_detectPK7ap_uintILi32EEPVi
+Args:            
+  - String:          'Could not widen since type '
+  - Type:            i32
+  - String:          ' size is greater than or equal to the max_widen_bitwidth threshold of '
+  - Threshold:       '0'
+  - String:          ' _XLX_SEP_ '
+  - OrigAccess:      call
+    DebugLoc:        { File: main_gestures.cpp, Line: 26, Column: 22 }
+  - OrigDirection:   read
+  - OrigID:          input_imu_data2seq
+  - ArrayName:       input_imu_data
+  - String:          ' '
+  - BundleName:      gesture_mem
+  - String:          ' '
+  - LoopName:        VITIS_LOOP_26_1
+  - String:          ' '
+  - LoopLoc:         'main_gestures.cpp:26:22'
+  - String:          ' '
+  - Function:        'gesture_detect(ap_uint<32> const*, int volatile*)'
+    DebugLoc:        { File: main_gestures.cpp, Line: 15, Column: 0 }
+  - String:          ' '
+...
+--- !Failure
+Pass:            reflow-occurrence-inference
+Name:            NonComputableLoopForm
+DebugLoc:        { File: fc_layers.cpp, Line: 9, Column: 22 }
+Function:        _Z11hwfc_layer1RN3hls6streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEEPA1976_KS4_S6_
+Args:            
+  - String:          'Could not analyze occurrence information within '''
+  - LoopName:        anonymous
+  - String:          '''('
+  - LoopLoc:         'fc_layers.cpp:9:22'
+  - String:          ') . Requires loop in simplify form and with single exit.'
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        lp_actf_3
+  - String:          '> at '
+  - LoopLoc:         'fc_layers.cpp:34:13'
+  - String:          ' '
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        unknown
+  - String:          '> at '
+  - LoopLoc:         'fc_layers.cpp:9:22'
+  - String:          ' '
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        lp_fc1_1
+  - String:          '> at '
+  - LoopLoc:         'fc_layers.cpp:13:12'
+  - String:          ' '
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        lp_cnv5_ch
+  - String:          '> at '
+  - LoopLoc:         'conv_layers.cpp:263:29'
+  - String:          ' '
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        lp_cnv5_ch_st
+  - String:          '> at '
+  - LoopLoc:         'conv_layers.cpp:239:17'
+  - String:          ' '
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        lp_cnv4_kf
+  - String:          '> at '
+  - LoopLoc:         'conv_layers.cpp:205:25'
+  - String:          ' '
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        lp_cnv4_ch_st
+  - String:          '> at '
+  - LoopLoc:         'conv_layers.cpp:185:24'
+  - String:          ' '
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        lp_cnv3_ch
+  - String:          '> at '
+  - LoopLoc:         'conv_layers.cpp:152:29'
+  - String:          ' '
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        lp_cnv3_ch_st
+  - String:          '> at '
+  - LoopLoc:         'conv_layers.cpp:128:17'
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: conv_layers.cpp, Line: 208, Column: 29 }
+Function:        _Z13hwconv_layer4RN3hls6streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES6_PA20_A5_KS4_
+Args:            
+  - String:          'Loop '''
+  - LoopName:        lp_cnv4_kd
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: conv_layers.cpp, Line: 177, Column: 0 }
+Function:        _Z13hwconv_layer4RN3hls6streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES6_PA20_A5_KS4_
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        lp_cnv4_kd
+  - String:          ''' ('
+  - LoopLoc:         'conv_layers.cpp:208:29'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          hwconv_layer4
+  - String:          ''' completely with a factor of '
+  - Factor:          '5'
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoArrayPromotion
+DebugLoc:        { File: ./conv_layers.hpp, Line: 46, Column: 0 }
+Function:        _Z13hwconv_layer5RN3hls6streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES6_PA20_A1_KS4_
+Args:            
+  - String:          'Automatically partitioning array '''
+  - Value:           _ZN12conv_weightsL14layer5_weightsE
+  - String:          ''' dimension '
+  - Dim:             '3'
+  - String:          ' completely based on constant index.'
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoArrayPromotion
+DebugLoc:        { File: ./conv_layers.hpp, Line: 42, Column: 0 }
+Function:        _Z13hwconv_layer4RN3hls6streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES6_PA20_A5_KS4_
+Args:            
+  - String:          'Automatically partitioning array '''
+  - Value:           _ZN12conv_weightsL14layer4_weightsE
+  - String:          ''' dimension '
+  - Dim:             '2'
+  - String:          ' completely based on constant index.'
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoArrayPromotion
+DebugLoc:        { File: ./conv_layers.hpp, Line: 42, Column: 0 }
+Function:        _Z13hwconv_layer4RN3hls6streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES6_PA20_A5_KS4_
+Args:            
+  - String:          'Automatically partitioning array '''
+  - Value:           _ZN12conv_weightsL14layer4_weightsE
+  - String:          ''' dimension '
+  - Dim:             '3'
+  - String:          ' completely based on constant index.'
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoArrayPromotion
+DebugLoc:        { File: ./conv_layers.hpp, Line: 34, Column: 0 }
+Function:        _Z13hwconv_layer3RN3hls6streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES6_PA12_A1_KS4_
+Args:            
+  - String:          'Automatically partitioning array '''
+  - Value:           _ZN12conv_weightsL14layer3_weightsE
+  - String:          ''' dimension '
+  - Dim:             '3'
+  - String:          ' completely based on constant index.'
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoArrayPromotion
+DebugLoc:        { File: ./conv_layers.hpp, Line: 30, Column: 0 }
+Function:        _Z13hwconv_layer2RN3hls6streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES6_PA12_A5_KS4_
+Args:            
+  - String:          'Automatically partitioning array '''
+  - Value:           _ZN12conv_weightsL14layer2_weightsE
+  - String:          ''' dimension '
+  - Dim:             '2'
+  - String:          ' completely based on constant index.'
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoParallelPerformanceDrivenVerbosePassed
+DebugLoc:        { File: ./conv_layers.hpp, Line: 30, Column: 0 }
+Function:        _Z14gesture_detectPK7ap_uintILi32EEPVi
+Args:            
+  - PragmaType:      array_partition
+  - String:          ' '
+  - PragmaOptions:   'dim=2 type=complete  variable=_ZN12conv_weightsL14layer2_weightsE'
+  - String:          ' '
+  - PragmaIsAuto:    '1'
+  - String:          ' '
+  - PragmaFunction:  gesture_detect
+  - String:          ' '
+  - varLoc:          './conv_layers.hpp:30:0'
+  - String:          ' '
+  - VarName:         'conv_weights::layer2_weights'
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoArrayXform
+DebugLoc:        { File: ./conv_layers.hpp, Line: 30, Column: 0 }
+Function:        _Z14gesture_detectPK7ap_uintILi32EEPVi
+Args:            
+  - String:          'Inferring pragma '''
+  - PragmaType:      array_partition
+  - String:          ' type='
+  - Mode:            complete
+  - String:          ' dim='
+  - Dim:             '2'
+  - String:          ''' for array '''
+  - Name:            'conv_weights::layer2_weights'
+  - String:          ''''
+  - String:          ' due to '
+  - String:          pipeline
+  - String:          ' pragma'
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoParallelPerformanceDrivenVerbosePassed
+DebugLoc:        { File: ./conv_layers.hpp, Line: 34, Column: 0 }
+Function:        _Z14gesture_detectPK7ap_uintILi32EEPVi
+Args:            
+  - PragmaType:      array_partition
+  - String:          ' '
+  - PragmaOptions:   'dim=3 type=complete  variable=_ZN12conv_weightsL14layer3_weightsE'
+  - String:          ' '
+  - PragmaIsAuto:    '1'
+  - String:          ' '
+  - PragmaFunction:  gesture_detect
+  - String:          ' '
+  - varLoc:          './conv_layers.hpp:34:0'
+  - String:          ' '
+  - VarName:         'conv_weights::layer3_weights'
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoArrayXform
+DebugLoc:        { File: ./conv_layers.hpp, Line: 34, Column: 0 }
+Function:        _Z14gesture_detectPK7ap_uintILi32EEPVi
+Args:            
+  - String:          'Inferring pragma '''
+  - PragmaType:      array_partition
+  - String:          ' type='
+  - Mode:            complete
+  - String:          ' dim='
+  - Dim:             '3'
+  - String:          ''' for array '''
+  - Name:            'conv_weights::layer3_weights'
+  - String:          ''''
+  - String:          ' due to '
+  - String:          pipeline
+  - String:          ' pragma'
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoParallelPerformanceDrivenVerbosePassed
+DebugLoc:        { File: ./conv_layers.hpp, Line: 42, Column: 0 }
+Function:        _Z14gesture_detectPK7ap_uintILi32EEPVi
+Args:            
+  - PragmaType:      array_partition
+  - String:          ' '
+  - PragmaOptions:   'dim=3 type=complete  variable=_ZN12conv_weightsL14layer4_weightsE'
+  - String:          ' '
+  - PragmaIsAuto:    '1'
+  - String:          ' '
+  - PragmaFunction:  gesture_detect
+  - String:          ' '
+  - varLoc:          './conv_layers.hpp:42:0'
+  - String:          ' '
+  - VarName:         'conv_weights::layer4_weights'
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoArrayXform
+DebugLoc:        { File: ./conv_layers.hpp, Line: 42, Column: 0 }
+Function:        _Z14gesture_detectPK7ap_uintILi32EEPVi
+Args:            
+  - String:          'Inferring pragma '''
+  - PragmaType:      array_partition
+  - String:          ' type='
+  - Mode:            complete
+  - String:          ' dim='
+  - Dim:             '3'
+  - String:          ''' for array '''
+  - Name:            'conv_weights::layer4_weights'
+  - String:          ''''
+  - String:          ' due to '
+  - String:          pipeline
+  - String:          ' pragma'
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoParallelPerformanceDrivenVerbosePassed
+DebugLoc:        { File: ./conv_layers.hpp, Line: 42, Column: 0 }
+Function:        _Z14gesture_detectPK7ap_uintILi32EEPVi
+Args:            
+  - PragmaType:      array_partition
+  - String:          ' '
+  - PragmaOptions:   'dim=2 type=complete  variable=_ZN12conv_weightsL14layer4_weightsE'
+  - String:          ' '
+  - PragmaIsAuto:    '1'
+  - String:          ' '
+  - PragmaFunction:  gesture_detect
+  - String:          ' '
+  - varLoc:          './conv_layers.hpp:42:0'
+  - String:          ' '
+  - VarName:         'conv_weights::layer4_weights'
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoArrayXform
+DebugLoc:        { File: ./conv_layers.hpp, Line: 42, Column: 0 }
+Function:        _Z14gesture_detectPK7ap_uintILi32EEPVi
+Args:            
+  - String:          'Inferring pragma '''
+  - PragmaType:      array_partition
+  - String:          ' type='
+  - Mode:            complete
+  - String:          ' dim='
+  - Dim:             '2'
+  - String:          ''' for array '''
+  - Name:            'conv_weights::layer4_weights'
+  - String:          ''''
+  - String:          ' due to '
+  - String:          pipeline
+  - String:          ' pragma'
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoParallelPerformanceDrivenVerbosePassed
+DebugLoc:        { File: ./conv_layers.hpp, Line: 46, Column: 0 }
+Function:        _Z14gesture_detectPK7ap_uintILi32EEPVi
+Args:            
+  - PragmaType:      array_partition
+  - String:          ' '
+  - PragmaOptions:   'dim=3 type=complete  variable=_ZN12conv_weightsL14layer5_weightsE'
+  - String:          ' '
+  - PragmaIsAuto:    '1'
+  - String:          ' '
+  - PragmaFunction:  gesture_detect
+  - String:          ' '
+  - varLoc:          './conv_layers.hpp:46:0'
+  - String:          ' '
+  - VarName:         'conv_weights::layer5_weights'
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoArrayXform
+DebugLoc:        { File: ./conv_layers.hpp, Line: 46, Column: 0 }
+Function:        _Z14gesture_detectPK7ap_uintILi32EEPVi
+Args:            
+  - String:          'Inferring pragma '''
+  - PragmaType:      array_partition
+  - String:          ' type='
+  - Mode:            complete
+  - String:          ' dim='
+  - Dim:             '3'
+  - String:          ''' for array '''
+  - Name:            'conv_weights::layer5_weights'
+  - String:          ''''
+  - String:          ' due to '
+  - String:          pipeline
+  - String:          ' pragma'
+...
+--- !Passed
+Pass:            reflow-array-partition
+Name:            ArrayXform
+DebugLoc:        { File: ./conv_layers.hpp, Line: 46, Column: 0 }
+Function:        _Z14gesture_detectPK7ap_uintILi32EEPVi
+Args:            
+  - String:          'Applying '
+  - String:          array_partition
+  - String:          ' to '''
+  - UOName:          _ZN12conv_weightsL14layer5_weightsE
+  - String:          ''':'
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '3'
+  - String:          .
+...
+--- !Passed
+Pass:            reflow-array-partition
+Name:            ArrayXform
+DebugLoc:        { File: ./conv_layers.hpp, Line: 42, Column: 0 }
+Function:        _Z14gesture_detectPK7ap_uintILi32EEPVi
+Args:            
+  - String:          'Applying '
+  - String:          array_partition
+  - String:          ' to '''
+  - UOName:          _ZN12conv_weightsL14layer4_weightsE
+  - String:          ''':'
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '2'
+  - String:          .
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '3'
+  - String:          .
+...
+--- !Passed
+Pass:            reflow-array-partition
+Name:            ArrayXform
+DebugLoc:        { File: ./conv_layers.hpp, Line: 34, Column: 0 }
+Function:        _Z14gesture_detectPK7ap_uintILi32EEPVi
+Args:            
+  - String:          'Applying '
+  - String:          array_partition
+  - String:          ' to '''
+  - UOName:          _ZN12conv_weightsL14layer3_weightsE
+  - String:          ''':'
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '3'
+  - String:          .
+...
+--- !Passed
+Pass:            reflow-array-partition
+Name:            ArrayXform
+DebugLoc:        { File: ./conv_layers.hpp, Line: 30, Column: 0 }
+Function:        _Z14gesture_detectPK7ap_uintILi32EEPVi
+Args:            
+  - String:          'Applying '
+  - String:          array_partition
+  - String:          ' to '''
+  - UOName:          _ZN12conv_weightsL14layer2_weightsE
+  - String:          ''':'
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '2'
+  - String:          .
+...
+--- !Passed
+Pass:            reflow-burst-summary
+Name:            BurstInferredVerboseSummary
+DebugLoc:        { File: main_gestures.cpp, Line: 26, Column: 22 }
+Function:        _Z14gesture_detectPK7ap_uintILi32EEPVi
+Args:            
+  - String:          'Multiple burst '
+  - Direction:       reads
+  - String:          ' of length '
+  - Length:          '1860'
+  - String:          ' and bit width '
+  - Width:           '32'
+  - String:          ' has been inferred.'
+  - String:          ' These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings.'
+  - String:          ' _XLX_SEP_ '
+  - AccessID:        gesture_memseq
+  - ArrayName:       ''
+  - String:          ' '
+  - BundleName:      gesture_mem
+  - String:          ' '
+  - LoopName:        VITIS_LOOP_26_1
+  - String:          ' '
+  - LoopLoc:         'main_gestures.cpp:26:22'
+  - String:          ' '
+  - Function:        'gesture_detect(ap_uint<32> const*, int volatile*)'
+    DebugLoc:        { File: main_gestures.cpp, Line: 15, Column: 0 }
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-burst-summary
+Name:            BurstInferredSummary
+DebugLoc:        { File: main_gestures.cpp, Line: 26, Column: 22 }
+Function:        _Z14gesture_detectPK7ap_uintILi32EEPVi
+Args:            
+  - String:          'Multiple burst '
+  - Direction:       reads
+  - String:          ' of length '
+  - Length:          '1860'
+  - String:          ' and bit width '
+  - Width:           '32'
+  - String:          ' in loop '''
+  - LoopName:        VITIS_LOOP_26_1
+  - String:          '''('
+  - LoopLoc:         'main_gestures.cpp:26:22'
+  - String:          ')'
+  - String:          ' has been inferred on bundle '''
+  - BundleName:      gesture_mem
+  - String:          '''.'
+  - String:          ' These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings.'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: conv_layers.cpp, Line: 300, Column: 2 }
+Function:        _Z6cnn_1dPA310_8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEPVi
+Args:            
+  - Callee:          'hwconv_layer1(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [6][7])'
+    DebugLoc:        { File: conv_layers.cpp, Line: 13, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'cnn_1d(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], int volatile*)'
+    DebugLoc:        { File: main_gestures.cpp, Line: 4, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: conv_layers.cpp, Line: 303, Column: 5 }
+Function:        _Z6cnn_1dPA310_8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEPVi
+Args:            
+  - Callee:          'hwconv_layer2(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [12][5])'
+    DebugLoc:        { File: conv_layers.cpp, Line: 54, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'cnn_1d(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], int volatile*)'
+    DebugLoc:        { File: main_gestures.cpp, Line: 4, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: conv_layers.cpp, Line: 306, Column: 5 }
+Function:        _Z6cnn_1dPA310_8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEPVi
+Args:            
+  - Callee:          'hwconv_layer3(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [12][1])'
+    DebugLoc:        { File: conv_layers.cpp, Line: 119, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'cnn_1d(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], int volatile*)'
+    DebugLoc:        { File: main_gestures.cpp, Line: 4, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: conv_layers.cpp, Line: 309, Column: 5 }
+Function:        _Z6cnn_1dPA310_8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEPVi
+Args:            
+  - Callee:          'hwconv_layer4(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [20][5])'
+    DebugLoc:        { File: conv_layers.cpp, Line: 177, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'cnn_1d(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], int volatile*)'
+    DebugLoc:        { File: main_gestures.cpp, Line: 4, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: conv_layers.cpp, Line: 312, Column: 5 }
+Function:        _Z6cnn_1dPA310_8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEPVi
+Args:            
+  - Callee:          'hwconv_layer5(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [20][1])'
+    DebugLoc:        { File: conv_layers.cpp, Line: 230, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'cnn_1d(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], int volatile*)'
+    DebugLoc:        { File: main_gestures.cpp, Line: 4, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: fc_layers.cpp, Line: 55, Column: 2 }
+Function:        _Z6cnn_1dPA310_8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEPVi
+Args:            
+  - Callee:          'hwfc_layer1(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [1976], hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&)'
+    DebugLoc:        { File: fc_layers.cpp, Line: 8, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'cnn_1d(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], int volatile*)'
+    DebugLoc:        { File: main_gestures.cpp, Line: 4, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: fc_layers.cpp, Line: 56, Column: 2 }
+Function:        _Z6cnn_1dPA310_8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEPVi
+Args:            
+  - Callee:          'hwfc_act_layer1(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, int volatile*)'
+    DebugLoc:        { File: fc_layers.cpp, Line: 31, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'cnn_1d(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], int volatile*)'
+    DebugLoc:        { File: main_gestures.cpp, Line: 4, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: main_gestures.cpp, Line: 33, Column: 5 }
+Function:        _Z14gesture_detectPK7ap_uintILi32EEPVi
+Args:            
+  - Callee:          'cnn_1d(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [310], int volatile*)'
+    DebugLoc:        { File: main_gestures.cpp, Line: 4, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'gesture_detect(ap_uint<32> const*, int volatile*)'
+    DebugLoc:        { File: main_gestures.cpp, Line: 15, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...

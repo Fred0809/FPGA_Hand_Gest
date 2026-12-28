@@ -1,0 +1,790 @@
+
+
+================================================================
+== Vitis HLS Report for 'gesture_detect'
+================================================================
+* Date:           Mon Dec 14 10:27:25 2026
+
+* Version:        2025.1 (Build 6135595 on May 21 2025)
+* Project:        CNN_1D_Shape
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+---------+----------+------------+
+    |  Clock |  Target | Estimated| Uncertainty|
+    +--------+---------+----------+------------+
+    |ap_clk  |  8.00 ns|  5.840 ns|     2.16 ns|
+    +--------+---------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+--------+--------+---------+
+    |  Latency (cycles) |  Latency (absolute) |     Interval    | Pipeline|
+    |   min   |   max   |    min   |    max   |   min  |   max  |   Type  |
+    +---------+---------+----------+----------+--------+--------+---------+
+    |   221976|   221976|  1.776 ms|  1.776 ms|  221977|  221977|       no|
+    +---------+---------+----------+----------+--------+--------+---------+
+
+    + Detail: 
+        * Instance: 
+        +---------------------------------------------------+-----------------------------------------+---------+---------+-----------+-----------+--------+--------+------------------------------------------------+
+        |                                                   |                                         |  Latency (cycles) |   Latency (absolute)  |     Interval    |                    Pipeline                    |
+        |                      Instance                     |                  Module                 |   min   |   max   |    min    |    max    |   min  |   max  |                      Type                      |
+        +---------------------------------------------------+-----------------------------------------+---------+---------+-----------+-----------+--------+--------+------------------------------------------------+
+        |grp_gesture_detect_Pipeline_VITIS_LOOP_26_1_fu_92  |gesture_detect_Pipeline_VITIS_LOOP_26_1  |     1864|     1864|  14.912 us|  14.912 us|    1860|    1860|  loop auto-rewind stp (delay=0 clock cycles(s))|
+        |grp_cnn_1d_fu_99                                   |cnn_1d                                   |   220101|   220101|   1.761 ms|   1.761 ms|  220102|  220102|                                        dataflow|
+        +---------------------------------------------------+-----------------------------------------+---------+---------+-----------+-----------+--------+--------+------------------------------------------------+
+
+        * Loop: 
+        N/A
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 1
+ResetActiveHigh: 1
+IsCombinational: 0
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 0
+HasVarLatency: 1
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 12
+* Pipeline : 0
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 3 
+3 --> 4 
+4 --> 5 
+5 --> 6 
+6 --> 7 
+7 --> 8 
+8 --> 9 
+9 --> 10 
+10 --> 11 
+11 --> 12 
+12 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 5.84>
+ST_1 : Operation 13 [1/1] (3.25ns)   --->   "%imu_data = alloca i64 1" [main_gestures.cpp:22]   --->   Operation 13 'alloca' 'imu_data' <Predicate = true> <Delay = 3.25>
+ST_1 : Operation 14 [8/8] (5.84ns)   --->   "%empty = readreq i1 @_ssdm_op_ReadReq.m_axi.p1i32, i32 %gesture_mem, i64 1860" [main_gestures.cpp:26]   --->   Operation 14 'readreq' 'empty' <Predicate = true> <Delay = 5.84> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 6> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+
+State 2 <SV = 1> <Delay = 5.84>
+ST_2 : Operation 15 [7/8] (5.84ns)   --->   "%empty = readreq i1 @_ssdm_op_ReadReq.m_axi.p1i32, i32 %gesture_mem, i64 1860" [main_gestures.cpp:26]   --->   Operation 15 'readreq' 'empty' <Predicate = true> <Delay = 5.84> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 6> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+
+State 3 <SV = 2> <Delay = 5.84>
+ST_3 : Operation 16 [6/8] (5.84ns)   --->   "%empty = readreq i1 @_ssdm_op_ReadReq.m_axi.p1i32, i32 %gesture_mem, i64 1860" [main_gestures.cpp:26]   --->   Operation 16 'readreq' 'empty' <Predicate = true> <Delay = 5.84> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 6> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+
+State 4 <SV = 3> <Delay = 5.84>
+ST_4 : Operation 17 [5/8] (5.84ns)   --->   "%empty = readreq i1 @_ssdm_op_ReadReq.m_axi.p1i32, i32 %gesture_mem, i64 1860" [main_gestures.cpp:26]   --->   Operation 17 'readreq' 'empty' <Predicate = true> <Delay = 5.84> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 6> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+
+State 5 <SV = 4> <Delay = 5.84>
+ST_5 : Operation 18 [4/8] (5.84ns)   --->   "%empty = readreq i1 @_ssdm_op_ReadReq.m_axi.p1i32, i32 %gesture_mem, i64 1860" [main_gestures.cpp:26]   --->   Operation 18 'readreq' 'empty' <Predicate = true> <Delay = 5.84> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 6> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+
+State 6 <SV = 5> <Delay = 5.84>
+ST_6 : Operation 19 [3/8] (5.84ns)   --->   "%empty = readreq i1 @_ssdm_op_ReadReq.m_axi.p1i32, i32 %gesture_mem, i64 1860" [main_gestures.cpp:26]   --->   Operation 19 'readreq' 'empty' <Predicate = true> <Delay = 5.84> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 6> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+
+State 7 <SV = 6> <Delay = 5.84>
+ST_7 : Operation 20 [2/8] (5.84ns)   --->   "%empty = readreq i1 @_ssdm_op_ReadReq.m_axi.p1i32, i32 %gesture_mem, i64 1860" [main_gestures.cpp:26]   --->   Operation 20 'readreq' 'empty' <Predicate = true> <Delay = 5.84> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 6> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+
+State 8 <SV = 7> <Delay = 5.84>
+ST_8 : Operation 21 [1/8] (5.84ns)   --->   "%empty = readreq i1 @_ssdm_op_ReadReq.m_axi.p1i32, i32 %gesture_mem, i64 1860" [main_gestures.cpp:26]   --->   Operation 21 'readreq' 'empty' <Predicate = true> <Delay = 5.84> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 6> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+
+State 9 <SV = 8> <Delay = 0.00>
+ST_9 : Operation 22 [2/2] (0.00ns)   --->   "%call_ln0 = call void @gesture_detect_Pipeline_VITIS_LOOP_26_1, i32 %gesture_mem, i32 %imu_data"   --->   Operation 22 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+
+State 10 <SV = 9> <Delay = 0.00>
+ST_10 : Operation 23 [1/2] (0.00ns)   --->   "%call_ln0 = call void @gesture_detect_Pipeline_VITIS_LOOP_26_1, i32 %gesture_mem, i32 %imu_data"   --->   Operation 23 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+
+State 11 <SV = 10> <Delay = 0.00>
+ST_11 : Operation 24 [2/2] (0.00ns)   --->   "%call_ln33 = call void @cnn_1d, i32 %imu_data, i32 %pred_out, i16 %conv_weights_layer1_weights, i16 %p_ZN12conv_weightsL14layer2_weightsE_0, i16 %layer3_weights_70, i16 %conv_weights_layer3_biases, i16 %p_ZN12conv_weightsL14layer4_weightsE_0_0, i16 %p_ZN12conv_weightsL14layer4_weightsE_0_1, i16 %p_ZN12conv_weightsL14layer4_weightsE_0_2, i16 %p_ZN12conv_weightsL14layer4_weightsE_0_3, i16 %p_ZN12conv_weightsL14layer4_weightsE_0_4, i16 %layer5_weights_69, i16 %conv_weights_layer5_biases, i14 %p_ZN7weightsL14layer1_weightsE_0, i16 %p_ZN7weightsL14layer1_weightsE_1, i15 %p_ZN7weightsL14layer1_weightsE_2, i14 %p_ZN7weightsL14layer1_weightsE_3, i15 %p_ZN7weightsL14layer1_weightsE_4" [main_gestures.cpp:33]   --->   Operation 24 'call' 'call_ln33' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+
+State 12 <SV = 11> <Delay = 0.00>
+ST_12 : Operation 25 [1/1] (0.00ns)   --->   "%spectopmodule_ln14 = spectopmodule void @_ssdm_op_SpecTopModule, void @empty_18" [main_gestures.cpp:14]   --->   Operation 25 'spectopmodule' 'spectopmodule_ln14' <Predicate = true> <Delay = 0.00>
+ST_12 : Operation 26 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %gesture_mem, void @empty_19, i32 0, i32 0, void @empty_20, i32 0, i32 1860, void @empty_21, void @empty_22, void @empty_20, i32 16, i32 16, i32 16, i32 16, void @empty_20, void @empty_20, i32 4294967295, i32 0, i32 0"   --->   Operation 26 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_12 : Operation 27 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i32 %gesture_mem"   --->   Operation 27 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_12 : Operation 28 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i32 %pred_out"   --->   Operation 28 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_12 : Operation 29 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %pred_out, void @empty_23, i32 4294967295, i32 4294967295, void @empty_9, i32 0, i32 0, void @empty_24, void @empty_7, void @empty_20, i32 0, i32 0, i32 0, i32 0, void @empty_20, void @empty_20, i32 4294967295, i32 0, i32 0"   --->   Operation 29 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_12 : Operation 30 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %pred_out, void @empty, i32 4294967295, i32 4294967295, void @empty_20, i32 0, i32 0, void @empty_20, void @empty_20, void @empty_20, i32 0, i32 0, i32 0, i32 0, void @empty_20, void @empty_20, i32 4294967295, i32 0, i32 0"   --->   Operation 30 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_12 : Operation 31 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 0, void @empty_23, i32 0, i32 0, void @empty_20, i32 0, i32 0, void @empty_24, void @empty_20, void @empty_20, i32 0, i32 0, i32 0, i32 0, void @empty_20, void @empty_20, i32 4294967295, i32 0, i32 0"   --->   Operation 31 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_12 : Operation 32 [1/2] (0.00ns)   --->   "%call_ln33 = call void @cnn_1d, i32 %imu_data, i32 %pred_out, i16 %conv_weights_layer1_weights, i16 %p_ZN12conv_weightsL14layer2_weightsE_0, i16 %layer3_weights_70, i16 %conv_weights_layer3_biases, i16 %p_ZN12conv_weightsL14layer4_weightsE_0_0, i16 %p_ZN12conv_weightsL14layer4_weightsE_0_1, i16 %p_ZN12conv_weightsL14layer4_weightsE_0_2, i16 %p_ZN12conv_weightsL14layer4_weightsE_0_3, i16 %p_ZN12conv_weightsL14layer4_weightsE_0_4, i16 %layer5_weights_69, i16 %conv_weights_layer5_biases, i14 %p_ZN7weightsL14layer1_weightsE_0, i16 %p_ZN7weightsL14layer1_weightsE_1, i15 %p_ZN7weightsL14layer1_weightsE_2, i14 %p_ZN7weightsL14layer1_weightsE_3, i15 %p_ZN7weightsL14layer1_weightsE_4" [main_gestures.cpp:33]   --->   Operation 32 'call' 'call_ln33' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+ST_12 : Operation 33 [1/1] (0.00ns)   --->   "%ret_ln34 = ret" [main_gestures.cpp:34]   --->   Operation 33 'ret' 'ret_ln34' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+STG Binding: 
+---------------- STG Properties BEGIN ----------------
+- Is combinational: 0
+- Is one-state seq: 0
+- Is datapath-only: 0
+- Is pipelined: 0
+- Is top level: 1
+Port [ Return ] is wired: 1; IO mode=ap_ctrl_hs:ce=0
+Port [ gesture_mem]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=4; pingpong=0; private_global=0; IO mode=m_axi:ce=0
+Port [ pred_out]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=0; pingpong=0; private_global=0; IO mode=ap_vld:ce=0
+Port [ conv_weights_layer1_weights]:  wired=0; compound=1; hidden=1; nouse=1; global=1; static=1; extern=0; dir=0; type=1; pingpong=0; private_global=0; MemPort=[1]; IO mode=ap_memory:ce=0
+Port [ p_ZN12conv_weightsL14layer2_weightsE_0]:  wired=0; compound=1; hidden=1; nouse=1; global=1; static=1; extern=0; dir=0; type=1; pingpong=0; private_global=0; MemPort=[1]; IO mode=ap_memory:ce=0
+Port [ layer3_weights_70]:  wired=0; compound=1; hidden=1; nouse=1; global=1; static=1; extern=0; dir=0; type=1; pingpong=0; private_global=0; MemPort=[1]; IO mode=ap_memory:ce=0
+Port [ conv_weights_layer3_biases]:  wired=0; compound=1; hidden=1; nouse=1; global=1; static=1; extern=0; dir=0; type=1; pingpong=0; private_global=0; MemPort=[1]; IO mode=ap_memory:ce=0
+Port [ p_ZN12conv_weightsL14layer4_weightsE_0_0]:  wired=0; compound=1; hidden=1; nouse=1; global=1; static=1; extern=0; dir=0; type=1; pingpong=0; private_global=0; MemPort=[1]; IO mode=ap_memory:ce=0
+Port [ p_ZN12conv_weightsL14layer4_weightsE_0_1]:  wired=0; compound=1; hidden=1; nouse=1; global=1; static=1; extern=0; dir=0; type=1; pingpong=0; private_global=0; MemPort=[1]; IO mode=ap_memory:ce=0
+Port [ p_ZN12conv_weightsL14layer4_weightsE_0_2]:  wired=0; compound=1; hidden=1; nouse=1; global=1; static=1; extern=0; dir=0; type=1; pingpong=0; private_global=0; MemPort=[1]; IO mode=ap_memory:ce=0
+Port [ p_ZN12conv_weightsL14layer4_weightsE_0_3]:  wired=0; compound=1; hidden=1; nouse=1; global=1; static=1; extern=0; dir=0; type=1; pingpong=0; private_global=0; MemPort=[1]; IO mode=ap_memory:ce=0
+Port [ p_ZN12conv_weightsL14layer4_weightsE_0_4]:  wired=0; compound=1; hidden=1; nouse=1; global=1; static=1; extern=0; dir=0; type=1; pingpong=0; private_global=0; MemPort=[1]; IO mode=ap_memory:ce=0
+Port [ layer5_weights_69]:  wired=0; compound=1; hidden=1; nouse=1; global=1; static=1; extern=0; dir=0; type=1; pingpong=0; private_global=0; MemPort=[1]; IO mode=ap_memory:ce=0
+Port [ conv_weights_layer5_biases]:  wired=0; compound=1; hidden=1; nouse=1; global=1; static=1; extern=0; dir=0; type=1; pingpong=0; private_global=0; MemPort=[1]; IO mode=ap_memory:ce=0
+Port [ p_ZN7weightsL14layer1_weightsE_0]:  wired=0; compound=1; hidden=1; nouse=1; global=1; static=1; extern=0; dir=0; type=1; pingpong=0; private_global=0; MemPort=[1]; IO mode=ap_memory:ce=0
+Port [ p_ZN7weightsL14layer1_weightsE_1]:  wired=0; compound=1; hidden=1; nouse=1; global=1; static=1; extern=0; dir=0; type=1; pingpong=0; private_global=0; MemPort=[1]; IO mode=ap_memory:ce=0
+Port [ p_ZN7weightsL14layer1_weightsE_2]:  wired=0; compound=1; hidden=1; nouse=1; global=1; static=1; extern=0; dir=0; type=1; pingpong=0; private_global=0; MemPort=[1]; IO mode=ap_memory:ce=0
+Port [ p_ZN7weightsL14layer1_weightsE_3]:  wired=0; compound=1; hidden=1; nouse=1; global=1; static=1; extern=0; dir=0; type=1; pingpong=0; private_global=0; MemPort=[1]; IO mode=ap_memory:ce=0
+Port [ p_ZN7weightsL14layer1_weightsE_4]:  wired=0; compound=1; hidden=1; nouse=1; global=1; static=1; extern=0; dir=0; type=1; pingpong=0; private_global=0; MemPort=[1]; IO mode=ap_memory:ce=0
+---------------- STG Properties END ------------------
+
+---------------- Datapath Model BEGIN ----------------
+
+<LifeTime>
+<method=bitvector/>
+imu_data           (alloca       ) [ 0011111111111]
+empty              (readreq      ) [ 0000000000000]
+call_ln0           (call         ) [ 0000000000000]
+spectopmodule_ln14 (spectopmodule) [ 0000000000000]
+specinterface_ln0  (specinterface) [ 0000000000000]
+specbitsmap_ln0    (specbitsmap  ) [ 0000000000000]
+specbitsmap_ln0    (specbitsmap  ) [ 0000000000000]
+specinterface_ln0  (specinterface) [ 0000000000000]
+specinterface_ln0  (specinterface) [ 0000000000000]
+specinterface_ln0  (specinterface) [ 0000000000000]
+call_ln33          (call         ) [ 0000000000000]
+ret_ln34           (ret          ) [ 0000000000000]
+</LifeTime>
+
+<model>
+
+<comp_list>
+<comp id="0" class="1000" name="gesture_mem">
+<pin_list>
+<pin id="1" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="gesture_mem"/><MemPortTyVec>0 </MemPortTyVec>
+</StgValue>
+</bind>
+</comp>
+
+<comp id="2" class="1000" name="pred_out">
+<pin_list>
+<pin id="3" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="pred_out"/></StgValue>
+</bind>
+</comp>
+
+<comp id="4" class="1000" name="conv_weights_layer1_weights">
+<pin_list>
+<pin id="5" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="conv_weights_layer1_weights"/><MemPortTyVec>1 </MemPortTyVec>
+</StgValue>
+</bind>
+</comp>
+
+<comp id="6" class="1000" name="p_ZN12conv_weightsL14layer2_weightsE_0">
+<pin_list>
+<pin id="7" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_ZN12conv_weightsL14layer2_weightsE_0"/><MemPortTyVec>1 </MemPortTyVec>
+</StgValue>
+</bind>
+</comp>
+
+<comp id="8" class="1000" name="layer3_weights_70">
+<pin_list>
+<pin id="9" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="layer3_weights_70"/><MemPortTyVec>1 </MemPortTyVec>
+</StgValue>
+</bind>
+</comp>
+
+<comp id="10" class="1000" name="conv_weights_layer3_biases">
+<pin_list>
+<pin id="11" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="conv_weights_layer3_biases"/><MemPortTyVec>1 </MemPortTyVec>
+</StgValue>
+</bind>
+</comp>
+
+<comp id="12" class="1000" name="p_ZN12conv_weightsL14layer4_weightsE_0_0">
+<pin_list>
+<pin id="13" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_ZN12conv_weightsL14layer4_weightsE_0_0"/><MemPortTyVec>1 </MemPortTyVec>
+</StgValue>
+</bind>
+</comp>
+
+<comp id="14" class="1000" name="p_ZN12conv_weightsL14layer4_weightsE_0_1">
+<pin_list>
+<pin id="15" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_ZN12conv_weightsL14layer4_weightsE_0_1"/><MemPortTyVec>1 </MemPortTyVec>
+</StgValue>
+</bind>
+</comp>
+
+<comp id="16" class="1000" name="p_ZN12conv_weightsL14layer4_weightsE_0_2">
+<pin_list>
+<pin id="17" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_ZN12conv_weightsL14layer4_weightsE_0_2"/><MemPortTyVec>1 </MemPortTyVec>
+</StgValue>
+</bind>
+</comp>
+
+<comp id="18" class="1000" name="p_ZN12conv_weightsL14layer4_weightsE_0_3">
+<pin_list>
+<pin id="19" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_ZN12conv_weightsL14layer4_weightsE_0_3"/><MemPortTyVec>1 </MemPortTyVec>
+</StgValue>
+</bind>
+</comp>
+
+<comp id="20" class="1000" name="p_ZN12conv_weightsL14layer4_weightsE_0_4">
+<pin_list>
+<pin id="21" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_ZN12conv_weightsL14layer4_weightsE_0_4"/><MemPortTyVec>1 </MemPortTyVec>
+</StgValue>
+</bind>
+</comp>
+
+<comp id="22" class="1000" name="layer5_weights_69">
+<pin_list>
+<pin id="23" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="layer5_weights_69"/><MemPortTyVec>1 </MemPortTyVec>
+</StgValue>
+</bind>
+</comp>
+
+<comp id="24" class="1000" name="conv_weights_layer5_biases">
+<pin_list>
+<pin id="25" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="conv_weights_layer5_biases"/><MemPortTyVec>1 </MemPortTyVec>
+</StgValue>
+</bind>
+</comp>
+
+<comp id="26" class="1000" name="p_ZN7weightsL14layer1_weightsE_0">
+<pin_list>
+<pin id="27" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_ZN7weightsL14layer1_weightsE_0"/><MemPortTyVec>1 </MemPortTyVec>
+</StgValue>
+</bind>
+</comp>
+
+<comp id="28" class="1000" name="p_ZN7weightsL14layer1_weightsE_1">
+<pin_list>
+<pin id="29" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_ZN7weightsL14layer1_weightsE_1"/><MemPortTyVec>1 </MemPortTyVec>
+</StgValue>
+</bind>
+</comp>
+
+<comp id="30" class="1000" name="p_ZN7weightsL14layer1_weightsE_2">
+<pin_list>
+<pin id="31" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_ZN7weightsL14layer1_weightsE_2"/><MemPortTyVec>1 </MemPortTyVec>
+</StgValue>
+</bind>
+</comp>
+
+<comp id="32" class="1000" name="p_ZN7weightsL14layer1_weightsE_3">
+<pin_list>
+<pin id="33" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_ZN7weightsL14layer1_weightsE_3"/><MemPortTyVec>1 </MemPortTyVec>
+</StgValue>
+</bind>
+</comp>
+
+<comp id="34" class="1000" name="p_ZN7weightsL14layer1_weightsE_4">
+<pin_list>
+<pin id="35" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="p_ZN7weightsL14layer1_weightsE_4"/><MemPortTyVec>1 </MemPortTyVec>
+</StgValue>
+</bind>
+</comp>
+
+<comp id="36" class="1001" name="const_36">
+<pin_list>
+<pin id="37" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="38" class="1001" name="const_38">
+<pin_list>
+<pin id="39" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_ReadReq.m_axi.p1i32"/></StgValue>
+</bind>
+</comp>
+
+<comp id="40" class="1001" name="const_40">
+<pin_list>
+<pin id="41" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="42" class="1001" name="const_42">
+<pin_list>
+<pin id="43" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="gesture_detect_Pipeline_VITIS_LOOP_26_1"/></StgValue>
+</bind>
+</comp>
+
+<comp id="44" class="1001" name="const_44">
+<pin_list>
+<pin id="45" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="cnn_1d"/></StgValue>
+</bind>
+</comp>
+
+<comp id="46" class="1001" name="const_46">
+<pin_list>
+<pin id="47" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_SpecTopModule"/></StgValue>
+</bind>
+</comp>
+
+<comp id="48" class="1001" name="const_48">
+<pin_list>
+<pin id="49" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_18"/></StgValue>
+</bind>
+</comp>
+
+<comp id="50" class="1001" name="const_50">
+<pin_list>
+<pin id="51" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_SpecInterface"/></StgValue>
+</bind>
+</comp>
+
+<comp id="52" class="1001" name="const_52">
+<pin_list>
+<pin id="53" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_19"/></StgValue>
+</bind>
+</comp>
+
+<comp id="54" class="1001" name="const_54">
+<pin_list>
+<pin id="55" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="56" class="1001" name="const_56">
+<pin_list>
+<pin id="57" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_20"/></StgValue>
+</bind>
+</comp>
+
+<comp id="58" class="1001" name="const_58">
+<pin_list>
+<pin id="59" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="60" class="1001" name="const_60">
+<pin_list>
+<pin id="61" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_21"/></StgValue>
+</bind>
+</comp>
+
+<comp id="62" class="1001" name="const_62">
+<pin_list>
+<pin id="63" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_22"/></StgValue>
+</bind>
+</comp>
+
+<comp id="64" class="1001" name="const_64">
+<pin_list>
+<pin id="65" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="66" class="1001" name="const_66">
+<pin_list>
+<pin id="67" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="68" class="1001" name="const_68">
+<pin_list>
+<pin id="69" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_SpecBitsMap"/></StgValue>
+</bind>
+</comp>
+
+<comp id="70" class="1001" name="const_70">
+<pin_list>
+<pin id="71" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_23"/></StgValue>
+</bind>
+</comp>
+
+<comp id="72" class="1001" name="const_72">
+<pin_list>
+<pin id="73" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_9"/></StgValue>
+</bind>
+</comp>
+
+<comp id="74" class="1001" name="const_74">
+<pin_list>
+<pin id="75" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_24"/></StgValue>
+</bind>
+</comp>
+
+<comp id="76" class="1001" name="const_76">
+<pin_list>
+<pin id="77" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_7"/></StgValue>
+</bind>
+</comp>
+
+<comp id="78" class="1001" name="const_78">
+<pin_list>
+<pin id="79" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty"/></StgValue>
+</bind>
+</comp>
+
+<comp id="80" class="1004" name="imu_data_alloca_fu_80">
+<pin_list>
+<pin id="81" dir="0" index="0" bw="1" slack="0"/>
+<pin id="82" dir="1" index="1" bw="32" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="imu_data/1 "/>
+</bind>
+</comp>
+
+<comp id="84" class="1004" name="grp_readreq_fu_84">
+<pin_list>
+<pin id="85" dir="0" index="0" bw="1" slack="0"/>
+<pin id="86" dir="0" index="1" bw="32" slack="0"/>
+<pin id="87" dir="0" index="2" bw="12" slack="0"/>
+<pin id="88" dir="1" index="3" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="readreq(1154) " fcode="readreq"/>
+<opset="empty/1 "/>
+</bind>
+</comp>
+
+<comp id="92" class="1004" name="grp_gesture_detect_Pipeline_VITIS_LOOP_26_1_fu_92">
+<pin_list>
+<pin id="93" dir="0" index="0" bw="0" slack="0"/>
+<pin id="94" dir="0" index="1" bw="32" slack="0"/>
+<pin id="95" dir="0" index="2" bw="32" slack="2147483647"/>
+<pin id="96" dir="1" index="3" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="call(48) " fcode="call"/>
+<opset="call_ln0/9 "/>
+</bind>
+</comp>
+
+<comp id="99" class="1004" name="grp_cnn_1d_fu_99">
+<pin_list>
+<pin id="100" dir="0" index="0" bw="0" slack="0"/>
+<pin id="101" dir="0" index="1" bw="32" slack="2147483647"/>
+<pin id="102" dir="0" index="2" bw="32" slack="0"/>
+<pin id="103" dir="0" index="3" bw="16" slack="0"/>
+<pin id="104" dir="0" index="4" bw="16" slack="0"/>
+<pin id="105" dir="0" index="5" bw="16" slack="0"/>
+<pin id="106" dir="0" index="6" bw="16" slack="0"/>
+<pin id="107" dir="0" index="7" bw="16" slack="0"/>
+<pin id="108" dir="0" index="8" bw="16" slack="0"/>
+<pin id="109" dir="0" index="9" bw="16" slack="0"/>
+<pin id="110" dir="0" index="10" bw="16" slack="0"/>
+<pin id="111" dir="0" index="11" bw="16" slack="0"/>
+<pin id="112" dir="0" index="12" bw="16" slack="0"/>
+<pin id="113" dir="0" index="13" bw="16" slack="0"/>
+<pin id="114" dir="0" index="14" bw="14" slack="0"/>
+<pin id="115" dir="0" index="15" bw="16" slack="0"/>
+<pin id="116" dir="0" index="16" bw="15" slack="0"/>
+<pin id="117" dir="0" index="17" bw="14" slack="0"/>
+<pin id="118" dir="0" index="18" bw="15" slack="0"/>
+<pin id="119" dir="1" index="19" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="call(48) " fcode="call"/>
+<opset="call_ln33/11 "/>
+</bind>
+</comp>
+
+</comp_list>
+
+<net_list>
+<net id="83"><net_src comp="36" pin="0"/><net_sink comp="80" pin=0"/></net>
+
+<net id="89"><net_src comp="38" pin="0"/><net_sink comp="84" pin=0"/></net>
+
+<net id="90"><net_src comp="0" pin="0"/><net_sink comp="84" pin=1"/></net>
+
+<net id="91"><net_src comp="40" pin="0"/><net_sink comp="84" pin=2"/></net>
+
+<net id="97"><net_src comp="42" pin="0"/><net_sink comp="92" pin=0"/></net>
+
+<net id="98"><net_src comp="0" pin="0"/><net_sink comp="92" pin=1"/></net>
+
+<net id="120"><net_src comp="44" pin="0"/><net_sink comp="99" pin=0"/></net>
+
+<net id="121"><net_src comp="2" pin="0"/><net_sink comp="99" pin=2"/></net>
+
+<net id="122"><net_src comp="4" pin="0"/><net_sink comp="99" pin=3"/></net>
+
+<net id="123"><net_src comp="6" pin="0"/><net_sink comp="99" pin=4"/></net>
+
+<net id="124"><net_src comp="8" pin="0"/><net_sink comp="99" pin=5"/></net>
+
+<net id="125"><net_src comp="10" pin="0"/><net_sink comp="99" pin=6"/></net>
+
+<net id="126"><net_src comp="12" pin="0"/><net_sink comp="99" pin=7"/></net>
+
+<net id="127"><net_src comp="14" pin="0"/><net_sink comp="99" pin=8"/></net>
+
+<net id="128"><net_src comp="16" pin="0"/><net_sink comp="99" pin=9"/></net>
+
+<net id="129"><net_src comp="18" pin="0"/><net_sink comp="99" pin=10"/></net>
+
+<net id="130"><net_src comp="20" pin="0"/><net_sink comp="99" pin=11"/></net>
+
+<net id="131"><net_src comp="22" pin="0"/><net_sink comp="99" pin=12"/></net>
+
+<net id="132"><net_src comp="24" pin="0"/><net_sink comp="99" pin=13"/></net>
+
+<net id="133"><net_src comp="26" pin="0"/><net_sink comp="99" pin=14"/></net>
+
+<net id="134"><net_src comp="28" pin="0"/><net_sink comp="99" pin=15"/></net>
+
+<net id="135"><net_src comp="30" pin="0"/><net_sink comp="99" pin=16"/></net>
+
+<net id="136"><net_src comp="32" pin="0"/><net_sink comp="99" pin=17"/></net>
+
+<net id="137"><net_src comp="34" pin="0"/><net_sink comp="99" pin=18"/></net>
+
+</net_list>
+
+</model> 
+---------------- Datapath Model END ------------------
+
+* FSMD analyzer results:
+  - Output states:
+	Port: pred_out | {11 12 }
+ - Input state : 
+	Port: gesture_detect : gesture_mem | {1 2 3 4 5 6 7 8 9 10 }
+	Port: gesture_detect : conv_weights_layer1_weights | {11 12 }
+	Port: gesture_detect : p_ZN12conv_weightsL14layer2_weightsE_0 | {11 12 }
+	Port: gesture_detect : layer3_weights_70 | {11 12 }
+	Port: gesture_detect : conv_weights_layer3_biases | {11 12 }
+	Port: gesture_detect : p_ZN12conv_weightsL14layer4_weightsE_0_0 | {11 12 }
+	Port: gesture_detect : p_ZN12conv_weightsL14layer4_weightsE_0_1 | {11 12 }
+	Port: gesture_detect : p_ZN12conv_weightsL14layer4_weightsE_0_2 | {11 12 }
+	Port: gesture_detect : p_ZN12conv_weightsL14layer4_weightsE_0_3 | {11 12 }
+	Port: gesture_detect : p_ZN12conv_weightsL14layer4_weightsE_0_4 | {11 12 }
+	Port: gesture_detect : layer5_weights_69 | {11 12 }
+	Port: gesture_detect : conv_weights_layer5_biases | {11 12 }
+	Port: gesture_detect : p_ZN7weightsL14layer1_weightsE_0 | {11 12 }
+	Port: gesture_detect : p_ZN7weightsL14layer1_weightsE_1 | {11 12 }
+	Port: gesture_detect : p_ZN7weightsL14layer1_weightsE_2 | {11 12 }
+	Port: gesture_detect : p_ZN7weightsL14layer1_weightsE_3 | {11 12 }
+	Port: gesture_detect : p_ZN7weightsL14layer1_weightsE_4 | {11 12 }
+  - Chain level:
+	State 1
+	State 2
+	State 3
+	State 4
+	State 5
+	State 6
+	State 7
+	State 8
+	State 9
+	State 10
+	State 11
+	State 12
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+
+* Functional unit list:
+|----------|---------------------------------------------------|---------|---------|---------|---------|---------|---------|
+| Operation|                  Functional Unit                  |   BRAM  |   DSP   |  Delay  |    FF   |   LUT   |   URAM  |
+|----------|---------------------------------------------------|---------|---------|---------|---------|---------|---------|
+|   call   | grp_gesture_detect_Pipeline_VITIS_LOOP_26_1_fu_92 |    0    |    1    |  3.176  |   100   |   107   |    0    |
+|          |                  grp_cnn_1d_fu_99                 |    0    |    30   | 131.648 |   9563  |   5854  |    0    |
+|----------|---------------------------------------------------|---------|---------|---------|---------|---------|---------|
+|  readreq |                 grp_readreq_fu_84                 |    0    |    0    |    0    |    0    |    0    |    0    |
+|----------|---------------------------------------------------|---------|---------|---------|---------|---------|---------|
+|   Total  |                                                   |    0    |    31   | 134.824 |   9663  |   5961  |    0    |
+|----------|---------------------------------------------------|---------|---------|---------|---------|---------|---------|
+
+Memories:
++----------------------------------------+--------+--------+--------+--------+
+|                                        |  BRAM  |   FF   |   LUT  |  URAM  |
++----------------------------------------+--------+--------+--------+--------+
+|       conv_weights_layer1_weights      |    -   |   16   |   126  |    -   |
+|       conv_weights_layer3_biases       |    0   |   16   |    5   |    -   |
+|       conv_weights_layer5_biases       |    0   |   16   |    7   |    -   |
+|                imu_data                |    4   |    0   |    0   |    0   |
+|            layer3_weights_70           |    1   |    0   |    0   |    -   |
+|            layer5_weights_69           |    1   |    0   |    0   |    -   |
+| p_ZN12conv_weightsL14layer2_weightsE_0 |    0   |   16   |   15   |    -   |
+|p_ZN12conv_weightsL14layer4_weightsE_0_0|    0   |   16   |    5   |    -   |
+|p_ZN12conv_weightsL14layer4_weightsE_0_1|    0   |   16   |    5   |    -   |
+|p_ZN12conv_weightsL14layer4_weightsE_0_2|    0   |   16   |    5   |    -   |
+|p_ZN12conv_weightsL14layer4_weightsE_0_3|    0   |   16   |    5   |    -   |
+|p_ZN12conv_weightsL14layer4_weightsE_0_4|    0   |   16   |    5   |    -   |
+|    p_ZN7weightsL14layer1_weightsE_0    |    2   |    0   |    0   |    -   |
+|    p_ZN7weightsL14layer1_weightsE_1    |    2   |    0   |    0   |    -   |
+|    p_ZN7weightsL14layer1_weightsE_2    |    2   |    0   |    0   |    -   |
+|    p_ZN7weightsL14layer1_weightsE_3    |    2   |    0   |    0   |    -   |
+|    p_ZN7weightsL14layer1_weightsE_4    |    2   |    0   |    0   |    -   |
++----------------------------------------+--------+--------+--------+--------+
+|                  Total                 |   16   |   144  |   178  |    0   |
++----------------------------------------+--------+--------+--------+--------+
+
+* Register list:
+N/A
+
+* Multiplexer (MUX) list: 
+|--------|------|------|------|--------|
+|  Comp  |  Pin | Size |  BW  | S x BW |
+|--------|------|------|------|--------|
+|  Total |      |      |      |    0   |
+|--------|------|------|------|--------|
+
+
+
+* Summary:
++-----------+--------+--------+--------+--------+--------+--------+
+|           |  BRAM  |   DSP  |  Delay |   FF   |   LUT  |  URAM  |
++-----------+--------+--------+--------+--------+--------+--------+
+|  Function |    0   |   31   |   134  |  9663  |  5961  |    0   |
+|   Memory  |   16   |    -   |    -   |   144  |   178  |    0   |
+|Multiplexer|    -   |    -   |    -   |    -   |    -   |    -   |
+|  Register |    -   |    -   |    -   |    -   |    -   |    -   |
++-----------+--------+--------+--------+--------+--------+--------+
+|   Total   |   16   |   31   |   134  |  9807  |  6139  |    0   |
++-----------+--------+--------+--------+--------+--------+--------+

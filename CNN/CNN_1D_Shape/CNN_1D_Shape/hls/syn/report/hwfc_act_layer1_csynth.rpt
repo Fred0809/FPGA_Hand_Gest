@@ -1,0 +1,166 @@
+
+
+================================================================
+== Vitis HLS Report for 'hwfc_act_layer1'
+================================================================
+* Date:           Mon Dec 14 10:27:32 2026
+
+* Version:        2025.1 (Build 6135595 on May 21 2025)
+* Project:        CNN_1D_Shape
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+---------+----------+------------+
+    |  Clock |  Target | Estimated| Uncertainty|
+    +--------+---------+----------+------------+
+    |ap_clk  |  8.00 ns|  4.838 ns|     2.16 ns|
+    +--------+---------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+-----------+-----------+-----+-----+------------------------------------------------+
+    |  Latency (cycles) |   Latency (absolute)  |  Interval |                    Pipeline                    |
+    |   min   |   max   |    min    |    max    | min | max |                      Type                      |
+    +---------+---------+-----------+-----------+-----+-----+------------------------------------------------+
+    |        8|        8|  64.000 ns|  64.000 ns|    6|    6|  loop auto-rewind stp (delay=0 clock cycles(s))|
+    +---------+---------+-----------+-----------+-----+-----+------------------------------------------------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +-------------+---------+---------+----------+-----------+-----------+------+----------+
+        |             |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
+        |  Loop Name  |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
+        +-------------+---------+---------+----------+-----------+-----------+------+----------+
+        |- lp_actf_3  |        6|        6|         3|          1|          1|     5|       yes|
+        +-------------+---------+---------+----------+-----------+-----------+------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+-------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
++-----------------+---------+-----+--------+-------+-----+
+|DSP              |        -|    -|       -|      -|    -|
+|Expression       |        -|    -|       0|    135|    -|
+|FIFO             |        -|    -|       -|      -|    -|
+|Instance         |        -|    -|       -|      -|    -|
+|Memory           |        -|    -|       -|      -|    -|
+|Multiplexer      |        -|    -|       0|     81|    -|
+|Register         |        -|    -|     145|      -|    -|
++-----------------+---------+-----+--------+-------+-----+
+|Total            |        0|    0|     145|    216|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Available        |      280|  220|  106400|  53200|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Utilization (%)  |        0|    0|      ~0|     ~0|    0|
++-----------------+---------+-----+--------+-------+-----+
+
++ Detail: 
+    * Instance: 
+    N/A
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +--------------------------------+----------+----+---+----+------------+------------+
+    |          Variable Name         | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +--------------------------------+----------+----+---+----+------------+------------+
+    |i_4_fu_87_p2                    |         +|   0|  0|  11|           3|           1|
+    |ap_condition_143                |       and|   0|  0|   2|           1|           1|
+    |ap_condition_227                |       and|   0|  0|   2|           1|           1|
+    |icmp_ln34_fu_81_p2              |      icmp|   0|  0|  11|           3|           3|
+    |icmp_ln36_fu_107_p2             |      icmp|   0|  0|  39|          32|          32|
+    |ap_block_pp0_stage0_01001_grp0  |        or|   0|  0|   2|           1|           1|
+    |ap_block_pp0_stage0_11001       |        or|   0|  0|   2|           1|           1|
+    |max_idx_1_fu_119_p3             |    select|   0|  0|  32|           1|          32|
+    |max_val_1_fu_112_p3             |    select|   0|  0|  32|           1|          32|
+    |ap_enable_pp0                   |       xor|   0|  0|   2|           1|           2|
+    +--------------------------------+----------+----+---+----+------------+------------+
+    |Total                           |          |   0|  0| 135|          45|         106|
+    +--------------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +-------------------------------+----+-----------+-----+-----------+
+    |              Name             | LUT| Input Size| Bits| Total Bits|
+    +-------------------------------+----+-----------+-----+-----------+
+    |ap_done_int                    |   9|          2|    1|          2|
+    |ap_enable_reg_pp0_iter1        |   9|          2|    1|          2|
+    |ap_sig_allocacmp_i_3           |   9|          2|    3|          6|
+    |ap_sig_allocacmp_max_idx_load  |   9|          2|   32|         64|
+    |i_fu_46                        |   9|          2|    3|          6|
+    |max_idx_fu_42                  |   9|          2|   32|         64|
+    |max_val_fu_38                  |   9|          2|   32|         64|
+    |pred_out                       |   9|          2|   32|         64|
+    |temp_output_i_blk_n            |   9|          2|    1|          2|
+    +-------------------------------+----+-----------+-----+-----------+
+    |Total                          |  81|         18|  137|        274|
+    +-------------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +-------------------------------------------------+----+----+-----+-----------+
+    |                       Name                      | FF | LUT| Bits| Const Bits|
+    +-------------------------------------------------+----+----+-----+-----------+
+    |ap_CS_fsm                                        |   1|   0|    1|          0|
+    |ap_block_pp0_stage0_subdone_grp0_done_reg        |   1|   0|    1|          0|
+    |ap_block_pp0_stage0_subdone_grp0_done_reg_iter0  |   1|   0|    1|          0|
+    |ap_done_reg                                      |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter1                          |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter2                          |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter1_reg                 |   1|   0|    1|          0|
+    |i_3_reg_163                                      |   3|   0|    3|          0|
+    |i_3_reg_163_pp0_iter1_reg                        |   3|   0|    3|          0|
+    |i_fu_46                                          |   3|   0|    3|          0|
+    |icmp_ln34_reg_168                                |   1|   0|    1|          0|
+    |input_reg_172                                    |  32|   0|   32|          0|
+    |max_idx_fu_42                                    |  32|   0|   32|          0|
+    |max_val_fu_38                                    |  32|   0|   32|          0|
+    |pred_out_preg                                    |  32|   0|   32|          0|
+    +-------------------------------------------------+----+----+-----+-----------+
+    |Total                                            | 145|   0|  145|          0|
+    +-------------------------------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++------------------------------+-----+-----+------------+-----------------+--------------+
+|           RTL Ports          | Dir | Bits|  Protocol  |  Source Object  |    C Type    |
++------------------------------+-----+-----+------------+-----------------+--------------+
+|ap_clk                        |   in|    1|  ap_ctrl_hs|  hwfc_act_layer1|  return value|
+|ap_rst                        |   in|    1|  ap_ctrl_hs|  hwfc_act_layer1|  return value|
+|ap_start                      |   in|    1|  ap_ctrl_hs|  hwfc_act_layer1|  return value|
+|ap_done                       |  out|    1|  ap_ctrl_hs|  hwfc_act_layer1|  return value|
+|ap_continue                   |   in|    1|  ap_ctrl_hs|  hwfc_act_layer1|  return value|
+|ap_idle                       |  out|    1|  ap_ctrl_hs|  hwfc_act_layer1|  return value|
+|ap_ready                      |  out|    1|  ap_ctrl_hs|  hwfc_act_layer1|  return value|
+|temp_output_i_dout            |   in|   32|     ap_fifo|    temp_output_i|       pointer|
+|temp_output_i_empty_n         |   in|    1|     ap_fifo|    temp_output_i|       pointer|
+|temp_output_i_read            |  out|    1|     ap_fifo|    temp_output_i|       pointer|
+|temp_output_i_num_data_valid  |   in|    3|     ap_fifo|    temp_output_i|       pointer|
+|temp_output_i_fifo_cap        |   in|    3|     ap_fifo|    temp_output_i|       pointer|
+|pred_out                      |  out|   32|      ap_vld|         pred_out|       pointer|
+|pred_out_ap_vld               |  out|    1|      ap_vld|         pred_out|       pointer|
++------------------------------+-----+-----+------------+-----------------+--------------+
+

@@ -1,0 +1,233 @@
+<profile>
+
+<section name = "Vitis HLS Report for 'hwconv_layer5'" level="0">
+<item name = "Date">Mon Dec 14 10:27:30 2026
+</item>
+<item name = "Version">2025.1 (Build 6135595 on May 21 2025)</item>
+<item name = "Project">CNN_1D_Shape</item>
+<item name = "Solution">hls (Vivado IP Flow Target)</item>
+<item name = "Product family">zynq</item>
+<item name = "Target device">xc7z020-clg400-1</item>
+</section>
+
+<section name = "Performance Estimates" level="0">
+<item name = "Timing">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="4">Clock, Target, Estimated, Uncertainty</keys>
+<column name="ap_clk">8.00 ns, 5.745 ns, 2.16 ns</column>
+</table>
+</item>
+</section>
+</item>
+<item name = "Latency">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="8">, min, max, min, max, min, max, Type</keys>
+<column name="">42561, 42561, 0.340 ms, 0.340 ms, 42561, 42561, no</column>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="0">
+<keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
+<column name="grp_hwconv_layer5_Pipeline_lp_cnv5_ch_st_fu_209">hwconv_layer5_Pipeline_lp_cnv5_ch_st, 22, 22, 0.176 us, 0.176 us, 21, 21, loop auto-rewind stp (delay=0 clock cycles(s))</column>
+</table>
+</item>
+<item name = "Loop"><table name="" hasTotal="0">
+<keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
+<column name="- lp_cnv5_dim">42560, 42560, 560, -, -, 76, no</column>
+<column name=" + lp_cnv5_kf_lp_cnv5_ch">533, 533, 15, 1, 1, 520, yes</column>
+</table>
+</item>
+</section>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Utilization Estimates" level="0">
+<item name = "Summary"><table name="" hasTotal="1">
+<keys size="6">Name, BRAM_18K, DSP, FF, LUT, URAM</keys>
+<column name="DSP">-, -, -, -, -</column>
+<column name="Expression">-, -, 0, 648, -</column>
+<column name="FIFO">-, -, -, -, -</column>
+<column name="Instance">-, 2, 179, 168, -</column>
+<column name="Memory">1, -, 48, 17, 0</column>
+<column name="Multiplexer">-, -, 0, 181, -</column>
+<column name="Register">-, -, 957, 192, -</column>
+<specialColumn name="Available">280, 220, 106400, 53200, 0</specialColumn>
+<specialColumn name="Utilization (%)">~0, ~0, 1, 2, 0</specialColumn>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="1">
+<keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
+<column name="ctlz_32_32_1_1_U74">ctlz_32_32_1_1, 0, 0, 0, 44, 0</column>
+<column name="dcmp_64ns_64ns_1_2_no_dsp_1_U72">dcmp_64ns_64ns_1_2_no_dsp_1, 0, 0, 0, 0, 0</column>
+<column name="grp_hwconv_layer5_Pipeline_lp_cnv5_ch_st_fu_209">hwconv_layer5_Pipeline_lp_cnv5_ch_st, 0, 0, 13, 75, 0</column>
+<column name="mul_32s_16s_48_3_1_U73">mul_32s_16s_48_3_1, 0, 2, 166, 49, 0</column>
+</table>
+</item>
+<item name = "DSP"><table name="" hasTotal="0">
+<keys size="3">Instance, Module, Expression</keys>
+</table>
+</item>
+<item name = "Memory"><table name="" hasTotal="1">
+<keys size="10">Memory, Module, BRAM_18K, FF, LUT, URAM, Words, Bits, Banks, W*Bits*Banks</keys>
+<column name="conv_weights_layer5_biases_U">hwconv_layer5_conv_weights_layer5_biases_ROM_AUTO_1R, 0, 16, 7, 0, 26, 16, 1, 416</column>
+<column name="layer5_weights_69_U">hwconv_layer5_layer5_weights_69_ROM_AUTO_1R, 1, 0, 0, 0, 520, 16, 1, 8320</column>
+<column name="line_buffer_U">hwconv_layer5_line_buffer_RAM_AUTO_1R1W, 0, 32, 10, 0, 20, 32, 1, 640</column>
+</table>
+</item>
+<item name = "FIFO"><table name="" hasTotal="1">
+<keys size="8">Name, BRAM_18K, FF, LUT, URAM, Depth, Bits, Size:D*B</keys>
+</table>
+</item>
+<item name = "Expression"><table name="" hasTotal="1">
+<keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
+<column name="add_ln259_1_fu_263_p2">+, 0, 0, 13, 10, 1</column>
+<column name="add_ln259_fu_269_p2">+, 0, 0, 13, 5, 1</column>
+<column name="add_ln263_fu_297_p2">+, 0, 0, 13, 5, 1</column>
+<column name="add_ln269_1_fu_334_p2">+, 0, 0, 10, 10, 10</column>
+<column name="add_ln269_2_fu_325_p2">+, 0, 0, 10, 10, 10</column>
+<column name="add_ln269_fu_380_p2">+, 0, 0, 55, 48, 48</column>
+<column name="add_ln273_1_fu_493_p2">+, 0, 0, 12, 11, 11</column>
+<column name="add_ln273_fu_438_p2">+, 0, 0, 14, 6, 5</column>
+<column name="i_6_fu_239_p2">+, 0, 0, 14, 7, 1</column>
+<column name="total_fu_398_p2">+, 0, 0, 39, 32, 32</column>
+<column name="sub_ln273_1_fu_484_p2">-, 0, 0, 14, 5, 6</column>
+<column name="sub_ln273_fu_411_p2">-, 0, 0, 39, 1, 32</column>
+<column name="LD_fu_506_p5">1003, 0, 0, 2, 64, 12</column>
+<column name="ap_block_pp0_stage0_00001">and, 0, 0, 2, 1, 1</column>
+<column name="ap_block_state19_pp0_stage0_iter14">and, 0, 0, 2, 1, 1</column>
+<column name="icmp_ln235_fu_233_p2">icmp, 0, 0, 14, 7, 7</column>
+<column name="icmp_ln259_fu_257_p2">icmp, 0, 0, 13, 10, 10</column>
+<column name="icmp_ln263_1_fu_340_p2">icmp, 0, 0, 13, 5, 5</column>
+<column name="icmp_ln263_fu_275_p2">icmp, 0, 0, 13, 5, 5</column>
+<column name="icmp_ln273_fu_522_p2">icmp, 0, 0, 39, 32, 1</column>
+<column name="ap_block_state1">or, 0, 0, 2, 1, 1</column>
+<column name="empty_fu_527_p2">or, 0, 0, 2, 1, 1</column>
+<column name="output_flatten_din">select, 0, 0, 32, 1, 1</column>
+<column name="select_ln259_fu_289_p3">select, 0, 0, 5, 1, 5</column>
+<column name="select_ln261_1_fu_365_p3">select, 0, 0, 32, 1, 1</column>
+<column name="select_ln261_fu_281_p3">select, 0, 0, 5, 1, 1</column>
+<column name="select_ln273_1_fu_476_p3">select, 0, 0, 10, 1, 10</column>
+<column name="select_ln273_fu_417_p3">select, 0, 0, 32, 1, 32</column>
+<column name="shl_ln273_fu_450_p2">shl, 0, 0, 182, 64, 64</column>
+<column name="ap_enable_pp0">xor, 0, 0, 2, 1, 2</column>
+</table>
+</item>
+<item name = "Multiplexer"><table name="" hasTotal="1">
+<keys size="5">Name, LUT, Input Size, Bits, Total Bits</keys>
+<column name="ap_NS_fsm">37, 7, 1, 7</column>
+<column name="ap_done">9, 2, 1, 2</column>
+<column name="ap_enable_reg_pp0_iter14">9, 2, 1, 2</column>
+<column name="ap_enable_reg_pp0_iter8">9, 2, 1, 2</column>
+<column name="ap_phi_mux_ch_1_phi_fu_191_p4">9, 2, 5, 10</column>
+<column name="ap_phi_mux_kn_phi_fu_180_p4">9, 2, 5, 10</column>
+<column name="ap_phi_mux_sum_phi_fu_202_p4">9, 2, 32, 64</column>
+<column name="ch_1_reg_187">9, 2, 5, 10</column>
+<column name="i_fu_112">9, 2, 7, 14</column>
+<column name="indvar_flatten_reg_165">9, 2, 10, 20</column>
+<column name="kn_reg_176">9, 2, 5, 10</column>
+<column name="line_buffer_address0">9, 2, 5, 10</column>
+<column name="line_buffer_ce0">9, 2, 1, 2</column>
+<column name="line_buffer_we0">9, 2, 1, 2</column>
+<column name="output_flatten_blk_n">9, 2, 1, 2</column>
+<column name="real_start">9, 2, 1, 2</column>
+<column name="sum_reg_198">9, 2, 32, 64</column>
+</table>
+</item>
+<item name = "Register"><table name="" hasTotal="1">
+<keys size="5">Name, FF, LUT, Bits, Const Bits</keys>
+<column name="LD_reg_695">64, 0, 64, 0</column>
+<column name="add_ln263_reg_586">5, 0, 5, 0</column>
+<column name="add_ln269_1_reg_592">10, 0, 10, 0</column>
+<column name="add_ln273_reg_680">6, 0, 6, 0</column>
+<column name="ap_CS_fsm">6, 0, 6, 0</column>
+<column name="ap_done_reg">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter0">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter1">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter10">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter11">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter12">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter13">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter14">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter2">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter3">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter4">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter5">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter6">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter7">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter8">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter9">1, 0, 1, 0</column>
+<column name="ch_1_reg_187">5, 0, 5, 0</column>
+<column name="conv_weights_layer5_biases_load_reg_647">16, 0, 16, 0</column>
+<column name="grp_hwconv_layer5_Pipeline_lp_cnv5_ch_st_fu_209_ap_start_reg">1, 0, 1, 0</column>
+<column name="i_6_reg_553">7, 0, 7, 0</column>
+<column name="i_fu_112">7, 0, 7, 0</column>
+<column name="icmp_ln259_reg_558">1, 0, 1, 0</column>
+<column name="icmp_ln263_1_reg_597">1, 0, 1, 0</column>
+<column name="icmp_ln263_reg_567">1, 0, 1, 0</column>
+<column name="icmp_ln273_reg_705">1, 0, 1, 0</column>
+<column name="indvar_flatten_reg_165">10, 0, 10, 0</column>
+<column name="kn_reg_176">5, 0, 5, 0</column>
+<column name="layer5_weights_69_load_reg_616">16, 0, 16, 0</column>
+<column name="line_buffer_load_reg_611">32, 0, 32, 0</column>
+<column name="lshr_ln_reg_690">63, 0, 63, 0</column>
+<column name="mul_ln269_reg_631">48, 0, 48, 0</column>
+<column name="select_ln259_reg_578">5, 0, 5, 0</column>
+<column name="select_ln261_reg_572">5, 0, 5, 0</column>
+<column name="select_ln261_reg_572_pp0_iter1_reg">5, 0, 5, 0</column>
+<column name="select_ln273_reg_670">32, 0, 32, 0</column>
+<column name="shl_ln273_reg_685">64, 0, 64, 0</column>
+<column name="start_once_reg">1, 0, 1, 0</column>
+<column name="sub_ln273_reg_665">32, 0, 32, 0</column>
+<column name="sum_1_reg_641">32, 0, 32, 0</column>
+<column name="sum_reg_198">32, 0, 32, 0</column>
+<column name="tmp_3_reg_710">1, 0, 1, 0</column>
+<column name="tmp_5_reg_659">1, 0, 1, 0</column>
+<column name="total_reg_652">32, 0, 32, 0</column>
+<column name="zext_ln273_2_reg_675">5, 0, 6, 1</column>
+<column name="zext_ln273_2_reg_675_pp0_iter10_reg">5, 0, 6, 1</column>
+<column name="icmp_ln259_reg_558">64, 32, 1, 0</column>
+<column name="icmp_ln263_1_reg_597">64, 32, 1, 0</column>
+<column name="icmp_ln263_reg_567">64, 32, 1, 0</column>
+<column name="select_ln259_reg_578">64, 32, 5, 0</column>
+<column name="tmp_5_reg_659">64, 32, 1, 0</column>
+<column name="total_reg_652">64, 32, 32, 0</column>
+</table>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Interface" level="0">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="6">RTL Ports, Dir, Bits, Protocol, Source Object, C Type</keys>
+<column name="ap_clk">in, 1, ap_ctrl_hs, hwconv_layer5, return value</column>
+<column name="ap_rst">in, 1, ap_ctrl_hs, hwconv_layer5, return value</column>
+<column name="ap_start">in, 1, ap_ctrl_hs, hwconv_layer5, return value</column>
+<column name="start_full_n">in, 1, ap_ctrl_hs, hwconv_layer5, return value</column>
+<column name="ap_done">out, 1, ap_ctrl_hs, hwconv_layer5, return value</column>
+<column name="ap_continue">in, 1, ap_ctrl_hs, hwconv_layer5, return value</column>
+<column name="ap_idle">out, 1, ap_ctrl_hs, hwconv_layer5, return value</column>
+<column name="ap_ready">out, 1, ap_ctrl_hs, hwconv_layer5, return value</column>
+<column name="start_out">out, 1, ap_ctrl_hs, hwconv_layer5, return value</column>
+<column name="start_write">out, 1, ap_ctrl_hs, hwconv_layer5, return value</column>
+<column name="temp_over_3_i_dout">in, 32, ap_fifo, temp_over_3_i, pointer</column>
+<column name="temp_over_3_i_empty_n">in, 1, ap_fifo, temp_over_3_i, pointer</column>
+<column name="temp_over_3_i_read">out, 1, ap_fifo, temp_over_3_i, pointer</column>
+<column name="temp_over_3_i_num_data_valid">in, 3, ap_fifo, temp_over_3_i, pointer</column>
+<column name="temp_over_3_i_fifo_cap">in, 3, ap_fifo, temp_over_3_i, pointer</column>
+<column name="output_flatten_din">out, 32, ap_fifo, output_flatten, pointer</column>
+<column name="output_flatten_full_n">in, 1, ap_fifo, output_flatten, pointer</column>
+<column name="output_flatten_write">out, 1, ap_fifo, output_flatten, pointer</column>
+<column name="output_flatten_num_data_valid">in, 3, ap_fifo, output_flatten, pointer</column>
+<column name="output_flatten_fifo_cap">in, 3, ap_fifo, output_flatten, pointer</column>
+</table>
+</item>
+</section>
+</profile>

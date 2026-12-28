@@ -1,0 +1,80 @@
+{
+	"version": "1.0",
+	"modules": {
+		"RM1_CNN_inst_0": {
+			"proto_instances": {
+				"/gesture_detect_0/m_axi_gesture_mem": {
+					"interface": "xilinx.com:interface:aximm:1.0",
+					"ports": {
+						"ACLK": { "actual": "ap_clk"},
+						"ARADDR": { "actual": "m_axi_gesture_mem_ARADDR[63:0]"},
+						"ARBURST": { "actual": "m_axi_gesture_mem_ARBURST[1:0]"},
+						"ARCACHE": { "actual": "m_axi_gesture_mem_ARCACHE[3:0]"},
+						"ARESETN": { "actual": "ap_rst_n"},
+						"ARID": { "actual": "m_axi_gesture_mem_ARID[0:0]"},
+						"ARLEN": { "actual": "m_axi_gesture_mem_ARLEN[7:0]"},
+						"ARLOCK": { "actual": "m_axi_gesture_mem_ARLOCK[1:0]"},
+						"ARPROT": { "actual": "m_axi_gesture_mem_ARPROT[2:0]"},
+						"ARQOS": { "actual": "m_axi_gesture_mem_ARQOS[3:0]"},
+						"ARREADY": { "actual": "m_axi_gesture_mem_ARREADY"},
+						"ARREGION": { "actual": "m_axi_gesture_mem_ARREGION[3:0]"},
+						"ARSIZE": { "actual": "m_axi_gesture_mem_ARSIZE[2:0]"},
+						"ARVALID": { "actual": "m_axi_gesture_mem_ARVALID"},
+						"AWADDR": { "actual": "m_axi_gesture_mem_AWADDR[63:0]"},
+						"AWBURST": { "actual": "m_axi_gesture_mem_AWBURST[1:0]"},
+						"AWCACHE": { "actual": "m_axi_gesture_mem_AWCACHE[3:0]"},
+						"AWID": { "actual": "m_axi_gesture_mem_AWID[0:0]"},
+						"AWLEN": { "actual": "m_axi_gesture_mem_AWLEN[7:0]"},
+						"AWLOCK": { "actual": "m_axi_gesture_mem_AWLOCK[1:0]"},
+						"AWPROT": { "actual": "m_axi_gesture_mem_AWPROT[2:0]"},
+						"AWQOS": { "actual": "m_axi_gesture_mem_AWQOS[3:0]"},
+						"AWREADY": { "actual": "m_axi_gesture_mem_AWREADY"},
+						"AWREGION": { "actual": "m_axi_gesture_mem_AWREGION[3:0]"},
+						"AWSIZE": { "actual": "m_axi_gesture_mem_AWSIZE[2:0]"},
+						"AWVALID": { "actual": "m_axi_gesture_mem_AWVALID"},
+						"BID": { "actual": "m_axi_gesture_mem_BID[0:0]"},
+						"BREADY": { "actual": "m_axi_gesture_mem_BREADY"},
+						"BRESP": { "actual": "m_axi_gesture_mem_BRESP[1:0]"},
+						"BVALID": { "actual": "m_axi_gesture_mem_BVALID"},
+						"RDATA": { "actual": "m_axi_gesture_mem_RDATA[31:0]"},
+						"RID": { "actual": "m_axi_gesture_mem_RID[0:0]"},
+						"RLAST": { "actual": "m_axi_gesture_mem_RLAST"},
+						"RREADY": { "actual": "m_axi_gesture_mem_RREADY"},
+						"RRESP": { "actual": "m_axi_gesture_mem_RRESP[1:0]"},
+						"RVALID": { "actual": "m_axi_gesture_mem_RVALID"},
+						"WDATA": { "actual": "m_axi_gesture_mem_WDATA[31:0]"},
+						"WID": { "actual": "m_axi_gesture_mem_WID[0:0]"},
+						"WLAST": { "actual": "m_axi_gesture_mem_WLAST"},
+						"WREADY": { "actual": "m_axi_gesture_mem_WREADY"},
+						"WSTRB": { "actual": "m_axi_gesture_mem_WSTRB[3:0]"},
+						"WVALID": { "actual": "m_axi_gesture_mem_WVALID"}
+					}
+				},
+				"/gesture_detect_0/s_axi_CNN_CTRL": {
+					"interface": "xilinx.com:interface:aximm:1.0",
+					"ports": {
+						"ACLK": { "actual": "ap_clk"},
+						"ARADDR": { "actual": "s_axi_CNN_CTRL_ARADDR[4:0]"},
+						"ARESETN": { "actual": "ap_rst_n"},
+						"ARREADY": { "actual": "s_axi_CNN_CTRL_ARREADY"},
+						"ARVALID": { "actual": "s_axi_CNN_CTRL_ARVALID"},
+						"AWADDR": { "actual": "s_axi_CNN_CTRL_AWADDR[4:0]"},
+						"AWREADY": { "actual": "s_axi_CNN_CTRL_AWREADY"},
+						"AWVALID": { "actual": "s_axi_CNN_CTRL_AWVALID"},
+						"BREADY": { "actual": "s_axi_CNN_CTRL_BREADY"},
+						"BRESP": { "actual": "s_axi_CNN_CTRL_BRESP[1:0]"},
+						"BVALID": { "actual": "s_axi_CNN_CTRL_BVALID"},
+						"RDATA": { "actual": "s_axi_CNN_CTRL_RDATA[31:0]"},
+						"RREADY": { "actual": "s_axi_CNN_CTRL_RREADY"},
+						"RRESP": { "actual": "s_axi_CNN_CTRL_RRESP[1:0]"},
+						"RVALID": { "actual": "s_axi_CNN_CTRL_RVALID"},
+						"WDATA": { "actual": "s_axi_CNN_CTRL_WDATA[31:0]"},
+						"WREADY": { "actual": "s_axi_CNN_CTRL_WREADY"},
+						"WSTRB": { "actual": "s_axi_CNN_CTRL_WSTRB[3:0]"},
+						"WVALID": { "actual": "s_axi_CNN_CTRL_WVALID"}
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Mon Dec 14 10:30:01 2026
+# Process ID         : 13236
+# Current directory  : C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/CNN_1D_Shape/hls/impl/ip
+# Command line       : vivado.exe -notrace -mode batch -source run_ippack.tcl
+# Log file           : C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/CNN_1D_Shape/hls/impl/ip/vivado.log
+# Journal file       : C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/CNN_1D_Shape/hls/impl/ip\vivado.jou
+# Running On         : Karl_Acer_PC
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26300
+# Processor Detail   : 11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz
+# CPU Frequency      : 2803 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 8
+# Host memory        : 16948 MB
+# Swap memory        : 5100 MB
+# Total Virtual      : 22048 MB
+# Available Virtual  : 9969 MB
+#-----------------------------------------------------------
+source run_ippack.tcl -notrace

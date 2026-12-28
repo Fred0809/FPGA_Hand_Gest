@@ -1,0 +1,303 @@
+{
+    "1": {
+        "name": "hwconv_layer3_Pipeline_lp_cnv3_ch_st",
+        "file": "conv_layers.cpp",
+        "fileloc": "128",
+        "instructions": "18",
+        "total_instructions": "18",
+        "calls": "",
+        "basicblocks": "4",
+        "memory_accesses": "4",
+        "control_depth": "1",
+        "def_use_depth": "1",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "L": "3"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "2": {
+        "name": "hwfc_layer1_Pipeline_lp_fc1_1",
+        "file": "fc_layers.cpp",
+        "fileloc": "13",
+        "instructions": "124",
+        "total_instructions": "124",
+        "calls": "",
+        "basicblocks": "4",
+        "memory_accesses": "27",
+        "control_depth": "1",
+        "def_use_depth": "1",
+        "loads": {
+            "G": "5",
+            "L": "13"
+        },
+        "stores": {
+            "L": "26"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "3": {
+        "name": "hwconv_layer4_Pipeline_lp_cnv4_kf",
+        "file": "conv_layers.cpp",
+        "fileloc": "205",
+        "instructions": "103",
+        "total_instructions": "103",
+        "calls": "",
+        "basicblocks": "4",
+        "memory_accesses": "13",
+        "control_depth": "1",
+        "def_use_depth": "1",
+        "loads": {
+            "G": "5",
+            "L": "6"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "4": {
+        "name": "hwconv_layer5_Pipeline_lp_cnv5_ch_st",
+        "file": "conv_layers.cpp",
+        "fileloc": "239",
+        "instructions": "18",
+        "total_instructions": "18",
+        "calls": "",
+        "basicblocks": "4",
+        "memory_accesses": "4",
+        "control_depth": "1",
+        "def_use_depth": "1",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "L": "3"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "5": {
+        "name": "hwfc_act_layer1",
+        "file": "fc_layers.cpp",
+        "fileloc": "30",
+        "instructions": "29",
+        "total_instructions": "29",
+        "calls": "",
+        "basicblocks": "4",
+        "memory_accesses": "7",
+        "control_depth": "1",
+        "def_use_depth": "1",
+        "loads": {
+            "L": "4"
+        },
+        "stores": {
+            "L": "6"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "6": {
+        "name": "hwconv_layer4",
+        "file": "conv_layers.cpp",
+        "fileloc": "176",
+        "instructions": "38",
+        "total_instructions": "192",
+        "calls": "10 3",
+        "basicblocks": "7",
+        "memory_accesses": "0",
+        "control_depth": "0",
+        "def_use_depth": "1",
+        "loads": {
+            "L": "2"
+        },
+        "stores": {
+            "L": "4"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "7": {
+        "name": "cnn_1d",
+        "file": "main_gestures.cpp",
+        "fileloc": "3",
+        "instructions": "29",
+        "total_instructions": "862",
+        "calls": "8 11 9 6 14 13 5",
+        "basicblocks": "1",
+        "memory_accesses": "0",
+        "control_depth": "0",
+        "def_use_depth": "1"
+    },
+    "0": {
+        "name": "gesture_detect",
+        "file": "main_gestures.cpp",
+        "fileloc": "14",
+        "instructions": "12",
+        "total_instructions": "909",
+        "calls": "12 7",
+        "basicblocks": "1",
+        "memory_accesses": "0",
+        "control_depth": "0",
+        "def_use_depth": "1"
+    },
+    "8": {
+        "name": "hwconv_layer1",
+        "file": "conv_layers.cpp",
+        "fileloc": "12",
+        "instructions": "110",
+        "total_instructions": "110",
+        "calls": "",
+        "basicblocks": "14",
+        "memory_accesses": "0",
+        "control_depth": "0",
+        "def_use_depth": "1",
+        "loads": {
+            "G": "1",
+            "L": "2"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1",
+            "N": "2"
+        }
+    },
+    "9": {
+        "name": "hwconv_layer3",
+        "file": "conv_layers.cpp",
+        "fileloc": "118",
+        "instructions": "91",
+        "total_instructions": "109",
+        "calls": "1",
+        "basicblocks": "9",
+        "memory_accesses": "0",
+        "control_depth": "0",
+        "def_use_depth": "1",
+        "loads": {
+            "G": "2",
+            "L": "2"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1",
+            "N": "1"
+        }
+    },
+    "10": {
+        "name": "hwconv_layer4_Pipeline_lp_cnv4_ch_st",
+        "file": "conv_layers.cpp",
+        "fileloc": "178",
+        "instructions": "51",
+        "total_instructions": "51",
+        "calls": "",
+        "basicblocks": "6",
+        "memory_accesses": "20",
+        "control_depth": "2",
+        "def_use_depth": "1",
+        "loads": {
+            "L": "9"
+        },
+        "stores": {
+            "L": "11"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "11": {
+        "name": "hwconv_layer2",
+        "file": "conv_layers.cpp",
+        "fileloc": "53",
+        "instructions": "140",
+        "total_instructions": "140",
+        "calls": "",
+        "basicblocks": "17",
+        "memory_accesses": "0",
+        "control_depth": "0",
+        "def_use_depth": "1",
+        "loads": {
+            "G": "1",
+            "L": "11"
+        },
+        "stores": {
+            "L": "9"
+        },
+        "loops": {
+            "L": "1",
+            "N": "2"
+        }
+    },
+    "12": {
+        "name": "gesture_detect_Pipeline_VITIS_LOOP_26_1",
+        "file": "main_gestures.cpp",
+        "fileloc": "26",
+        "instructions": "35",
+        "total_instructions": "35",
+        "calls": "",
+        "basicblocks": "3",
+        "memory_accesses": "8",
+        "control_depth": "0",
+        "def_use_depth": "1",
+        "loads": {
+            "L": "3"
+        },
+        "stores": {
+            "L": "7"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "13": {
+        "name": "hwfc_layer1",
+        "file": "fc_layers.cpp",
+        "fileloc": "7",
+        "instructions": "20",
+        "total_instructions": "144",
+        "calls": "2",
+        "basicblocks": "1",
+        "memory_accesses": "0",
+        "control_depth": "0",
+        "def_use_depth": "2",
+        "loads": {
+            "L": "5"
+        }
+    },
+    "14": {
+        "name": "hwconv_layer5",
+        "file": "conv_layers.cpp",
+        "fileloc": "229",
+        "instructions": "91",
+        "total_instructions": "109",
+        "calls": "4",
+        "basicblocks": "9",
+        "memory_accesses": "0",
+        "control_depth": "0",
+        "def_use_depth": "1",
+        "loads": {
+            "G": "2",
+            "L": "2"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1",
+            "N": "1"
+        }
+    }
+}

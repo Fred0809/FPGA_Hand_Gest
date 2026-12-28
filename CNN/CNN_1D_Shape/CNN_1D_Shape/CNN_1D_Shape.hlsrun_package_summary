@@ -1,0 +1,163 @@
+<ENTRY>
+{
+ "thisFile": "C:/Xilinx_projects\\hls_embedded_2\\CNN_1D_Shape\\CNN_1D_Shape\\CNN_1D_Shape.hlsrun_package_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "12/14/26 10:29:33",
+ "timestampMillis": "1797240573032",
+ "buildStep": {
+  "cmdId": "4911fdf1-75f4-4013-af00-2ec25b3fc2f1",
+  "name": "vitis-run",
+  "logFile": "C:/Xilinx_projects\\hls_embedded_2\\CNN_1D_Shape\\CNN_1D_Shape\\logs\\CNN_1D_Shape.steps.log",
+  "commandLine": "C:/Xilinx/2025.1/Vitis/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --package --config C:\\Xilinx_projects\\hls_embedded_2\\CNN_1D_Shape\\hls_config.cfg --work_dir CNN_1D_Shape ",
+  "args": [
+   "--mode",
+   "hls",
+   "--package",
+   "--config",
+   "C:\\Xilinx_projects\\hls_embedded_2\\CNN_1D_Shape\\hls_config.cfg",
+   "--work_dir",
+   "CNN_1D_Shape"
+  ],
+  "iniFiles": [],
+  "cwd": "C:\\Xilinx_projects\\hls_embedded_2\\CNN_1D_Shape"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "12/14/26 10:29:33",
+ "timestampMillis": "1797240573033",
+ "status": {
+  "cmdId": "4911fdf1-75f4-4013-af00-2ec25b3fc2f1",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "12/14/26 10:29:54",
+ "timestampMillis": "1797240594050",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_IP",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "gesture_detect",
+     "file": "C:/Xilinx_projects\\hls_embedded_2\\CNN_1D_Shape\\CNN_1D_Shape\\gesture_detect.zip",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/Xilinx_projects\\hls_embedded_2\\CNN_1D_Shape\\main_gestures.cpp",
+     "C:/Xilinx_projects\\hls_embedded_2\\CNN_1D_Shape\\main_gestures.hpp",
+     "C:/Xilinx_projects\\hls_embedded_2\\CNN_1D_Shape\\global_defs.hpp",
+     "C:/Xilinx_projects\\hls_embedded_2\\CNN_1D_Shape\\conv_layers.cpp",
+     "C:/Xilinx_projects\\hls_embedded_2\\CNN_1D_Shape\\data_types.hpp",
+     "C:/Xilinx_projects\\hls_embedded_2\\CNN_1D_Shape\\conv_layers.hpp",
+     "C:/Xilinx_projects\\hls_embedded_2\\CNN_1D_Shape\\fc_layers.cpp",
+     "C:/Xilinx_projects\\hls_embedded_2\\CNN_1D_Shape\\fc_layers.hpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2025.1"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "12/14/26 10:29:54",
+ "timestampMillis": "1797240594060",
+ "buildStep": {
+  "cmdId": "213fd6b3-d70f-470d-8ecb-676e24025042",
+  "name": "",
+  "logFile": "C:/Xilinx_projects\\hls_embedded_2\\CNN_1D_Shape\\CNN_1D_Shape\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Xilinx_projects\\hls_embedded_2\\CNN_1D_Shape"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "12/14/26 10:29:54",
+ "timestampMillis": "1797240594064",
+ "status": {
+  "cmdId": "213fd6b3-d70f-470d-8ecb-676e24025042",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "12/14/26 10:31:09",
+ "timestampMillis": "1797240669370",
+ "status": {
+  "cmdId": "213fd6b3-d70f-470d-8ecb-676e24025042",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "12/14/26 10:31:09",
+ "timestampMillis": "1797240669732",
+ "status": {
+  "cmdId": "4911fdf1-75f4-4013-af00-2ec25b3fc2f1",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "12/14/26 10:31:09",
+ "timestampMillis": "1797240669734",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "12/14/26 10:31:09",
+ "timestampMillis": "1797240669735",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

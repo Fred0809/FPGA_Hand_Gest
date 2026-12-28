@@ -1,0 +1,9 @@
+INFO: [SIM 2] *************** CSIM start ***************
+INFO: [SIM 4] CSIM will launch CLANG as the compiler.
+   Compiling ../../../../gestures_tb.cpp in debug mode
+   Compiling ../../../../fc_layers.cpp in debug mode
+   Compiling ../../../../conv_layers.cpp in debug mode
+   Compiling ../../../../main_gestures.cpp in debug mode
+   Generating csim.exe
+INFO: [SIM 1] CSim file generation done with 0 errors.
+INFO: [SIM 3] *************** CSIM finish ***************

@@ -1,0 +1,3 @@
+relativeroot=C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape
+original_argv=--mode hls --package --config C:\Xilinx_projects\hls_embedded_2\CNN_1D_Shape\hls_config.cfg --work_dir CNN_1D_Shape 
+

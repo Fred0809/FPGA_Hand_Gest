@@ -1,0 +1,250 @@
+
+
+================================================================
+== Vitis HLS Report for 'hwfc_layer1_Pipeline_lp_fc1_1'
+================================================================
+* Date:           Mon Dec 14 10:27:31 2026
+
+* Version:        2025.1 (Build 6135595 on May 21 2025)
+* Project:        CNN_1D_Shape
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+---------+----------+------------+
+    |  Clock |  Target | Estimated| Uncertainty|
+    +--------+---------+----------+------------+
+    |ap_clk  |  8.00 ns|  5.745 ns|     2.16 ns|
+    +--------+---------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+-----------+-----------+------+------+------------------------------------------------+
+    |  Latency (cycles) |   Latency (absolute)  |   Interval  |                    Pipeline                    |
+    |   min   |   max   |    min    |    max    |  min |  max |                      Type                      |
+    +---------+---------+-----------+-----------+------+------+------------------------------------------------+
+    |     1986|     1986|  15.888 us|  15.888 us|  1977|  1977|  loop auto-rewind stp (delay=0 clock cycles(s))|
+    +---------+---------+-----------+-----------+------+------+------------------------------------------------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +------------+---------+---------+----------+-----------+-----------+------+----------+
+        |            |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
+        |  Loop Name |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
+        +------------+---------+---------+----------+-----------+-----------+------+----------+
+        |- lp_fc1_1  |     1984|     1984|        10|          1|          1|  1976|       yes|
+        +------------+---------+---------+----------+-----------+-----------+------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+-------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
++-----------------+---------+-----+--------+-------+-----+
+|DSP              |        -|    1|       -|      -|    -|
+|Expression       |        -|    -|       0|    563|    -|
+|FIFO             |        -|    -|       -|      -|    -|
+|Instance         |        -|   10|     830|    245|    -|
+|Memory           |       10|    -|       0|      0|    -|
+|Multiplexer      |        -|    -|       0|    162|    -|
+|Register         |        -|    -|     950|     32|    -|
++-----------------+---------+-----+--------+-------+-----+
+|Total            |       10|   11|    1780|   1002|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Available        |      280|  220|  106400|  53200|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Utilization (%)  |        3|    5|       1|      1|    0|
++-----------------+---------+-----+--------+-------+-----+
+
++ Detail: 
+    * Instance: 
+    +------------------------+--------------------+---------+----+-----+----+-----+
+    |        Instance        |       Module       | BRAM_18K| DSP|  FF | LUT| URAM|
+    +------------------------+--------------------+---------+----+-----+----+-----+
+    |mul_32s_14s_46_3_1_U80  |mul_32s_14s_46_3_1  |        0|   2|  166|  49|    0|
+    |mul_32s_14s_46_3_1_U81  |mul_32s_14s_46_3_1  |        0|   2|  166|  49|    0|
+    |mul_32s_15s_47_3_1_U82  |mul_32s_15s_47_3_1  |        0|   2|  166|  49|    0|
+    |mul_32s_15s_47_3_1_U83  |mul_32s_15s_47_3_1  |        0|   2|  166|  49|    0|
+    |mul_32s_16s_48_3_1_U84  |mul_32s_16s_48_3_1  |        0|   2|  166|  49|    0|
+    +------------------------+--------------------+---------+----+-----+----+-----+
+    |Total                   |                    |        0|  10|  830| 245|    0|
+    +------------------------+--------------------+---------+----+-----+----+-----+
+
+    * DSP: 
+    +-----------------------------------+-------------------------------+--------------+
+    |              Instance             |             Module            |  Expression  |
+    +-----------------------------------+-------------------------------+--------------+
+    |mac_muladd_11s_7ns_7ns_11_4_1_U85  |mac_muladd_11s_7ns_7ns_11_4_1  |  i0 * i1 + i2|
+    +-----------------------------------+-------------------------------+--------------+
+
+    * Memory: 
+    +------------------------------------+----------------------------------------------------------------------------+---------+---+----+-----+------+-----+------+-------------+
+    |               Memory               |                                   Module                                   | BRAM_18K| FF| LUT| URAM| Words| Bits| Banks| W*Bits*Banks|
+    +------------------------------------+----------------------------------------------------------------------------+---------+---+----+-----+------+-----+------+-------------+
+    |p_ZN7weightsL14layer1_weightsE_0_U  |hwfc_layer1_Pipeline_lp_fc1_1_p_ZN7weightsL14layer1_weightsE_0_ROM_AUTO_1R  |        2|  0|   0|    0|  1976|   14|     1|        27664|
+    |p_ZN7weightsL14layer1_weightsE_1_U  |hwfc_layer1_Pipeline_lp_fc1_1_p_ZN7weightsL14layer1_weightsE_1_ROM_AUTO_1R  |        2|  0|   0|    0|  1976|   16|     1|        31616|
+    |p_ZN7weightsL14layer1_weightsE_2_U  |hwfc_layer1_Pipeline_lp_fc1_1_p_ZN7weightsL14layer1_weightsE_2_ROM_AUTO_1R  |        2|  0|   0|    0|  1976|   15|     1|        29640|
+    |p_ZN7weightsL14layer1_weightsE_3_U  |hwfc_layer1_Pipeline_lp_fc1_1_p_ZN7weightsL14layer1_weightsE_3_ROM_AUTO_1R  |        2|  0|   0|    0|  1976|   14|     1|        27664|
+    |p_ZN7weightsL14layer1_weightsE_4_U  |hwfc_layer1_Pipeline_lp_fc1_1_p_ZN7weightsL14layer1_weightsE_4_ROM_AUTO_1R  |        2|  0|   0|    0|  1976|   15|     1|        29640|
+    +------------------------------------+----------------------------------------------------------------------------+---------+---+----+-----+------+-----+------+-------------+
+    |Total                               |                                                                            |       10|  0|   0|    0|  9880|   74|     5|       146224|
+    +------------------------------------+----------------------------------------------------------------------------+---------+---+----+-----+------+-----+------+-------------+
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +---------------------------+----------+----+---+----+------------+------------+
+    |       Variable Name       | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +---------------------------+----------+----+---+----+------------+------------+
+    |add_ln13_1_fu_625_p2       |         +|   0|  0|  39|          32|          14|
+    |add_ln13_2_fu_630_p2       |         +|   0|  0|  39|          32|          13|
+    |add_ln13_3_fu_635_p2       |         +|   0|  0|  39|          32|          15|
+    |add_ln13_4_fu_640_p2       |         +|   0|  0|  39|          32|          11|
+    |add_ln13_6_fu_349_p2       |         +|   0|  0|  12|          11|           1|
+    |add_ln13_fu_620_p2         |         +|   0|  0|  39|          32|          13|
+    |add_ln19_1_fu_499_p2       |         +|   0|  0|  55|          48|          48|
+    |add_ln19_2_fu_525_p2       |         +|   0|  0|  55|          48|          48|
+    |add_ln19_3_fu_552_p2       |         +|   0|  0|  55|          48|          48|
+    |add_ln19_4_fu_579_p2       |         +|   0|  0|  55|          48|          48|
+    |add_ln19_fu_475_p2         |         +|   0|  0|  55|          48|          48|
+    |i_2_fu_340_p2              |         +|   0|  0|  12|          11|           1|
+    |next_mul_fu_382_p2         |         +|   0|  0|  30|          23|          12|
+    |ap_block_pp0_stage0_11001  |       and|   0|  0|   2|           1|           1|
+    |icmp_ln13_1_fu_355_p2      |      icmp|   0|  0|  12|          11|           5|
+    |icmp_ln13_fu_334_p2        |      icmp|   0|  0|  12|          11|           8|
+    |select_ln13_fu_361_p3      |    select|   0|  0|  11|           1|           1|
+    |ap_enable_pp0              |       xor|   0|  0|   2|           1|           2|
+    +---------------------------+----------+----+---+----+------------+------------+
+    |Total                      |          |   0|  0| 563|         470|         337|
+    +---------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +--------------------------------+----+-----------+-----+-----------+
+    |              Name              | LUT| Input Size| Bits| Total Bits|
+    +--------------------------------+----+-----------+-----+-----------+
+    |ap_done_int                     |   9|          2|    1|          2|
+    |ap_enable_reg_pp0_iter1         |   9|          2|    1|          2|
+    |ap_sig_allocacmp_i_1            |   9|          2|   11|         22|
+    |ap_sig_allocacmp_phi_urem_load  |   9|          2|   11|         22|
+    |conv_i_i179_fu_120              |   9|          2|   32|         64|
+    |conv_i_i17_110_fu_124           |   9|          2|   32|         64|
+    |conv_i_i17_211_fu_128           |   9|          2|   32|         64|
+    |conv_i_i17_312_fu_132           |   9|          2|   32|         64|
+    |conv_i_i17_413_fu_136           |   9|          2|   32|         64|
+    |i_fu_116                        |   9|          2|   11|         22|
+    |output_flatten_blk_n            |   9|          2|    1|          2|
+    |phi_ln25_1_fu_108               |   9|          2|   32|         64|
+    |phi_ln25_2_fu_104               |   9|          2|   32|         64|
+    |phi_ln25_3_fu_100               |   9|          2|   32|         64|
+    |phi_ln25_4_fu_96                |   9|          2|   32|         64|
+    |phi_ln25_fu_112                 |   9|          2|   32|         64|
+    |phi_mul_fu_92                   |   9|          2|   23|         46|
+    |phi_urem_fu_88                  |   9|          2|   11|         22|
+    +--------------------------------+----+-----------+-----+-----------+
+    |Total                           | 162|         36|  390|        780|
+    +--------------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +-----------------------------------------------+----+----+-----+-----------+
+    |                      Name                     | FF | LUT| Bits| Const Bits|
+    +-----------------------------------------------+----+----+-----+-----------+
+    |ap_CS_fsm                                      |   1|   0|    1|          0|
+    |ap_block_pp0_stage0_subdone_grp0_done_reg      |   1|   0|    1|          0|
+    |ap_done_reg                                    |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter1                        |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter2                        |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter3                        |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter4                        |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter5                        |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter6                        |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter7                        |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter8                        |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter9                        |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter1_reg               |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter2_reg               |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter3_reg               |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter4_reg               |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter5_reg               |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter6_reg               |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter7_reg               |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter8_reg               |   1|   0|    1|          0|
+    |conv_i_i179_fu_120                             |  32|   0|   32|          0|
+    |conv_i_i17_110_fu_124                          |  32|   0|   32|          0|
+    |conv_i_i17_211_fu_128                          |  32|   0|   32|          0|
+    |conv_i_i17_312_fu_132                          |  32|   0|   32|          0|
+    |conv_i_i17_413_fu_136                          |  32|   0|   32|          0|
+    |i_fu_116                                       |  11|   0|   11|          0|
+    |icmp_ln13_reg_790                              |   1|   0|    1|          0|
+    |input_reg_829                                  |  32|   0|   32|          0|
+    |mul_ln19_1_reg_908                             |  48|   0|   48|          0|
+    |mul_ln19_2_reg_913                             |  47|   0|   47|          0|
+    |mul_ln19_3_reg_918                             |  46|   0|   46|          0|
+    |mul_ln19_4_reg_923                             |  47|   0|   47|          0|
+    |mul_ln19_reg_903                               |  46|   0|   46|          0|
+    |p_ZN7weightsL14layer1_weightsE_0_load_reg_836  |  14|   0|   14|          0|
+    |p_ZN7weightsL14layer1_weightsE_1_load_reg_841  |  16|   0|   16|          0|
+    |p_ZN7weightsL14layer1_weightsE_2_load_reg_846  |  15|   0|   15|          0|
+    |p_ZN7weightsL14layer1_weightsE_3_load_reg_851  |  14|   0|   14|          0|
+    |p_ZN7weightsL14layer1_weightsE_4_load_reg_856  |  15|   0|   15|          0|
+    |phi_ln25_1_fu_108                              |  32|   0|   32|          0|
+    |phi_ln25_2_fu_104                              |  32|   0|   32|          0|
+    |phi_ln25_3_fu_100                              |  32|   0|   32|          0|
+    |phi_ln25_4_fu_96                               |  32|   0|   32|          0|
+    |phi_ln25_fu_112                                |  32|   0|   32|          0|
+    |phi_mul_fu_92                                  |  23|   0|   23|          0|
+    |phi_urem_fu_88                                 |  11|   0|   11|          0|
+    |trunc_ln19_1_reg_933                           |  32|   0|   32|          0|
+    |trunc_ln19_2_reg_938                           |  32|   0|   32|          0|
+    |trunc_ln19_3_reg_943                           |  32|   0|   32|          0|
+    |trunc_ln19_4_reg_948                           |  32|   0|   32|          0|
+    |trunc_ln_reg_928                               |  32|   0|   32|          0|
+    |icmp_ln13_reg_790                              |  64|  32|    1|          0|
+    +-----------------------------------------------+----+----+-----+-----------+
+    |Total                                          | 950|  32|  887|          0|
+    +-----------------------------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++-------------------------------+-----+-----+------------+-------------------------------+--------------+
+|           RTL Ports           | Dir | Bits|  Protocol  |         Source Object         |    C Type    |
++-------------------------------+-----+-----+------------+-------------------------------+--------------+
+|ap_clk                         |   in|    1|  ap_ctrl_hs|  hwfc_layer1_Pipeline_lp_fc1_1|  return value|
+|ap_rst                         |   in|    1|  ap_ctrl_hs|  hwfc_layer1_Pipeline_lp_fc1_1|  return value|
+|ap_start                       |   in|    1|  ap_ctrl_hs|  hwfc_layer1_Pipeline_lp_fc1_1|  return value|
+|ap_done                        |  out|    1|  ap_ctrl_hs|  hwfc_layer1_Pipeline_lp_fc1_1|  return value|
+|ap_idle                        |  out|    1|  ap_ctrl_hs|  hwfc_layer1_Pipeline_lp_fc1_1|  return value|
+|ap_ready                       |  out|    1|  ap_ctrl_hs|  hwfc_layer1_Pipeline_lp_fc1_1|  return value|
+|output_flatten_dout            |   in|   32|     ap_fifo|                 output_flatten|       pointer|
+|output_flatten_empty_n         |   in|    1|     ap_fifo|                 output_flatten|       pointer|
+|output_flatten_read            |  out|    1|     ap_fifo|                 output_flatten|       pointer|
+|output_flatten_num_data_valid  |   in|    3|     ap_fifo|                 output_flatten|       pointer|
+|output_flatten_fifo_cap        |   in|    3|     ap_fifo|                 output_flatten|       pointer|
+|phi_ln25_out                   |  out|   32|      ap_vld|                   phi_ln25_out|       pointer|
+|phi_ln25_out_ap_vld            |  out|    1|      ap_vld|                   phi_ln25_out|       pointer|
+|phi_ln25_1_out                 |  out|   32|      ap_vld|                 phi_ln25_1_out|       pointer|
+|phi_ln25_1_out_ap_vld          |  out|    1|      ap_vld|                 phi_ln25_1_out|       pointer|
+|phi_ln25_2_out                 |  out|   32|      ap_vld|                 phi_ln25_2_out|       pointer|
+|phi_ln25_2_out_ap_vld          |  out|    1|      ap_vld|                 phi_ln25_2_out|       pointer|
+|phi_ln25_3_out                 |  out|   32|      ap_vld|                 phi_ln25_3_out|       pointer|
+|phi_ln25_3_out_ap_vld          |  out|    1|      ap_vld|                 phi_ln25_3_out|       pointer|
+|phi_ln25_4_out                 |  out|   32|      ap_vld|                 phi_ln25_4_out|       pointer|
+|phi_ln25_4_out_ap_vld          |  out|    1|      ap_vld|                 phi_ln25_4_out|       pointer|
++-------------------------------+-----+-----+------------+-------------------------------+--------------+
+

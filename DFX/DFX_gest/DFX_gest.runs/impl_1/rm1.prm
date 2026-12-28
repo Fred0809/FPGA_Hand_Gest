@@ -1,0 +1,11 @@
+===================================
+Configuration Memory information
+===================================
+File Format        BIN
+Interface          SMAPX32
+Size               2M
+Start Address      0x00000000
+End Address        0x001FFFFF
+
+Addr1         Addr2         Date                    File(s)
+0x00000000    0x001D30DB    Dec 16 14:35:03 2026    C:/Xilinx_projects/vivado/DFX_gest/DFX_gest.runs/impl_1/design_1_i_RM1_CNN_0_RM1_CNN_inst_0_partial.bit

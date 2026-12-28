@@ -1,0 +1,4 @@
+  **** HLS Build v2025.1 6135595
+INFO: [HLS 200-2005] Using work_dir C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/CNN_1D_Shape 
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/CNN_1D_Shape/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/CNN_1D_Shape'.

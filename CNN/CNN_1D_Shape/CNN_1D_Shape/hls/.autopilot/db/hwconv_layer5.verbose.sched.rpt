@@ -1,0 +1,379 @@
+
+
+================================================================
+== Vitis HLS Report for 'hwconv_layer5'
+================================================================
+* Date:           Mon Dec 14 10:27:23 2026
+
+* Version:        2025.1 (Build 6135595 on May 21 2025)
+* Project:        CNN_1D_Shape
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+---------+----------+------------+
+    |  Clock |  Target | Estimated| Uncertainty|
+    +--------+---------+----------+------------+
+    |ap_clk  |  8.00 ns|  5.745 ns|     2.16 ns|
+    +--------+---------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-------+-------+---------+
+    |  Latency (cycles) |  Latency (absolute) |    Interval   | Pipeline|
+    |   min   |   max   |    min   |    max   |  min  |  max  |   Type  |
+    +---------+---------+----------+----------+-------+-------+---------+
+    |    42561|    42561|  0.340 ms|  0.340 ms|  42561|  42561|       no|
+    +---------+---------+----------+----------+-------+-------+---------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +--------------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |                          |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
+        |         Loop Name        |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
+        +--------------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |- lp_cnv5_dim             |    42560|    42560|       560|          -|          -|    76|        no|
+        | + lp_cnv5_kf_lp_cnv5_ch  |      533|      533|        15|          1|          1|   520|       yes|
+        +--------------------------+---------+---------+----------+-----------+-----------+------+----------+
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 0
+ResetActiveHigh: 1
+IsCombinational: 2
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 2
+HasVarLatency: 1
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
++ Individual pipeline summary: 
+  * Pipeline-0: initiation interval (II) = 1, depth = 15
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 20
+* Pipeline : 1
+  Pipeline-0 : II = 1, D = 15, States = { 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 }
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 3 
+3 --> 4 
+4 --> 5 
+5 --> 6 
+6 --> 7 
+7 --> 8 
+8 --> 9 
+9 --> 10 
+10 --> 11 
+11 --> 12 
+12 --> 20 13 
+13 --> 14 
+14 --> 15 
+15 --> 16 
+16 --> 17 
+17 --> 18 
+18 --> 19 
+19 --> 5 
+20 --> 2 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 1.58>
+ST_1 : Operation 21 [1/1] (0.00ns)   --->   "%i = alloca i32 1" [conv_layers.cpp:235]   --->   Operation 21 'alloca' 'i' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 22 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %output_flatten, void @empty_5, i32 0, i32 0, void @empty_20, i32 0, i32 0, void @empty_20, void @empty_20, void @empty_20, i32 0, i32 0, i32 0, i32 0, void @empty_20, void @empty_20, i32 4294967295, i32 0, i32 0"   --->   Operation 22 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 23 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %temp_over_3_i, void @empty_5, i32 0, i32 0, void @empty_20, i32 0, i32 0, void @empty_20, void @empty_20, void @empty_20, i32 0, i32 0, i32 0, i32 0, void @empty_20, void @empty_20, i32 4294967295, i32 0, i32 0"   --->   Operation 23 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 24 [1/1] (0.00ns)   --->   "%line_buffer = alloca i64 1" [conv_layers.cpp:231]   --->   Operation 24 'alloca' 'line_buffer' <Predicate = true> <Delay = 0.00> <CoreInst = "RAM">   --->   Core 81 'RAM' <Latency = 1> <II = 1> <Delay = 2.32> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 20> <RAM>
+ST_1 : Operation 25 [1/1] (1.58ns)   --->   "%store_ln235 = store i7 0, i7 %i" [conv_layers.cpp:235]   --->   Operation 25 'store' 'store_ln235' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 26 [1/1] (0.00ns)   --->   "%br_ln235 = br void %lp_cnv5_ch_st" [conv_layers.cpp:235]   --->   Operation 26 'br' 'br_ln235' <Predicate = true> <Delay = 0.00>
+
+State 2 <SV = 1> <Delay = 1.87>
+ST_2 : Operation 27 [1/1] (0.00ns)   --->   "%i_5 = load i7 %i" [conv_layers.cpp:235]   --->   Operation 27 'load' 'i_5' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 28 [1/1] (1.87ns)   --->   "%icmp_ln235 = icmp_eq  i7 %i_5, i7 76" [conv_layers.cpp:235]   --->   Operation 28 'icmp' 'icmp_ln235' <Predicate = true> <Delay = 1.87> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 1.87> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 29 [1/1] (1.87ns)   --->   "%i_6 = add i7 %i_5, i7 1" [conv_layers.cpp:235]   --->   Operation 29 'add' 'i_6' <Predicate = true> <Delay = 1.87> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.87> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 30 [1/1] (0.00ns)   --->   "%br_ln235 = br i1 %icmp_ln235, void %lp_cnv5_ch_st.split, void %for.end78" [conv_layers.cpp:235]   --->   Operation 30 'br' 'br_ln235' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 31 [2/2] (0.00ns)   --->   "%call_ln0 = call void @hwconv_layer5_Pipeline_lp_cnv5_ch_st, i32 %line_buffer, i32 %temp_over_3_i"   --->   Operation 31 'call' 'call_ln0' <Predicate = (!icmp_ln235)> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+ST_2 : Operation 32 [1/1] (0.00ns)   --->   "%ret_ln279 = ret" [conv_layers.cpp:279]   --->   Operation 32 'ret' 'ret_ln279' <Predicate = (icmp_ln235)> <Delay = 0.00>
+
+State 3 <SV = 2> <Delay = 4.95>
+ST_3 : Operation 33 [1/2] (4.95ns)   --->   "%call_ln0 = call void @hwconv_layer5_Pipeline_lp_cnv5_ch_st, i32 %line_buffer, i32 %temp_over_3_i"   --->   Operation 33 'call' 'call_ln0' <Predicate = true> <Delay = 4.95> <CoreType = "Generic">   --->   Generic Core
+
+State 4 <SV = 3> <Delay = 1.58>
+ST_4 : Operation 34 [1/1] (0.00ns)   --->   "%specpipeline_ln237 = specpipeline void @_ssdm_op_SpecPipeline, i32 0, i32 0, i32 1, i32 0, void @empty_20" [conv_layers.cpp:237]   --->   Operation 34 'specpipeline' 'specpipeline_ln237' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 35 [1/1] (0.00ns)   --->   "%speclooptripcount_ln235 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 76, i64 76, i64 76" [conv_layers.cpp:235]   --->   Operation 35 'speclooptripcount' 'speclooptripcount_ln235' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 36 [1/1] (0.00ns)   --->   "%specloopname_ln235 = specloopname void @_ssdm_op_SpecLoopName, void @empty_6" [conv_layers.cpp:235]   --->   Operation 36 'specloopname' 'specloopname_ln235' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 37 [1/1] (0.00ns)   --->   "%fence_ln261 = fence void @_ssdm_op_Fence, i32 %temp_over_3_i, i32 4294967295, i32 %output_flatten, i32 0" [conv_layers.cpp:261]   --->   Operation 37 'fence' 'fence_ln261' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 38 [1/1] (1.58ns)   --->   "%br_ln261 = br void %lp_cnv5_kd" [conv_layers.cpp:261]   --->   Operation 38 'br' 'br_ln261' <Predicate = true> <Delay = 1.58>
+
+State 5 <SV = 4> <Delay = 4.77>
+ST_5 : Operation 39 [1/1] (0.00ns)   --->   "%indvar_flatten = phi i10 %add_ln259_1, void %new.latch.lp_cnv5_kd.split, i10 0, void %lp_cnv5_ch_st.split" [conv_layers.cpp:259]   --->   Operation 39 'phi' 'indvar_flatten' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 40 [1/1] (0.00ns)   --->   "%kn = phi i5 %select_ln259, void %new.latch.lp_cnv5_kd.split, i5 0, void %lp_cnv5_ch_st.split" [conv_layers.cpp:259]   --->   Operation 40 'phi' 'kn' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 41 [1/1] (0.00ns)   --->   "%ch_1 = phi i5 %add_ln263, void %new.latch.lp_cnv5_kd.split, i5 0, void %lp_cnv5_ch_st.split" [conv_layers.cpp:263]   --->   Operation 41 'phi' 'ch_1' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 42 [1/1] (1.73ns)   --->   "%icmp_ln259 = icmp_eq  i10 %indvar_flatten, i10 520" [conv_layers.cpp:259]   --->   Operation 42 'icmp' 'icmp_ln259' <Predicate = true> <Delay = 1.73> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 1.73> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_5 : Operation 43 [1/1] (1.73ns)   --->   "%add_ln259_1 = add i10 %indvar_flatten, i10 1" [conv_layers.cpp:259]   --->   Operation 43 'add' 'add_ln259_1' <Predicate = true> <Delay = 1.73> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.73> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_5 : Operation 44 [1/1] (0.00ns)   --->   "%br_ln259 = br i1 %icmp_ln259, void %for.end64_ifconv, void %for.inc76" [conv_layers.cpp:259]   --->   Operation 44 'br' 'br_ln259' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 45 [1/1] (1.78ns)   --->   "%add_ln259 = add i5 %kn, i5 1" [conv_layers.cpp:259]   --->   Operation 45 'add' 'add_ln259' <Predicate = (!icmp_ln259)> <Delay = 1.78> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.78> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_5 : Operation 46 [1/1] (1.78ns)   --->   "%icmp_ln263 = icmp_eq  i5 %ch_1, i5 20" [conv_layers.cpp:263]   --->   Operation 46 'icmp' 'icmp_ln263' <Predicate = (!icmp_ln259)> <Delay = 1.78> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 1.78> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_5 : Operation 47 [1/1] (1.21ns)   --->   "%select_ln261 = select i1 %icmp_ln263, i5 0, i5 %ch_1" [conv_layers.cpp:261]   --->   Operation 47 'select' 'select_ln261' <Predicate = (!icmp_ln259)> <Delay = 1.21> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 1.21> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_5 : Operation 48 [1/1] (1.21ns)   --->   "%select_ln259 = select i1 %icmp_ln263, i5 %add_ln259, i5 %kn" [conv_layers.cpp:259]   --->   Operation 48 'select' 'select_ln259' <Predicate = (!icmp_ln259)> <Delay = 1.21> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 1.21> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_5 : Operation 49 [1/1] (1.78ns)   --->   "%add_ln263 = add i5 %select_ln261, i5 1" [conv_layers.cpp:263]   --->   Operation 49 'add' 'add_ln263' <Predicate = (!icmp_ln259)> <Delay = 1.78> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.78> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_5 : Operation 50 [1/1] (0.00ns)   --->   "%br_ln263 = br void %lp_cnv5_kd" [conv_layers.cpp:263]   --->   Operation 50 'br' 'br_ln263' <Predicate = (!icmp_ln259)> <Delay = 0.00>
+
+State 6 <SV = 5> <Delay = 3.72>
+ST_6 : Operation 51 [1/1] (0.00ns)   --->   "%tmp = bitconcatenate i9 @_ssdm_op_BitConcatenate.i9.i5.i4, i5 %select_ln259, i4 0" [conv_layers.cpp:269]   --->   Operation 51 'bitconcatenate' 'tmp' <Predicate = (!icmp_ln259)> <Delay = 0.00>
+ST_6 : Operation 52 [1/1] (0.00ns)   --->   "%zext_ln269 = zext i9 %tmp" [conv_layers.cpp:269]   --->   Operation 52 'zext' 'zext_ln269' <Predicate = (!icmp_ln259)> <Delay = 0.00>
+ST_6 : Operation 53 [1/1] (0.00ns)   --->   "%tmp_4 = bitconcatenate i7 @_ssdm_op_BitConcatenate.i7.i5.i2, i5 %select_ln259, i2 0" [conv_layers.cpp:269]   --->   Operation 53 'bitconcatenate' 'tmp_4' <Predicate = (!icmp_ln259)> <Delay = 0.00>
+ST_6 : Operation 54 [1/1] (0.00ns)   --->   "%zext_ln269_1 = zext i7 %tmp_4" [conv_layers.cpp:269]   --->   Operation 54 'zext' 'zext_ln269_1' <Predicate = (!icmp_ln259)> <Delay = 0.00>
+ST_6 : Operation 55 [1/1] (0.00ns) (grouped into TernaryAdder)   --->   "%add_ln269_2 = add i10 %zext_ln269, i10 %zext_ln269_1" [conv_layers.cpp:269]   --->   Operation 55 'add' 'add_ln269_2' <Predicate = (!icmp_ln259)> <Delay = 0.00> <CoreInst = "TAddSub">   --->   Core 10 'TAddSub' <Latency = 0> <II = 1> <Delay = 1.86> <IPBlock> <Opcode : 'add' 'sub'> <InPorts = 3> <OutPorts = 1> <Sync> <CReg>
+ST_6 : Operation 56 [1/1] (0.00ns)   --->   "%zext_ln269_2 = zext i5 %select_ln261" [conv_layers.cpp:269]   --->   Operation 56 'zext' 'zext_ln269_2' <Predicate = (!icmp_ln259)> <Delay = 0.00>
+ST_6 : Operation 57 [1/1] (3.72ns) (root node of TernaryAdder)   --->   "%add_ln269_1 = add i10 %add_ln269_2, i10 %zext_ln269_2" [conv_layers.cpp:269]   --->   Operation 57 'add' 'add_ln269_1' <Predicate = (!icmp_ln259)> <Delay = 3.72> <CoreInst = "TAddSub">   --->   Core 10 'TAddSub' <Latency = 0> <II = 1> <Delay = 1.86> <IPBlock> <Opcode : 'add' 'sub'> <InPorts = 3> <OutPorts = 1> <Sync> <CReg>
+ST_6 : Operation 58 [1/1] (1.78ns)   --->   "%icmp_ln263_1 = icmp_eq  i5 %add_ln263, i5 20" [conv_layers.cpp:263]   --->   Operation 58 'icmp' 'icmp_ln263_1' <Predicate = (!icmp_ln259)> <Delay = 1.78> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 1.78> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 59 [1/1] (0.00ns)   --->   "%br_ln263 = br i1 %icmp_ln263_1, void %new.latch.lp_cnv5_kd.split, void %last.iter.lp_cnv5_kd.split" [conv_layers.cpp:263]   --->   Operation 59 'br' 'br_ln263' <Predicate = (!icmp_ln259)> <Delay = 0.00>
+
+State 7 <SV = 6> <Delay = 3.25>
+ST_7 : Operation 60 [1/1] (0.00ns)   --->   "%zext_ln263 = zext i5 %select_ln261" [conv_layers.cpp:263]   --->   Operation 60 'zext' 'zext_ln263' <Predicate = (!icmp_ln259)> <Delay = 0.00>
+ST_7 : Operation 61 [1/1] (0.00ns)   --->   "%zext_ln269_3 = zext i10 %add_ln269_1" [conv_layers.cpp:269]   --->   Operation 61 'zext' 'zext_ln269_3' <Predicate = (!icmp_ln259)> <Delay = 0.00>
+ST_7 : Operation 62 [1/1] (0.00ns)   --->   "%layer5_weights_69_addr = getelementptr i16 %layer5_weights_69, i64 0, i64 %zext_ln269_3" [conv_layers.cpp:269]   --->   Operation 62 'getelementptr' 'layer5_weights_69_addr' <Predicate = (!icmp_ln259)> <Delay = 0.00>
+ST_7 : Operation 63 [1/1] (0.00ns)   --->   "%line_buffer_addr = getelementptr i32 %line_buffer, i64 0, i64 %zext_ln263" [conv_layers.cpp:269]   --->   Operation 63 'getelementptr' 'line_buffer_addr' <Predicate = (!icmp_ln259)> <Delay = 0.00>
+ST_7 : Operation 64 [2/2] (2.32ns)   --->   "%line_buffer_load = load i5 %line_buffer_addr" [conv_layers.cpp:269]   --->   Operation 64 'load' 'line_buffer_load' <Predicate = (!icmp_ln259)> <Delay = 2.32> <CoreInst = "RAM">   --->   Core 81 'RAM' <Latency = 1> <II = 1> <Delay = 2.32> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 20> <RAM>
+ST_7 : Operation 65 [2/2] (3.25ns)   --->   "%layer5_weights_69_load = load i10 %layer5_weights_69_addr" [conv_layers.cpp:269]   --->   Operation 65 'load' 'layer5_weights_69_load' <Predicate = (!icmp_ln259)> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 16> <Depth = 520> <ROM>
+
+State 8 <SV = 7> <Delay = 3.25>
+ST_8 : Operation 66 [1/2] ( I:2.32ns O:2.32ns )   --->   "%line_buffer_load = load i5 %line_buffer_addr" [conv_layers.cpp:269]   --->   Operation 66 'load' 'line_buffer_load' <Predicate = (!icmp_ln259)> <Delay = 2.32> <CoreInst = "RAM">   --->   Core 81 'RAM' <Latency = 1> <II = 1> <Delay = 2.32> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 20> <RAM>
+ST_8 : Operation 67 [1/2] ( I:3.25ns O:3.25ns )   --->   "%layer5_weights_69_load = load i10 %layer5_weights_69_addr" [conv_layers.cpp:269]   --->   Operation 67 'load' 'layer5_weights_69_load' <Predicate = (!icmp_ln259)> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 16> <Depth = 520> <ROM>
+
+State 9 <SV = 8> <Delay = 5.74>
+ST_9 : Operation 68 [1/1] (0.00ns)   --->   "%sext_ln269 = sext i32 %line_buffer_load" [conv_layers.cpp:269]   --->   Operation 68 'sext' 'sext_ln269' <Predicate = (!icmp_ln259)> <Delay = 0.00>
+ST_9 : Operation 69 [1/1] (0.00ns)   --->   "%sext_ln269_1 = sext i16 %layer5_weights_69_load" [conv_layers.cpp:269]   --->   Operation 69 'sext' 'sext_ln269_1' <Predicate = (!icmp_ln259)> <Delay = 0.00>
+ST_9 : Operation 70 [3/3] (5.74ns)   --->   "%mul_ln269 = mul i48 %sext_ln269, i48 %sext_ln269_1" [conv_layers.cpp:269]   --->   Operation 70 'mul' 'mul_ln269' <Predicate = (!icmp_ln259)> <Delay = 5.74> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 2> <II = 1> <Delay = 5.74> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
+
+State 10 <SV = 9> <Delay = 5.74>
+ST_10 : Operation 71 [2/3] (5.74ns)   --->   "%mul_ln269 = mul i48 %sext_ln269, i48 %sext_ln269_1" [conv_layers.cpp:269]   --->   Operation 71 'mul' 'mul_ln269' <Predicate = (!icmp_ln259)> <Delay = 5.74> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 2> <II = 1> <Delay = 5.74> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
+
+State 11 <SV = 10> <Delay = 5.74>
+ST_11 : Operation 72 [1/1] (0.00ns)   --->   "%zext_ln259 = zext i5 %select_ln259" [conv_layers.cpp:259]   --->   Operation 72 'zext' 'zext_ln259' <Predicate = (!icmp_ln259)> <Delay = 0.00>
+ST_11 : Operation 73 [1/3] (5.74ns)   --->   "%mul_ln269 = mul i48 %sext_ln269, i48 %sext_ln269_1" [conv_layers.cpp:269]   --->   Operation 73 'mul' 'mul_ln269' <Predicate = (!icmp_ln259)> <Delay = 5.74> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 2> <II = 1> <Delay = 5.74> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
+ST_11 : Operation 74 [1/1] (0.00ns)   --->   "%conv_weights_layer5_biases_addr = getelementptr i16 %conv_weights_layer5_biases, i64 0, i64 %zext_ln259" [conv_layers.cpp:272]   --->   Operation 74 'getelementptr' 'conv_weights_layer5_biases_addr' <Predicate = (!icmp_ln259)> <Delay = 0.00>
+ST_11 : Operation 75 [2/2] (2.32ns)   --->   "%conv_weights_layer5_biases_load = load i5 %conv_weights_layer5_biases_addr" [conv_layers.cpp:272]   --->   Operation 75 'load' 'conv_weights_layer5_biases_load' <Predicate = (!icmp_ln259)> <Delay = 2.32> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 2.32> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 16> <Depth = 26> <ROM>
+
+State 12 <SV = 11> <Delay = 3.10>
+ST_12 : Operation 76 [1/1] (0.00ns)   --->   "%sum = phi i32 %sum_1, void %new.latch.lp_cnv5_kd.split, i32 0, void %lp_cnv5_ch_st.split"   --->   Operation 76 'phi' 'sum' <Predicate = (!icmp_ln263)> <Delay = 0.00>
+ST_12 : Operation 77 [1/1] (0.00ns)   --->   "%specpipeline_ln261 = specpipeline void @_ssdm_op_SpecPipeline, i32 0, i32 0, i32 1, i32 0, void @empty_20" [conv_layers.cpp:261]   --->   Operation 77 'specpipeline' 'specpipeline_ln261' <Predicate = true> <Delay = 0.00>
+ST_12 : Operation 78 [1/1] (0.00ns) (grouped into LUT with out node add_ln269)   --->   "%select_ln261_1 = select i1 %icmp_ln263, i32 0, i32 %sum" [conv_layers.cpp:261]   --->   Operation 78 'select' 'select_ln261_1' <Predicate = (!icmp_ln259)> <Delay = 0.00> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.69> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_12 : Operation 79 [1/1] (0.00ns) (grouped into LUT with out node add_ln269)   --->   "%shl_ln = bitconcatenate i48 @_ssdm_op_BitConcatenate.i48.i32.i16, i32 %select_ln261_1, i16 0" [conv_layers.cpp:269]   --->   Operation 79 'bitconcatenate' 'shl_ln' <Predicate = (!icmp_ln259)> <Delay = 0.00>
+ST_12 : Operation 80 [1/1] (3.10ns) (out node of the LUT)   --->   "%add_ln269 = add i48 %mul_ln269, i48 %shl_ln" [conv_layers.cpp:269]   --->   Operation 80 'add' 'add_ln269' <Predicate = (!icmp_ln259)> <Delay = 3.10> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 3.10> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_12 : Operation 81 [1/1] (0.00ns)   --->   "%sum_1 = partselect i32 @_ssdm_op_PartSelect.i32.i48.i32.i32, i48 %add_ln269, i32 16, i32 47" [conv_layers.cpp:269]   --->   Operation 81 'partselect' 'sum_1' <Predicate = (!icmp_ln259)> <Delay = 0.00>
+ST_12 : Operation 82 [1/2] ( I:2.32ns O:2.32ns )   --->   "%conv_weights_layer5_biases_load = load i5 %conv_weights_layer5_biases_addr" [conv_layers.cpp:272]   --->   Operation 82 'load' 'conv_weights_layer5_biases_load' <Predicate = (!icmp_ln259)> <Delay = 2.32> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 2.32> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 16> <Depth = 26> <ROM>
+
+State 13 <SV = 12> <Delay = 5.10>
+ST_13 : Operation 83 [1/1] (0.00ns)   --->   "%conv_weights_layer5_biases_load_cast = sext i16 %conv_weights_layer5_biases_load" [conv_layers.cpp:272]   --->   Operation 83 'sext' 'conv_weights_layer5_biases_load_cast' <Predicate = (!icmp_ln259)> <Delay = 0.00>
+ST_13 : Operation 84 [1/1] (2.55ns)   --->   "%total = add i32 %sum_1, i32 %conv_weights_layer5_biases_load_cast" [conv_layers.cpp:272]   --->   Operation 84 'add' 'total' <Predicate = (!icmp_ln259)> <Delay = 2.55> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.55> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_13 : Operation 85 [1/1] (0.00ns)   --->   "%tmp_5 = bitselect i1 @_ssdm_op_BitSelect.i1.i32.i32, i32 %total, i32 31" [conv_layers.cpp:273]   --->   Operation 85 'bitselect' 'tmp_5' <Predicate = (!icmp_ln259)> <Delay = 0.00>
+ST_13 : Operation 86 [1/1] (2.55ns)   --->   "%sub_ln273 = sub i32 0, i32 %total" [conv_layers.cpp:273]   --->   Operation 86 'sub' 'sub_ln273' <Predicate = (!icmp_ln259)> <Delay = 2.55> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.55> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+
+State 14 <SV = 13> <Delay = 4.65>
+ST_14 : Operation 87 [1/1] (0.69ns)   --->   "%select_ln273 = select i1 %tmp_5, i32 %sub_ln273, i32 %total" [conv_layers.cpp:273]   --->   Operation 87 'select' 'select_ln273' <Predicate = (!icmp_ln259)> <Delay = 0.69> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.69> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_14 : Operation 88 [1/1] (2.12ns)   --->   "%tmp_1 = ctlz i32 @llvm.ctlz.i32, i32 %select_ln273, i1 0" [conv_layers.cpp:273]   --->   Operation 88 'ctlz' 'tmp_1' <Predicate = (!icmp_ln259)> <Delay = 2.12> <CoreInst = "ctlz">   --->   Core 133 'ctlz' <Latency = 0> <II = 1> <Delay = 2.12> <FuncUnit> <Opcode : 'ctlz'> <InPorts = 1> <OutPorts = 1>
+ST_14 : Operation 89 [1/1] (0.00ns)   --->   "%trunc_ln273 = trunc i32 %tmp_1" [conv_layers.cpp:273]   --->   Operation 89 'trunc' 'trunc_ln273' <Predicate = (!icmp_ln259)> <Delay = 0.00>
+ST_14 : Operation 90 [1/1] (0.00ns)   --->   "%zext_ln273_2 = zext i5 %trunc_ln273" [conv_layers.cpp:273]   --->   Operation 90 'zext' 'zext_ln273_2' <Predicate = (!icmp_ln259)> <Delay = 0.00>
+ST_14 : Operation 91 [1/1] (1.82ns)   --->   "%add_ln273 = add i6 %zext_ln273_2, i6 22" [conv_layers.cpp:273]   --->   Operation 91 'add' 'add_ln273' <Predicate = (!icmp_ln259)> <Delay = 1.82> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.82> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+
+State 15 <SV = 14> <Delay = 4.42>
+ST_15 : Operation 92 [1/1] (0.00ns)   --->   "%zext_ln273 = zext i32 %select_ln273" [conv_layers.cpp:273]   --->   Operation 92 'zext' 'zext_ln273' <Predicate = (!icmp_ln259)> <Delay = 0.00>
+ST_15 : Operation 93 [1/1] (0.00ns)   --->   "%zext_ln273_1 = zext i6 %add_ln273" [conv_layers.cpp:273]   --->   Operation 93 'zext' 'zext_ln273_1' <Predicate = (!icmp_ln259)> <Delay = 0.00>
+ST_15 : Operation 94 [1/1] (4.42ns)   --->   "%shl_ln273 = shl i64 %zext_ln273, i64 %zext_ln273_1" [conv_layers.cpp:273]   --->   Operation 94 'shl' 'shl_ln273' <Predicate = (!icmp_ln259)> <Delay = 4.42> <CoreInst = "Shifter">   --->   Core 75 'Shifter' <Latency = 0> <II = 1> <Delay = 4.42> <FuncUnit> <Opcode : 'shl' 'lshr' 'ashr'> <InPorts = 2> <OutPorts = 1>
+ST_15 : Operation 95 [1/1] (0.00ns)   --->   "%lshr_ln = partselect i63 @_ssdm_op_PartSelect.i63.i64.i32.i32, i64 %shl_ln273, i32 1, i32 63" [conv_layers.cpp:273]   --->   Operation 95 'partselect' 'lshr_ln' <Predicate = (!icmp_ln259)> <Delay = 0.00>
+
+State 16 <SV = 15> <Delay = 3.46>
+ST_16 : Operation 96 [1/1] (0.00ns)   --->   "%zext_ln273_3 = zext i63 %lshr_ln" [conv_layers.cpp:273]   --->   Operation 96 'zext' 'zext_ln273_3' <Predicate = (!icmp_ln259)> <Delay = 0.00>
+ST_16 : Operation 97 [1/1] (0.00ns) (grouped into LUT with out node add_ln273_1)   --->   "%tmp_6 = bitselect i1 @_ssdm_op_BitSelect.i1.i64.i32, i64 %shl_ln273, i32 54" [conv_layers.cpp:273]   --->   Operation 97 'bitselect' 'tmp_6' <Predicate = (!icmp_ln259)> <Delay = 0.00>
+ST_16 : Operation 98 [1/1] (0.00ns) (grouped into LUT with out node add_ln273_1)   --->   "%select_ln273_1 = select i1 %tmp_6, i11 1023, i11 1022" [conv_layers.cpp:273]   --->   Operation 98 'select' 'select_ln273_1' <Predicate = (!icmp_ln259)> <Delay = 0.00> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.69> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_16 : Operation 99 [1/1] (1.82ns)   --->   "%sub_ln273_1 = sub i6 16, i6 %zext_ln273_2" [conv_layers.cpp:273]   --->   Operation 99 'sub' 'sub_ln273_1' <Predicate = (!icmp_ln259)> <Delay = 1.82> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.82> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_16 : Operation 100 [1/1] (0.00ns) (grouped into LUT with out node add_ln273_1)   --->   "%sext_ln273 = sext i6 %sub_ln273_1" [conv_layers.cpp:273]   --->   Operation 100 'sext' 'sext_ln273' <Predicate = (!icmp_ln259)> <Delay = 0.00>
+ST_16 : Operation 101 [1/1] (1.63ns) (out node of the LUT)   --->   "%add_ln273_1 = add i11 %select_ln273_1, i11 %sext_ln273" [conv_layers.cpp:273]   --->   Operation 101 'add' 'add_ln273_1' <Predicate = (!icmp_ln259)> <Delay = 1.63> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.63> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_16 : Operation 102 [1/1] (0.00ns)   --->   "%tmp_2 = bitconcatenate i12 @_ssdm_op_BitConcatenate.i12.i1.i11, i1 %tmp_5, i11 %add_ln273_1" [conv_layers.cpp:273]   --->   Operation 102 'bitconcatenate' 'tmp_2' <Predicate = (!icmp_ln259)> <Delay = 0.00>
+ST_16 : Operation 103 [1/1] (0.00ns)   --->   "%LD = partset i64 @_ssdm_op_PartSet.i64.i64.i12.i32.i32, i64 %zext_ln273_3, i12 %tmp_2, i32 52, i32 63" [conv_layers.cpp:273]   --->   Operation 103 'partset' 'LD' <Predicate = (!icmp_ln259)> <Delay = 0.00>
+
+State 17 <SV = 16> <Delay = 5.46>
+ST_17 : Operation 104 [1/1] (0.00ns)   --->   "%bitcast_ln767 = bitcast i64 %LD" [conv_layers.cpp:273]   --->   Operation 104 'bitcast' 'bitcast_ln767' <Predicate = (!icmp_ln259)> <Delay = 0.00>
+ST_17 : Operation 105 [2/2] (5.46ns)   --->   "%tmp_3 = fcmp_olt  i64 %bitcast_ln767, i64 0" [conv_layers.cpp:273]   --->   Operation 105 'dcmp' 'tmp_3' <Predicate = (!icmp_ln259)> <Delay = 5.46> <CoreInst = "DCompare">   --->   Core 38 'DCompare' <Latency = 1> <II = 1> <Delay = 5.46> <FuncUnit> <Opcode : 'dcmp'> <InPorts = 2> <OutPorts = 1>
+
+State 18 <SV = 17> <Delay = 5.46>
+ST_18 : Operation 106 [1/1] (2.55ns)   --->   "%icmp_ln273 = icmp_eq  i32 %total, i32 0" [conv_layers.cpp:273]   --->   Operation 106 'icmp' 'icmp_ln273' <Predicate = (!icmp_ln259)> <Delay = 2.55> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.55> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_18 : Operation 107 [1/2] (5.46ns)   --->   "%tmp_3 = fcmp_olt  i64 %bitcast_ln767, i64 0" [conv_layers.cpp:273]   --->   Operation 107 'dcmp' 'tmp_3' <Predicate = (!icmp_ln259)> <Delay = 5.46> <CoreInst = "DCompare">   --->   Core 38 'DCompare' <Latency = 1> <II = 1> <Delay = 5.46> <FuncUnit> <Opcode : 'dcmp'> <InPorts = 2> <OutPorts = 1>
+
+State 19 <SV = 18> <Delay = 3.89>
+ST_19 : Operation 108 [1/1] (0.00ns)   --->   "%specpipeline_ln261 = specpipeline void @_ssdm_op_SpecPipeline, i32 0, i32 0, i32 1, i32 0, void @empty_20" [conv_layers.cpp:261]   --->   Operation 108 'specpipeline' 'specpipeline_ln261' <Predicate = (!icmp_ln259)> <Delay = 0.00>
+ST_19 : Operation 109 [1/1] (0.00ns)   --->   "%specloopname_ln0 = specloopname void @_ssdm_op_SpecLoopName, void @lp_cnv5_kf_lp_cnv5_ch_str"   --->   Operation 109 'specloopname' 'specloopname_ln0' <Predicate = (!icmp_ln259)> <Delay = 0.00>
+ST_19 : Operation 110 [1/1] (0.00ns)   --->   "%speclooptripcount_ln0 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 520, i64 520, i64 520"   --->   Operation 110 'speclooptripcount' 'speclooptripcount_ln0' <Predicate = (!icmp_ln259)> <Delay = 0.00>
+ST_19 : Operation 111 [1/1] (0.00ns)   --->   "%specpipeline_ln261 = specpipeline void @_ssdm_op_SpecPipeline, i32 0, i32 0, i32 1, i32 0, void @empty_20" [conv_layers.cpp:261]   --->   Operation 111 'specpipeline' 'specpipeline_ln261' <Predicate = (!icmp_ln259)> <Delay = 0.00>
+ST_19 : Operation 112 [1/1] (0.00ns)   --->   "%specpipeline_ln262 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_20" [conv_layers.cpp:262]   --->   Operation 112 'specpipeline' 'specpipeline_ln262' <Predicate = (!icmp_ln259)> <Delay = 0.00>
+ST_19 : Operation 113 [1/1] (0.00ns) (grouped into LUT with out node total_1)   --->   "%empty = or i1 %icmp_ln273, i1 %tmp_3" [conv_layers.cpp:273]   --->   Operation 113 'or' 'empty' <Predicate = (!icmp_ln259)> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_19 : Operation 114 [1/1] (0.97ns) (out node of the LUT)   --->   "%total_1 = select i1 %empty, i32 0, i32 %total" [conv_layers.cpp:273]   --->   Operation 114 'select' 'total_1' <Predicate = (!icmp_ln259)> <Delay = 0.97> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.69> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_19 : Operation 115 [1/1] ( I:2.92ns O:2.92ns )   --->   "%write_ln275 = write void @_ssdm_op_Write.ap_fifo.volatile.i32P0A, i32 %output_flatten, i32 %total_1" [conv_layers.cpp:275]   --->   Operation 115 'write' 'write_ln275' <Predicate = (icmp_ln263_1)> <Delay = 2.92> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.63> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 4> <FIFO>
+ST_19 : Operation 116 [1/1] (0.00ns)   --->   "%br_ln263 = br void %new.latch.lp_cnv5_kd.split" [conv_layers.cpp:263]   --->   Operation 116 'br' 'br_ln263' <Predicate = (icmp_ln263_1)> <Delay = 0.00>
+
+State 20 <SV = 12> <Delay = 1.58>
+ST_20 : Operation 117 [1/1] (1.58ns)   --->   "%store_ln235 = store i7 %i_6, i7 %i" [conv_layers.cpp:235]   --->   Operation 117 'store' 'store_ln235' <Predicate = true> <Delay = 1.58>
+ST_20 : Operation 118 [1/1] (0.00ns)   --->   "%br_ln235 = br void %lp_cnv5_ch_st" [conv_layers.cpp:235]   --->   Operation 118 'br' 'br_ln235' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Timing violations
+============================================================
+Target clock period: 8.000ns, clock uncertainty: 2.160ns.
+
+ <State 1>: 1.588ns
+The critical path consists of the following:
+	'alloca' operation 7 bit ('i', conv_layers.cpp:235) [5]  (0.000 ns)
+	'store' operation 0 bit ('store_ln235', conv_layers.cpp:235) of constant 0 on local variable 'i', conv_layers.cpp:235 [9]  (1.588 ns)
+
+ <State 2>: 1.870ns
+The critical path consists of the following:
+	'load' operation 7 bit ('i', conv_layers.cpp:235) on local variable 'i', conv_layers.cpp:235 [12]  (0.000 ns)
+	'icmp' operation 1 bit ('icmp_ln235', conv_layers.cpp:235) [13]  (1.870 ns)
+
+ <State 3>: 4.956ns
+The critical path consists of the following:
+	'call' operation 0 bit ('call_ln0') to 'hwconv_layer5_Pipeline_lp_cnv5_ch_st' [20]  (4.956 ns)
+
+ <State 4>: 1.588ns
+The critical path consists of the following:
+	multiplexor before 'phi' operation 10 bit ('indvar_flatten', conv_layers.cpp:259) with incoming values : ('add_ln259_1', conv_layers.cpp:259) [24]  (1.588 ns)
+
+ <State 5>: 4.775ns
+The critical path consists of the following:
+	'phi' operation 5 bit ('ch', conv_layers.cpp:263) with incoming values : ('add_ln263', conv_layers.cpp:263) [26]  (0.000 ns)
+	'icmp' operation 1 bit ('icmp_ln263', conv_layers.cpp:263) [37]  (1.780 ns)
+	'select' operation 5 bit ('select_ln261', conv_layers.cpp:261) [38]  (1.215 ns)
+	'add' operation 5 bit ('add_ln263', conv_layers.cpp:263) [63]  (1.780 ns)
+
+ <State 6>: 3.728ns
+The critical path consists of the following:
+	'add' operation 10 bit ('add_ln269_2', conv_layers.cpp:269) [46]  (0.000 ns)
+	'add' operation 10 bit ('add_ln269_1', conv_layers.cpp:269) [49]  (3.728 ns)
+
+ <State 7>: 3.254ns
+The critical path consists of the following:
+	'getelementptr' operation 10 bit ('layer5_weights_69_addr', conv_layers.cpp:269) [51]  (0.000 ns)
+	'load' operation 16 bit ('layer5_weights_69_load', conv_layers.cpp:269) on array 'layer5_weights_69' [56]  (3.254 ns)
+
+ <State 8>: 3.254ns
+The critical path consists of the following:
+	'load' operation 16 bit ('layer5_weights_69_load', conv_layers.cpp:269) on array 'layer5_weights_69' [56]  (3.254 ns)
+
+ <State 9>: 5.745ns
+The critical path consists of the following:
+	'mul' operation 48 bit ('mul_ln269', conv_layers.cpp:269) [58]  (5.745 ns)
+
+ <State 10>: 5.745ns
+The critical path consists of the following:
+	'mul' operation 48 bit ('mul_ln269', conv_layers.cpp:269) [58]  (5.745 ns)
+
+ <State 11>: 5.745ns
+The critical path consists of the following:
+	'mul' operation 48 bit ('mul_ln269', conv_layers.cpp:269) [58]  (5.745 ns)
+
+ <State 12>: 3.103ns
+The critical path consists of the following:
+	'phi' operation 32 bit ('sum') with incoming values : ('sum', conv_layers.cpp:269) [27]  (0.000 ns)
+	'select' operation 32 bit ('select_ln261_1', conv_layers.cpp:261) [59]  (0.000 ns)
+	'add' operation 48 bit ('add_ln269', conv_layers.cpp:269) [61]  (3.103 ns)
+
+ <State 13>: 5.104ns
+The critical path consists of the following:
+	'add' operation 32 bit ('total', conv_layers.cpp:272) [68]  (2.552 ns)
+	'sub' operation 32 bit ('sub_ln273', conv_layers.cpp:273) [71]  (2.552 ns)
+
+ <State 14>: 4.652ns
+The critical path consists of the following:
+	'select' operation 32 bit ('select_ln273', conv_layers.cpp:273) [72]  (0.698 ns)
+	'ctlz' operation 32 bit ('tmp_1', conv_layers.cpp:273) [73]  (2.129 ns)
+	'add' operation 6 bit ('add_ln273', conv_layers.cpp:273) [77]  (1.825 ns)
+
+ <State 15>: 4.420ns
+The critical path consists of the following:
+	'shl' operation 64 bit ('shl_ln273', conv_layers.cpp:273) [79]  (4.420 ns)
+
+ <State 16>: 3.464ns
+The critical path consists of the following:
+	'sub' operation 6 bit ('sub_ln273_1', conv_layers.cpp:273) [84]  (1.825 ns)
+	'add' operation 11 bit ('add_ln273_1', conv_layers.cpp:273) [86]  (1.639 ns)
+
+ <State 17>: 5.460ns
+The critical path consists of the following:
+	'dcmp' operation 1 bit ('tmp_3', conv_layers.cpp:273) [90]  (5.460 ns)
+
+ <State 18>: 5.460ns
+The critical path consists of the following:
+	'dcmp' operation 1 bit ('tmp_3', conv_layers.cpp:273) [90]  (5.460 ns)
+
+ <State 19>: 3.898ns
+The critical path consists of the following:
+	'or' operation 1 bit ('empty', conv_layers.cpp:273) [91]  (0.000 ns)
+	'select' operation 32 bit ('total', conv_layers.cpp:273) [92]  (0.978 ns)
+	fifo write operation ('write_ln275', conv_layers.cpp:275) on port 'output_flatten' (conv_layers.cpp:275) [95]  (2.920 ns)
+
+ <State 20>: 1.588ns
+The critical path consists of the following:
+	'store' operation 0 bit ('store_ln235', conv_layers.cpp:235) of variable 'i', conv_layers.cpp:235 on local variable 'i', conv_layers.cpp:235 [100]  (1.588 ns)
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+N/A
+* FSMD analyzer results:
+  - Output states:
+ - Input state : 
+  - Chain level:
+	State 1
+	State 2
+	State 3
+	State 4
+	State 5
+	State 6
+	State 7
+	State 8
+	State 9
+	State 10
+	State 11
+	State 12
+	State 13
+	State 14
+	State 15
+	State 16
+	State 17
+	State 18
+	State 19
+	State 20
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+N/A

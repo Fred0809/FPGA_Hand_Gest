@@ -1,0 +1,129 @@
+  **** HLS Build v2025.1 6135595
+INFO: [HLS 200-2005] Using work_dir C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/CNN_1D_Shape 
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/CNN_1D_Shape/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/CNN_1D_Shape'.
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-2174] Applying component config ini file C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/hls_config.cfg
+INFO: [HLS 200-1465] Applying config ini 'syn.file=main_gestures.cpp' from C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/hls_config.cfg(8)
+INFO: [HLS 200-10] Adding design file 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/main_gestures.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=main_gestures.hpp' from C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/hls_config.cfg(9)
+INFO: [HLS 200-10] Adding design file 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/main_gestures.hpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=global_defs.hpp' from C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/hls_config.cfg(10)
+INFO: [HLS 200-10] Adding design file 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/global_defs.hpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=conv_layers.cpp' from C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/hls_config.cfg(11)
+INFO: [HLS 200-10] Adding design file 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/conv_layers.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=data_types.hpp' from C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/hls_config.cfg(12)
+INFO: [HLS 200-10] Adding design file 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/data_types.hpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=conv_layers.hpp' from C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/hls_config.cfg(13)
+INFO: [HLS 200-10] Adding design file 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/conv_layers.hpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=fc_layers.cpp' from C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/hls_config.cfg(14)
+INFO: [HLS 200-10] Adding design file 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/fc_layers.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=fc_layers.hpp' from C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/hls_config.cfg(15)
+INFO: [HLS 200-10] Adding design file 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/fc_layers.hpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=gestures_tb.cpp' from C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/hls_config.cfg(16)
+INFO: [HLS 200-10] Adding test bench file 'C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/gestures_tb.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'flow_target=vivado' from C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying config ini 'part=xc7z020clg400-1' from C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xc7z020-clg400-1'
+INFO: [HLS 200-1465] Applying config ini 'clock=8ns' from C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/hls_config.cfg(7)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 8ns.
+INFO: [HLS 200-1465] Applying config ini 'csim.clean=1' from C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/hls_config.cfg(17)
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/hls_config.cfg(5)
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Xilinx_projects/hls_embedded_2/CNN_1D_Shape/CNN_1D_Shape/vitis-comp.json
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [SIM 211-4] CSIM will launch CLANG as the compiler.
+INFO: [HLS 200-2036] Building debug C Simulation binaries
+   Compiling ../../../../gestures_tb.cpp in debug mode
+   Compiling ../../../../fc_layers.cpp in debug mode
+   Compiling ../../../../conv_layers.cpp in debug mode
+   Compiling ../../../../main_gestures.cpp in debug mode
+   Generating csim.exe
+In file included from ../../../../gestures_tb.cpp:4:
+In file included from ../../../../main_gestures.hpp:2:
+In file included from ../../../../data_types.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/include/ap_fixed.h:9:
+In file included from C:/Xilinx/2025.1/Vitis/include/etc/ap_common.h:677:
+In file included from C:/Xilinx/2025.1/Vitis/include/etc/ap_private.h:68:
+In file included from C:/Xilinx/2025.1/Vitis/include/hls_half.h:26:
+In file included from C:/Xilinx/2025.1/Vitis/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/2025.1/Vitis/include/hls_fpo.h:140:
+In file included from C:/Xilinx/2025.1/Vitis/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/2025.1/Vitis/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/2025.1/Vitis/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+In file included from ../../../../fc_layers.cpp:4:
+In file included from ../../../../fc_layers.hpp:7:
+In file included from ../../../../data_types.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/include/ap_fixed.h:9:
+In file included from C:/Xilinx/2025.1/Vitis/include/etc/ap_common.h:677:
+In file included from C:/Xilinx/2025.1/Vitis/include/etc/ap_private.h:68:
+In file included from C:/Xilinx/2025.1/Vitis/include/hls_half.h:26:
+In file included from C:/Xilinx/2025.1/Vitis/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/2025.1/Vitis/include/hls_fpo.h:140:
+In file included from C:/Xilinx/2025.1/Vitis/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/2025.1/Vitis/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/2025.1/Vitis/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+In file included from ../../../../conv_layers.cpp:4:
+In file included from ../../../../conv_layers.hpp:8:
+In file included from ../../../../data_types.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/include/ap_fixed.h:9:
+In file included from C:/Xilinx/2025.1/Vitis/include/etc/ap_common.h:677:
+In file included from C:/Xilinx/2025.1/Vitis/include/etc/ap_private.h:68:
+In file included from C:/Xilinx/2025.1/Vitis/include/hls_half.h:26:
+In file included from C:/Xilinx/2025.1/Vitis/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/2025.1/Vitis/include/hls_fpo.h:140:
+In file included from C:/Xilinx/2025.1/Vitis/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/2025.1/Vitis/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/2025.1/Vitis/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+In file included from ../../../../main_gestures.cpp:1:
+In file included from ../../../../main_gestures.hpp:2:
+In file included from ../../../../data_types.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/include/ap_fixed.h:9:
+In file included from C:/Xilinx/2025.1/Vitis/include/etc/ap_common.h:677:
+In file included from C:/Xilinx/2025.1/Vitis/include/etc/ap_private.h:68:
+In file included from C:/Xilinx/2025.1/Vitis/include/hls_half.h:26:
+In file included from C:/Xilinx/2025.1/Vitis/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/2025.1/Vitis/include/hls_fpo.h:140:
+In file included from C:/Xilinx/2025.1/Vitis/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/2025.1/Vitis/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/2025.1/Vitis/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+Start of test.
+
+Extra line.
+
+HERE1
+
+HERE2
+
+HERE3
+
+ERROR [HLS SIM]: an hls::stream is read while empty, which may result in RTL simulation hanging.
+If this is not expected, execute C simulation in debug mode in the GUI and examine the source code location of the blocked hls::stream::read() call to debug.
+If this is expected, add -DALLOW_EMPTY_HLS_STREAM_READS to -cflags to turn this error into a warning and allow empty hls::stream reads to return the default value for the data type.
+@E Simulation failed: Function 'main' returns nonzero value '3'.
+ERROR: [SIM 211-100] 'csim_design' failed: nonzero return value.
+INFO: [SIM 211-3] *************** CSIM finish ***************
+ERROR: 4
+INFO: [HLS 200-112] Total CPU user time: 2 seconds. Total CPU system time: 1 seconds. Total elapsed time: 18.601 seconds; peak allocated memory: 163.680 MB.

@@ -1,0 +1,212 @@
+Time resolution is 1 ps
+Block Memory Generator module tb_DUT2.DUT_inst.design_1_i.axi_bram_ctrl_0_bram.inst.native_mem_mapped_module.blk_mem_gen_v8_4_13_inst is using a behavioral model for simulation which will not precisely model memory collision behavior.
+Warning: === IMU STARTED ===
+Time: 0 ps  Iteration: 0  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Write to address 0x10
+Time: 7667280 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Write to address 0x11
+Time: 36002880 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x28 data 0x01
+Time: 64338480 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x29 data 0x02
+Time: 87673680 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x2A data 0x03
+Time: 111008880 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x2B data 0x04
+Time: 134344080 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x2C data 0x05
+Time: 157679280 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x2D data 0x06
+Time: 181014480 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x22 data 0x07
+Time: 204349680 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x23 data 0x08
+Time: 227684880 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x24 data 0x09
+Time: 251020080 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x25 data 0x0A
+Time: 274355280 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x26 data 0x0B
+Time: 297690480 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x27 data 0x0C
+Time: 321025680 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: Button pressed
+Time: 5 ms  Iteration: 0  Process: /tb_DUT2/button_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: Button released
+Time: 5010 us  Iteration: 0  Process: /tb_DUT2/button_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x28 data 0x09
+Time: 9701776080 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x29 data 0x0A
+Time: 9725111280 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x2A data 0x0B
+Time: 9748446480 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x2B data 0x0C
+Time: 9771781680 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x2C data 0x0D
+Time: 9795116880 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x2D data 0x0E
+Time: 9818452080 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x22 data 0x0F
+Time: 9841787280 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x23 data 0x10
+Time: 9865122480 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x24 data 0x11
+Time: 9888457680 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x25 data 0x12
+Time: 9911792880 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x26 data 0x13
+Time: 9935128080 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x27 data 0x14
+Time: 9958463280 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: Button pressed
+Time: 10010 us  Iteration: 0  Process: /tb_DUT2/button_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: Button released
+Time: 10020 us  Iteration: 0  Process: /tb_DUT2/button_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x28 data 0x11
+Time: 19339213680 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x29 data 0x12
+Time: 19362548880 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x2A data 0x13
+Time: 19385884080 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x2B data 0x14
+Time: 19409219280 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x2C data 0x15
+Time: 19432554480 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x2D data 0x16
+Time: 19455889680 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x22 data 0x17
+Time: 19479224880 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x23 data 0x18
+Time: 19502560080 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x24 data 0x19
+Time: 19525895280 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x25 data 0x1A
+Time: 19549230480 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x26 data 0x1B
+Time: 19572565680 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x27 data 0x1C
+Time: 19595900880 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x28 data 0x19
+Time: 28976651280 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x29 data 0x1A
+Time: 28999986480 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x2A data 0x1B
+Time: 29023321680 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x2B data 0x1C
+Time: 29046656880 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x2C data 0x1D
+Time: 29069992080 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x2D data 0x1E
+Time: 29093327280 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x22 data 0x1F
+Time: 29116662480 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x23 data 0x20
+Time: 29139997680 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x24 data 0x21
+Time: 29163332880 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x25 data 0x22
+Time: 29186668080 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x26 data 0x23
+Time: 29210003280 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x27 data 0x24
+Time: 29233338480 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x28 data 0x21
+Time: 38614088880 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x29 data 0x22
+Time: 38637424080 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x2A data 0x23
+Time: 38660759280 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x2B data 0x24
+Time: 38684094480 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x2C data 0x25
+Time: 38707429680 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x2D data 0x26
+Time: 38730764880 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x22 data 0x27
+Time: 38754100080 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x23 data 0x28
+Time: 38777435280 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x24 data 0x29
+Time: 38800770480 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x25 data 0x2A
+Time: 38824105680 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x26 data 0x2B
+Time: 38847440880 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x27 data 0x2C
+Time: 38870776080 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x28 data 0x29
+Time: 48251526480 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x29 data 0x2A
+Time: 48274861680 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x2A data 0x2B
+Time: 48298196880 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x2B data 0x2C
+Time: 48321532080 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x2C data 0x2D
+Time: 48344867280 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x2D data 0x2E
+Time: 48368202480 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x22 data 0x2F
+Time: 48391537680 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x23 data 0x30
+Time: 48414872880 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x24 data 0x31
+Time: 48438208080 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x25 data 0x32
+Time: 48461543280 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x26 data 0x33
+Time: 48484878480 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x27 data 0x34
+Time: 48508213680 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x28 data 0x31
+Time: 57888964080 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x29 data 0x32
+Time: 57912299280 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x2A data 0x33
+Time: 57935634480 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x2B data 0x34
+Time: 57958969680 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x2C data 0x35
+Time: 57982304880 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x2D data 0x36
+Time: 58005640080 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x22 data 0x37
+Time: 58028975280 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x23 data 0x38
+Time: 58052310480 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x24 data 0x39
+Time: 58075645680 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x25 data 0x3A
+Time: 58098980880 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x26 data 0x3B
+Time: 58122316080 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x27 data 0x3C
+Time: 58145651280 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x28 data 0x39
+Time: 67526401680 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x29 data 0x3A
+Time: 67549736880 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x2A data 0x3B
+Time: 67573072080 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x2B data 0x3C
+Time: 67596407280 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x2C data 0x3D
+Time: 67619742480 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x2D data 0x3E
+Time: 67643077680 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x22 data 0x3F
+Time: 67666412880 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x23 data 0x40
+Time: 67689748080 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x24 data 0x41
+Time: 67713083280 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x25 data 0x42
+Time: 67736418480 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x26 data 0x43
+Time: 67759753680 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Warning: IMU: Read from address 0x27 data 0x44
+Time: 67783088880 ps  Iteration: 2  Process: /tb_DUT2/imu_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+Failure: Simulation finished.
+Time: 70000100 ns  Iteration: 0  Process: /tb_DUT2/simulation_process  File: E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd
+$finish called at time : 70000100 ns : File "E:/sbigd/sbigd.srcs/sim_1/imports/new/tb_DUT2.vhd" Line 170
+INFO: xsimkernel Simulation Memory Usage: 30104 KB (Peak: 30104 KB), Simulation CPU Usage: 47077 ms

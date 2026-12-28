@@ -1,0 +1,46 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 02-sep-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Tue Dec 15 11:31:11 2026
+# Process ID         : 22960
+# Current directory  : C:/Users/zagka/Desktop/Mini_project_embedded/Pls_work/Pls_work_snn/Pls_work_snn/hls/impl/ip
+# Command line       : vivado.exe -notrace -mode batch -source run_ippack.tcl
+# Log file           : C:/Users/zagka/Desktop/Mini_project_embedded/Pls_work/Pls_work_snn/Pls_work_snn/hls/impl/ip/vivado.log
+# Journal file       : C:/Users/zagka/Desktop/Mini_project_embedded/Pls_work/Pls_work_snn/Pls_work_snn/hls/impl/ip\vivado.jou
+# Running On         : Krusty_Krab
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : AMD Ryzen 5 40 with Radeon Graphics            
+# CPU Frequency      : 2795 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 8
+# Host memory        : 16407 MB
+# Swap memory        : 9663 MB
+# Total Virtual      : 26071 MB
+# Available Virtual  : 8387 MB
+#-----------------------------------------------------------
+source run_ippack.tcl -notrace
+INFO: calling package_hls_ip ip_types=vitis sysgen json_file=C:/Users/zagka/Desktop/Mini_project_embedded/Pls_work/Pls_work_snn/Pls_work_snn/hls/hls_data.json outdir=C:/Users/zagka/Desktop/Mini_project_embedded/Pls_work/Pls_work_snn/Pls_work_snn/hls/impl/ip srcdir=C:/Users/zagka/Desktop/Mini_project_embedded/Pls_work/Pls_work_snn/Pls_work_snn/hls ippack_options_dict= ippack_options_dict=
+INFO: Copied 1 ipmisc file(s) to C:/Users/zagka/Desktop/Mini_project_embedded/Pls_work/Pls_work_snn/Pls_work_snn/hls/impl/ip/misc
+INFO: Copied 89 verilog file(s) to C:/Users/zagka/Desktop/Mini_project_embedded/Pls_work/Pls_work_snn/Pls_work_snn/hls/impl/ip/hdl/verilog
+INFO: Copied 62 vhdl file(s) to C:/Users/zagka/Desktop/Mini_project_embedded/Pls_work/Pls_work_snn/Pls_work_snn/hls/impl/ip/hdl/vhdl
+INFO: Copied 10 swdriver file(s) to C:/Users/zagka/Desktop/Mini_project_embedded/Pls_work/Pls_work_snn/Pls_work_snn/hls/impl/ip/drivers
+ipx::create_core: Time (s): cpu = 00:00:22 ; elapsed = 00:00:16 . Memory (MB): peak = 615.191 ; gain = 270.141
+INFO: Import ports from HDL: C:/Users/zagka/Desktop/Mini_project_embedded/Pls_work/Pls_work_snn/Pls_work_snn/hls/impl/ip/hdl/vhdl/snn_mlp.vhd (snn_mlp)
+INFO: Add axi4lite interface s_axi_CTRL
+INFO: Add clock interface ap_clk
+INFO: Add reset interface ap_rst_n
+INFO: Add interrupt interface interrupt
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/1st_semester/EMBEDDED_SYSTEMS/2026.1/Vivado/data/ip'.
+INFO: Add axi4full interface m_axi_gmem
+INFO: Calling post_process_vitis to specialize IP
+INFO: Calling post_process_sysgen to specialize IP
+Generating sysgen info xml from json file
+INFO: Created IP C:/Users/zagka/Desktop/Mini_project_embedded/Pls_work/Pls_work_snn/Pls_work_snn/hls/impl/ip/component.xml
+INFO: Created IP archive C:/Users/zagka/Desktop/Mini_project_embedded/Pls_work/Pls_work_snn/Pls_work_snn/hls/impl/ip/xilinx_com_hls_snn_mlp_1_0.zip
+INFO: [Common 17-206] Exiting Vivado at Tue Dec 15 11:32:07 2026...

@@ -1,0 +1,57 @@
+INFO: [SIM 2] *************** CSIM start ***************
+INFO: [SIM 4] CSIM will launch CLANG as the compiler.
+   Compiling ../../../../gestures_tb.cpp in debug mode
+   Compiling ../../../../fc_layers.cpp in debug mode
+   Compiling ../../../../conv_layers.cpp in debug mode
+   Compiling ../../../../main_gestures.cpp in debug mode
+   Generating csim.exe
+Start of test.
+
+
+Extra line.
+
+
+Prediction no.0 (Idle): Idle(1)  |  CORRECT
+
+Prediction no.1 (Circle): Circle(0)  |  CORRECT
+
+Prediction no.2 (Square): Square(3)  |  CORRECT
+
+Prediction no.3 (Line): Line(2)  |  CORRECT
+
+Prediction no.4 (Triangle): Triangle(4)  |  CORRECT
+
+Prediction no.5 (Idle): Idle(1)  |  CORRECT
+
+Prediction no.6 (Circle): Circle(0)  |  CORRECT
+
+Prediction no.7 (Square): Square(3)  |  CORRECT
+
+Prediction no.8 (Line): Line(2)  |  CORRECT
+
+Prediction no.9 (Triangle): Triangle(4)  |  CORRECT
+
+Prediction no.10 (Idle): Idle(1)  |  CORRECT
+
+Prediction no.11 (Circle): Circle(0)  |  CORRECT
+
+Prediction no.12 (Square): Square(3)  |  CORRECT
+
+Prediction no.13 (Line): Line(2)  |  CORRECT
+
+Prediction no.14 (Triangle): Triangle(4)  |  CORRECT
+
+Prediction no.15 (Idle): Idle(1)  |  CORRECT
+
+Prediction no.16 (Circle): Circle(0)  |  CORRECT
+
+Prediction no.17 (Square): Square(3)  |  CORRECT
+
+Prediction no.18 (Line): Line(2)  |  CORRECT
+
+End of test.
+
+
+INFO [HLS SIM]: The maximum depth reached by any hls::stream() instance in the design is 3720
+INFO: [SIM 1] CSim done with 0 errors.
+INFO: [SIM 3] *************** CSIM finish ***************

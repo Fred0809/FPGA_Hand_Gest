@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<Runs Version="1" Minor="0">
+	<Run Id="design_1_Addr_Counter_0_0_synth_1" LaunchDir="C:/Xilinx_projects/vivado/DFX_gest/DFX_gest.runs/design_1_Addr_Counter_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="design_1_Addr_ctrl_0_0_synth_1" LaunchDir="C:/Xilinx_projects/vivado/DFX_gest/DFX_gest.runs/design_1_Addr_ctrl_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="design_1_axi_bram_ctrl_0_0_synth_1" LaunchDir="C:/Xilinx_projects/vivado/DFX_gest/DFX_gest.runs/design_1_axi_bram_ctrl_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="design_1_axi_bram_ctrl_0_bram_0_synth_1" LaunchDir="C:/Xilinx_projects/vivado/DFX_gest/DFX_gest.runs/design_1_axi_bram_ctrl_0_bram_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="design_1_axi_gpio_0_0_synth_1" LaunchDir="C:/Xilinx_projects/vivado/DFX_gest/DFX_gest.runs/design_1_axi_gpio_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="design_1_axi_smc_0_synth_1" LaunchDir="C:/Xilinx_projects/vivado/DFX_gest/DFX_gest.runs/design_1_axi_smc_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="design_1_bram_fpga_driver_0_0_synth_1" LaunchDir="C:/Xilinx_projects/vivado/DFX_gest/DFX_gest.runs/design_1_bram_fpga_driver_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="design_1_clock_div_0_0_synth_1" LaunchDir="C:/Xilinx_projects/vivado/DFX_gest/DFX_gest.runs/design_1_clock_div_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="design_1_concat_nibbles_0_0_synth_1" LaunchDir="C:/Xilinx_projects/vivado/DFX_gest/DFX_gest.runs/design_1_concat_nibbles_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="design_1_dfx_axi_shutdown_man_0_2_synth_1" LaunchDir="C:/Xilinx_projects/vivado/DFX_gest/DFX_gest.runs/design_1_dfx_axi_shutdown_man_0_2_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="design_1_dfx_axi_shutdown_man_1_0_synth_1" LaunchDir="C:/Xilinx_projects/vivado/DFX_gest/DFX_gest.runs/design_1_dfx_axi_shutdown_man_1_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="design_1_fsm_intr_0_0_synth_1" LaunchDir="C:/Xilinx_projects/vivado/DFX_gest/DFX_gest.runs/design_1_fsm_intr_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="design_1_fsm_intr_1_0_synth_1" LaunchDir="C:/Xilinx_projects/vivado/DFX_gest/DFX_gest.runs/design_1_fsm_intr_1_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="design_1_imu_filter_stream_0_0_synth_1" LaunchDir="C:/Xilinx_projects/vivado/DFX_gest/DFX_gest.runs/design_1_imu_filter_stream_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="design_1_proc_sys_reset_0_0_synth_1" LaunchDir="C:/Xilinx_projects/vivado/DFX_gest/DFX_gest.runs/design_1_proc_sys_reset_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="design_1_processing_system7_0_0_synth_1" LaunchDir="C:/Xilinx_projects/vivado/DFX_gest/DFX_gest.runs/design_1_processing_system7_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="design_1_spi_ctrl_0_0_synth_1" LaunchDir="C:/Xilinx_projects/vivado/DFX_gest/DFX_gest.runs/design_1_spi_ctrl_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="design_1_windower_0_0_synth_1" LaunchDir="C:/Xilinx_projects/vivado/DFX_gest/DFX_gest.runs/design_1_windower_0_0_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Parameters>
+		<Parameter Name="runs.monitorLSFJobs" Val="true" Type="bool"/>
+		<Parameter Name="runs.enableClusterConf" Val="true" Type="bool"/>
+		<Parameter Name="general.shortenLongPath" Val="true" Type="bool"/>
+		<Parameter Name="general.usePosixSpawnForFork" Val="true" Type="bool"/>
+	</Parameters>
+	<ProductInfo Name="vivado"/>
+</Runs>
+

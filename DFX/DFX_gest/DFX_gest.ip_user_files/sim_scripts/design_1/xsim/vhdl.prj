@@ -1,0 +1,21 @@
+vhdl xil_defaultlib  \
+"../../../bd/design_1/ip/design_1_proc_sys_reset_0_0/sim/design_1_proc_sys_reset_0_0.vhd" \
+"../../../bd/design_1/sim/design_1.vhd" \
+"../../../bd/design_1/ip/design_1_fsm_intr_0_0/sim/design_1_fsm_intr_0_0.vhd" \
+"../../../bd/design_1/ip/design_1_Addr_ctrl_0_0/sim/design_1_Addr_ctrl_0_0.vhd" \
+"../../../bd/design_1/ip/design_1_Addr_Counter_0_0/sim/design_1_Addr_Counter_0_0.vhd" \
+"../../../bd/design_1/ip/design_1_spi_ctrl_0_0/sim/design_1_spi_ctrl_0_0.vhd" \
+"../../../bd/design_1/ip/design_1_clock_div_0_0/sim/design_1_clock_div_0_0.vhd" \
+"../../../bd/design_1/ip/design_1_concat_nibbles_0_0/sim/design_1_concat_nibbles_0_0.vhd" \
+"../../../bd/design_1/ip/design_1_imu_filter_stream_0_0/sim/design_1_imu_filter_stream_0_0.vhd" \
+"../../../bd/design_1/ip/design_1_windower_0_0/sim/design_1_windower_0_0.vhd" \
+"../../../bd/design_1/ip/design_1_fsm_intr_1_0/sim/design_1_fsm_intr_1_0.vhd" \
+"../../../bd/design_1/ip/design_1_bram_fpga_driver_0_0/sim/design_1_bram_fpga_driver_0_0.vhd" \
+"../../../bd/design_1/ip/design_1_axi_bram_ctrl_0_0/sim/design_1_axi_bram_ctrl_0_0.vhd" \
+"../../../bd/design_1/ip/design_1_axi_smc_0/bd_0/ip/ip_1/sim/bd_afc3_psr_aclk_0.vhd" \
+"../../../bd/design_1/ip/design_1_axi_gpio_0_0/sim/design_1_axi_gpio_0_0.vhd" \
+"../../../bd/design_1/ip/design_1_dfx_axi_shutdown_man_1_0/sim/design_1_dfx_axi_shutdown_man_1_0.vhd" \
+"../../../bd/design_1/ip/design_1_dfx_axi_shutdown_man_0_2/sim/design_1_dfx_axi_shutdown_man_0_2.vhd" \
+
+# Do not sort compile order
+nosort

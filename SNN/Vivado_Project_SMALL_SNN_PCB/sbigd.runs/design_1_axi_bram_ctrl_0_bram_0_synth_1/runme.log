@@ -1,0 +1,469 @@
+
+*** Running vivado
+    with args -log design_1_axi_bram_ctrl_0_bram_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_axi_bram_ctrl_0_bram_0.tcl
+
+
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 02-sep-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Wed Dec 16 14:31:19 2026
+# Process ID         : 23568
+# Current directory  : E:/sbigd/sbigd.runs/design_1_axi_bram_ctrl_0_bram_0_synth_1
+# Command line       : vivado.exe -log design_1_axi_bram_ctrl_0_bram_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_axi_bram_ctrl_0_bram_0.tcl
+# Log file           : E:/sbigd/sbigd.runs/design_1_axi_bram_ctrl_0_bram_0_synth_1/design_1_axi_bram_ctrl_0_bram_0.vds
+# Journal file       : E:/sbigd/sbigd.runs/design_1_axi_bram_ctrl_0_bram_0_synth_1\vivado.jou
+# Running On         : Krusty_Krab
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : AMD Ryzen 5 40 with Radeon Graphics            
+# CPU Frequency      : 2795 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 8
+# Host memory        : 16407 MB
+# Swap memory        : 9663 MB
+# Total Virtual      : 26071 MB
+# Available Virtual  : 4903 MB
+#-----------------------------------------------------------
+
+****** Vivado v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Wed Dec 16 14:31:19 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source design_1_axi_bram_ctrl_0_bram_0.tcl -notrace
+create_project: Time (s): cpu = 00:00:21 ; elapsed = 00:00:16 . Memory (MB): peak = 613.543 ; gain = 267.770
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/zagka/Desktop/Mini_project_embedded/Pls_work/PCB_SNN/PCB_SNN/hls/impl/ip'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/1st_semester/EMBEDDED_SYSTEMS/2026.1/Vivado/data/ip'.
+Command: synth_design -top design_1_axi_bram_ctrl_0_bram_0 -part xc7s6ftgb196-2 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7s6'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7s6'
+INFO: [Device 21-403] Loading part xc7s6ftgb196-2
+
+*** Running vivado
+    with args -log design_1_axi_bram_ctrl_0_bram_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_axi_bram_ctrl_0_bram_0.tcl
+
+
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 02-sep-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Wed Dec 16 14:34:00 2026
+# Process ID         : 14968
+# Current directory  : E:/sbigd/sbigd.runs/design_1_axi_bram_ctrl_0_bram_0_synth_1
+# Command line       : vivado.exe -log design_1_axi_bram_ctrl_0_bram_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_axi_bram_ctrl_0_bram_0.tcl
+# Log file           : E:/sbigd/sbigd.runs/design_1_axi_bram_ctrl_0_bram_0_synth_1/design_1_axi_bram_ctrl_0_bram_0.vds
+# Journal file       : E:/sbigd/sbigd.runs/design_1_axi_bram_ctrl_0_bram_0_synth_1\vivado.jou
+# Running On         : Krusty_Krab
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : AMD Ryzen 5 40 with Radeon Graphics            
+# CPU Frequency      : 2795 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 8
+# Host memory        : 16407 MB
+# Swap memory        : 9663 MB
+# Total Virtual      : 26071 MB
+# Available Virtual  : 4977 MB
+#-----------------------------------------------------------
+
+****** Vivado v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Wed Dec 16 14:34:00 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source design_1_axi_bram_ctrl_0_bram_0.tcl -notrace
+create_project: Time (s): cpu = 00:00:20 ; elapsed = 00:00:14 . Memory (MB): peak = 613.754 ; gain = 268.082
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/zagka/Desktop/Mini_project_embedded/Pls_work/PCB_SNN/PCB_SNN/hls/impl/ip'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/1st_semester/EMBEDDED_SYSTEMS/2026.1/Vivado/data/ip'.
+Command: synth_design -top design_1_axi_bram_ctrl_0_bram_0 -part xc7s6ftgb196-2 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7s6'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7s6'
+INFO: [Device 21-403] Loading part xc7s6ftgb196-2
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 18812
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:13 ; elapsed = 00:00:16 . Memory (MB): peak = 1344.957 ; gain = 575.629
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'design_1_axi_bram_ctrl_0_bram_0' [e:/sbigd/sbigd.gen/sources_1/bd/design_1/ip/design_1_axi_bram_ctrl_0_bram_0/synth/design_1_axi_bram_ctrl_0_bram_0.vhd:80]
+	Parameter C_FAMILY bound to: spartan7 - type: string 
+	Parameter C_XDEVICEFAMILY bound to: spartan7 - type: string 
+	Parameter C_ELABORATION_DIR bound to: ./ - type: string 
+	Parameter C_INTERFACE_TYPE bound to: 0 - type: integer 
+	Parameter C_AXI_TYPE bound to: 1 - type: integer 
+	Parameter C_AXI_SLAVE_TYPE bound to: 0 - type: integer 
+	Parameter C_USE_BRAM_BLOCK bound to: 0 - type: integer 
+	Parameter C_ENABLE_32BIT_ADDRESS bound to: 1 - type: integer 
+	Parameter C_CTRL_ECC_ALGO bound to: NONE - type: string 
+	Parameter C_HAS_AXI_ID bound to: 0 - type: integer 
+	Parameter C_AXI_ID_WIDTH bound to: 4 - type: integer 
+	Parameter C_MEM_TYPE bound to: 2 - type: integer 
+	Parameter C_BYTE_SIZE bound to: 8 - type: integer 
+	Parameter C_ALGORITHM bound to: 1 - type: integer 
+	Parameter C_PRIM_TYPE bound to: 1 - type: integer 
+	Parameter C_LOAD_INIT_FILE bound to: 0 - type: integer 
+	Parameter C_INIT_FILE_NAME bound to: no_coe_file_loaded - type: string 
+	Parameter C_INIT_FILE bound to: NONE - type: string 
+	Parameter C_USE_DEFAULT_DATA bound to: 0 - type: integer 
+	Parameter C_DEFAULT_DATA bound to: 0 - type: string 
+	Parameter C_HAS_RSTA bound to: 1 - type: integer 
+	Parameter C_RST_PRIORITY_A bound to: CE - type: string 
+	Parameter C_RSTRAM_A bound to: 0 - type: integer 
+	Parameter C_INITA_VAL bound to: 0 - type: string 
+	Parameter C_HAS_ENA bound to: 1 - type: integer 
+	Parameter C_HAS_REGCEA bound to: 0 - type: integer 
+	Parameter C_USE_BYTE_WEA bound to: 1 - type: integer 
+	Parameter C_WEA_WIDTH bound to: 4 - type: integer 
+	Parameter C_WRITE_MODE_A bound to: WRITE_FIRST - type: string 
+	Parameter C_WRITE_WIDTH_A bound to: 32 - type: integer 
+	Parameter C_READ_WIDTH_A bound to: 32 - type: integer 
+	Parameter C_WRITE_DEPTH_A bound to: 1024 - type: integer 
+	Parameter C_READ_DEPTH_A bound to: 1024 - type: integer 
+	Parameter C_ADDRA_WIDTH bound to: 32 - type: integer 
+	Parameter C_HAS_RSTB bound to: 1 - type: integer 
+	Parameter C_RST_PRIORITY_B bound to: CE - type: string 
+	Parameter C_RSTRAM_B bound to: 0 - type: integer 
+	Parameter C_INITB_VAL bound to: 0 - type: string 
+	Parameter C_HAS_ENB bound to: 1 - type: integer 
+	Parameter C_HAS_REGCEB bound to: 0 - type: integer 
+	Parameter C_USE_BYTE_WEB bound to: 1 - type: integer 
+	Parameter C_WEB_WIDTH bound to: 4 - type: integer 
+	Parameter C_WRITE_MODE_B bound to: WRITE_FIRST - type: string 
+	Parameter C_WRITE_WIDTH_B bound to: 32 - type: integer 
+	Parameter C_READ_WIDTH_B bound to: 32 - type: integer 
+	Parameter C_WRITE_DEPTH_B bound to: 1024 - type: integer 
+	Parameter C_READ_DEPTH_B bound to: 1024 - type: integer 
+	Parameter C_ADDRB_WIDTH bound to: 32 - type: integer 
+	Parameter C_HAS_MEM_OUTPUT_REGS_A bound to: 0 - type: integer 
+	Parameter C_HAS_MEM_OUTPUT_REGS_B bound to: 0 - type: integer 
+	Parameter C_HAS_MUX_OUTPUT_REGS_A bound to: 0 - type: integer 
+	Parameter C_HAS_MUX_OUTPUT_REGS_B bound to: 0 - type: integer 
+	Parameter C_MUX_PIPELINE_STAGES bound to: 0 - type: integer 
+	Parameter C_HAS_SOFTECC_INPUT_REGS_A bound to: 0 - type: integer 
+	Parameter C_HAS_SOFTECC_OUTPUT_REGS_B bound to: 0 - type: integer 
+	Parameter C_USE_SOFTECC bound to: 0 - type: integer 
+	Parameter C_USE_ECC bound to: 0 - type: integer 
+	Parameter C_EN_ECC_PIPE bound to: 0 - type: integer 
+	Parameter C_READ_LATENCY_A bound to: 1 - type: integer 
+	Parameter C_READ_LATENCY_B bound to: 1 - type: integer 
+	Parameter C_HAS_INJECTERR bound to: 0 - type: integer 
+	Parameter C_SIM_COLLISION_CHECK bound to: ALL - type: string 
+	Parameter C_COMMON_CLK bound to: 0 - type: integer 
+	Parameter C_DISABLE_WARN_BHV_COLL bound to: 0 - type: integer 
+	Parameter C_EN_SLEEP_PIN bound to: 0 - type: integer 
+	Parameter C_USE_URAM bound to: 0 - type: integer 
+	Parameter C_EN_RDADDRA_CHG bound to: 0 - type: integer 
+	Parameter C_EN_RDADDRB_CHG bound to: 0 - type: integer 
+	Parameter C_EN_DEEPSLEEP_PIN bound to: 0 - type: integer 
+	Parameter C_EN_SHUTDOWN_PIN bound to: 0 - type: integer 
+	Parameter C_EN_SAFETY_CKT bound to: 1 - type: integer 
+	Parameter C_DISABLE_WARN_BHV_RANGE bound to: 0 - type: integer 
+	Parameter C_COUNT_36K_BRAM bound to: 1 - type: string 
+	Parameter C_COUNT_18K_BRAM bound to: 0 - type: string 
+	Parameter C_MEMORY_OPTIMIZATION bound to: 1 - type: integer 
+	Parameter C_EST_POWER_SUMMARY bound to: Estimated Power for IP     :     5.9299 mW - type: string 
+INFO: [Synth 8-3491] module 'blk_mem_gen_v8_4_13' declared at 'e:/sbigd/sbigd.gen/sources_1/bd/design_1/ipshared/59f9/hdl/blk_mem_gen_v8_4_syn_rfs.vhd:195225' bound to instance 'U0' of component 'blk_mem_gen_v8_4_13' [e:/sbigd/sbigd.gen/sources_1/bd/design_1/ip/design_1_axi_bram_ctrl_0_bram_0/synth/design_1_axi_bram_ctrl_0_bram_0.vhd:259]
+INFO: [Synth 8-256] done synthesizing module 'design_1_axi_bram_ctrl_0_bram_0' (0#1) [e:/sbigd/sbigd.gen/sources_1/bd/design_1/ip/design_1_axi_bram_ctrl_0_bram_0/synth/design_1_axi_bram_ctrl_0_bram_0.vhd:80]
+INFO: [Synth 8-7129] Port CLKB in module blk_mem_output_block is either unconnected or has no load
+INFO: [Synth 8-7129] Port SBITERR_I in module blk_mem_output_block is either unconnected or has no load
+INFO: [Synth 8-7129] Port DBITERR_I in module blk_mem_output_block is either unconnected or has no load
+INFO: [Synth 8-7129] Port RDADDRECC_I[9] in module blk_mem_output_block is either unconnected or has no load
+INFO: [Synth 8-7129] Port RDADDRECC_I[8] in module blk_mem_output_block is either unconnected or has no load
+INFO: [Synth 8-7129] Port RDADDRECC_I[7] in module blk_mem_output_block is either unconnected or has no load
+INFO: [Synth 8-7129] Port RDADDRECC_I[6] in module blk_mem_output_block is either unconnected or has no load
+INFO: [Synth 8-7129] Port RDADDRECC_I[5] in module blk_mem_output_block is either unconnected or has no load
+INFO: [Synth 8-7129] Port RDADDRECC_I[4] in module blk_mem_output_block is either unconnected or has no load
+INFO: [Synth 8-7129] Port RDADDRECC_I[3] in module blk_mem_output_block is either unconnected or has no load
+INFO: [Synth 8-7129] Port RDADDRECC_I[2] in module blk_mem_output_block is either unconnected or has no load
+INFO: [Synth 8-7129] Port RDADDRECC_I[1] in module blk_mem_output_block is either unconnected or has no load
+INFO: [Synth 8-7129] Port RDADDRECC_I[0] in module blk_mem_output_block is either unconnected or has no load
+INFO: [Synth 8-7129] Port SBITERR in module blk_mem_gen_prim_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port DBITERR in module blk_mem_gen_prim_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port SSRA in module blk_mem_gen_prim_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port SSRB in module blk_mem_gen_prim_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port SLEEP in module blk_mem_gen_prim_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port INJECTSBITERR in module blk_mem_gen_prim_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port INJECTDBITERR in module blk_mem_gen_prim_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port ECCPIPECE in module blk_mem_gen_prim_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port REGCEA[0] in module blk_mem_gen_generic_cstr is either unconnected or has no load
+INFO: [Synth 8-7129] Port REGCEB[0] in module blk_mem_gen_generic_cstr is either unconnected or has no load
+INFO: [Synth 8-7129] Port INJECTSBITERR in module blk_mem_gen_generic_cstr is either unconnected or has no load
+INFO: [Synth 8-7129] Port INJECTDBITERR in module blk_mem_gen_generic_cstr is either unconnected or has no load
+INFO: [Synth 8-7129] Port REGCEA in module blk_mem_input_block is either unconnected or has no load
+INFO: [Synth 8-7129] Port REGCEB in module blk_mem_input_block is either unconnected or has no load
+INFO: [Synth 8-7129] Port INJECTDBITERR in module blk_mem_input_block is either unconnected or has no load
+INFO: [Synth 8-7129] Port INJECTSBITERR in module blk_mem_input_block is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRA[31] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRA[30] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRA[29] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRA[28] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRA[27] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRA[26] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRA[25] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRA[24] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRA[23] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRA[22] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRA[21] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRA[20] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRA[19] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRA[18] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRA[17] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRA[16] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRA[15] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRA[14] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRA[13] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRA[12] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRA[1] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRA[0] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRB[31] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRB[30] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRB[29] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRB[28] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRB[27] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRB[26] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRB[25] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRB[24] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRB[23] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRB[22] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRB[21] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRB[20] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRB[19] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRB[18] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRB[17] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRB[16] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRB[15] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRB[14] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRB[13] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRB[12] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRB[1] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port ADDRB[0] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AClk in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_ARESETN in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWID[3] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWID[2] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWID[1] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWID[0] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[31] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[30] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[29] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[28] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[27] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[26] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[25] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[24] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[23] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[22] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[21] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[20] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[19] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[18] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[17] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[16] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[15] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[14] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[13] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[12] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWADDR[11] in module blk_mem_gen_v8_4_13_synth is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:27 ; elapsed = 00:00:33 . Memory (MB): peak = 1725.320 ; gain = 955.992
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:27 ; elapsed = 00:00:33 . Memory (MB): peak = 1725.320 ; gain = 955.992
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:27 ; elapsed = 00:00:33 . Memory (MB): peak = 1725.320 ; gain = 955.992
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1725.320 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 1 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [e:/sbigd/sbigd.gen/sources_1/bd/design_1/ip/design_1_axi_bram_ctrl_0_bram_0/design_1_axi_bram_ctrl_0_bram_0_ooc.xdc] for cell 'U0'
+Finished Parsing XDC File [e:/sbigd/sbigd.gen/sources_1/bd/design_1/ip/design_1_axi_bram_ctrl_0_bram_0/design_1_axi_bram_ctrl_0_bram_0_ooc.xdc] for cell 'U0'
+Parsing XDC File [E:/sbigd/sbigd.runs/design_1_axi_bram_ctrl_0_bram_0_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [E:/sbigd/sbigd.runs/design_1_axi_bram_ctrl_0_bram_0_synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1725.320 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.225 . Memory (MB): peak = 1725.320 ; gain = 0.000
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:42 ; elapsed = 00:00:51 . Memory (MB): peak = 1725.320 ; gain = 955.992
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7s6ftgb196-2
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:42 ; elapsed = 00:00:51 . Memory (MB): peak = 1725.320 ; gain = 955.992
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:43 ; elapsed = 00:00:51 . Memory (MB): peak = 1725.320 ; gain = 955.992
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:43 ; elapsed = 00:00:53 . Memory (MB): peak = 1725.320 ; gain = 955.992
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 10 (col length:20)
+BRAMs: 10 (col length: RAMB18 20 RAMB36 10)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:47 ; elapsed = 00:00:57 . Memory (MB): peak = 1725.320 ; gain = 955.992
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:56 ; elapsed = 00:01:06 . Memory (MB): peak = 1725.320 ; gain = 955.992
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:56 ; elapsed = 00:01:06 . Memory (MB): peak = 1729.320 ; gain = 959.992
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:56 ; elapsed = 00:01:06 . Memory (MB): peak = 1739.301 ; gain = 969.973
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:08 ; elapsed = 00:01:20 . Memory (MB): peak = 2005.547 ; gain = 1236.219
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:08 ; elapsed = 00:01:20 . Memory (MB): peak = 2005.547 ; gain = 1236.219
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:08 ; elapsed = 00:01:20 . Memory (MB): peak = 2005.547 ; gain = 1236.219
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:08 ; elapsed = 00:01:20 . Memory (MB): peak = 2005.547 ; gain = 1236.219
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:08 ; elapsed = 00:01:20 . Memory (MB): peak = 2005.547 ; gain = 1236.219
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:08 ; elapsed = 00:01:20 . Memory (MB): peak = 2005.547 ; gain = 1236.219
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |LUT2     |     6|
+|2     |LUT4     |     2|
+|3     |RAMB36E1 |     1|
+|4     |SRL16E   |     2|
+|5     |FDRE     |    12|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:08 ; elapsed = 00:01:20 . Memory (MB): peak = 2005.547 ; gain = 1236.219
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:38 ; elapsed = 00:01:15 . Memory (MB): peak = 2005.547 ; gain = 1236.219
+Synthesis Optimization Complete : Time (s): cpu = 00:01:09 ; elapsed = 00:01:20 . Memory (MB): peak = 2005.547 ; gain = 1236.219
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2005.547 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 1 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2018.348 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 2f9818a2
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+125 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:15 ; elapsed = 00:01:29 . Memory (MB): peak = 2018.355 ; gain = 1385.191
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.018 . Memory (MB): peak = 2018.355 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'E:/sbigd/sbigd.runs/design_1_axi_bram_ctrl_0_bram_0_synth_1/design_1_axi_bram_ctrl_0_bram_0.dcp' has been generated.
+INFO: [Ipptcl 7-1612] Added synthesis output to IP cache for IP design_1_axi_bram_ctrl_0_bram_0, cache-ID = 4a64a38383865138
+INFO: [Coretcl 2-1174] Renamed 6 cell refs.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.017 . Memory (MB): peak = 2018.355 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'E:/sbigd/sbigd.runs/design_1_axi_bram_ctrl_0_bram_0_synth_1/design_1_axi_bram_ctrl_0_bram_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file design_1_axi_bram_ctrl_0_bram_0_utilization_synth.rpt -pb design_1_axi_bram_ctrl_0_bram_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Wed Dec 16 14:35:58 2026...

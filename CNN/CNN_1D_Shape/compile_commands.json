@@ -1,0 +1,53 @@
+[
+  {
+    "directory": "C:\\Xilinx_projects\\hls_embedded_2\\CNN_1D_Shape",
+    "arguments": [
+      "C:\\Xilinx\\2025.1\\Vitis\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Xilinx\\2025.1\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\Xilinx\\2025.1\\Vitis\\common\\technology\\autopilot",
+      "-fhlstoplevel=gesture_detect",
+      "-c",
+      "C:\\Xilinx_projects\\hls_embedded_2\\CNN_1D_Shape\\conv_layers.cpp"
+    ],
+    "file": "C:\\Xilinx_projects\\hls_embedded_2\\CNN_1D_Shape\\conv_layers.cpp"
+  },
+  {
+    "directory": "C:\\Xilinx_projects\\hls_embedded_2\\CNN_1D_Shape",
+    "arguments": [
+      "C:\\Xilinx\\2025.1\\Vitis\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Xilinx\\2025.1\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\Xilinx\\2025.1\\Vitis\\common\\technology\\autopilot",
+      "-fhlstoplevel=gesture_detect",
+      "-c",
+      "C:\\Xilinx_projects\\hls_embedded_2\\CNN_1D_Shape\\main_gestures.cpp"
+    ],
+    "file": "C:\\Xilinx_projects\\hls_embedded_2\\CNN_1D_Shape\\main_gestures.cpp"
+  },
+  {
+    "directory": "C:\\Xilinx_projects\\hls_embedded_2\\CNN_1D_Shape",
+    "arguments": [
+      "C:\\Xilinx\\2025.1\\Vitis\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Xilinx\\2025.1\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\Xilinx\\2025.1\\Vitis\\common\\technology\\autopilot",
+      "-fhlstoplevel=gesture_detect",
+      "-c",
+      "C:\\Xilinx_projects\\hls_embedded_2\\CNN_1D_Shape\\fc_layers.cpp"
+    ],
+    "file": "C:\\Xilinx_projects\\hls_embedded_2\\CNN_1D_Shape\\fc_layers.cpp"
+  },
+  {
+    "directory": "C:\\Xilinx_projects\\hls_embedded_2\\CNN_1D_Shape",
+    "arguments": [
+      "C:\\Xilinx\\2025.1\\Vitis\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Xilinx\\2025.1\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls-tb",
+      "-hls-sim-headers-dir=C:\\Xilinx\\2025.1\\Vitis\\include",
+      "-c",
+      "C:\\Xilinx_projects\\hls_embedded_2\\CNN_1D_Shape\\gestures_tb.cpp"
+    ],
+    "file": "C:\\Xilinx_projects\\hls_embedded_2\\CNN_1D_Shape\\gestures_tb.cpp"
+  }
+]
