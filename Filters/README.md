@@ -12,7 +12,7 @@ LPF2_XL_EN and LPF1_BW_SEL are both set to 0. HPCF isn’t used Bandwidth is ODR
 | ![Brian IMU register and filter tables](IMU_datasheet_Images/IMU_brianboard_bandwidth_selection.jpg) | ![Brian IMU register and filter tables](IMU_datasheet_Images/IMU_brianboard_ODR_settings.jpg) |
 | --- | --- |
 
-As LPF2_XL_EN and LPF1_BW_SEL are set to 0, the FS_XL is also set to 00 as default. Accelerometer is at ±2 g.
+As LPF2_XL_EN and LPF1_BW_SEL are set to 0, the FS_XL is also set to 00 as default. Accelerometer is at ±4 g.
 
 ![PYNQ IMU register and filter tables](IMU_datasheet_Images/IMU_brianboard_accelerometer_fullscale_selection.jpg)
 
